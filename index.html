@@ -1610,6 +1610,13 @@ const CAT_OPTS = {
 };
 const catOf = x => CATS[(x && x.category) || 'estate'] || CATS.estate;
 const isProdCat = x => ((x && (x.category || x.cat)) || 'estate') !== 'estate';
+/* 지역/대상 표기에서 카테고리 이름이 중복되지 않게 정리 (예: '제품·기기 · 로봇청소기' → '로봇청소기') */
+const areaText = x => {
+  const lab = catOf(x).label;
+  const a = String((x && x.area) || '').trim();
+  const out = a.replace(new RegExp('^\\s*' + lab + '\\s*[·,]?\\s*'), '').trim();
+  return out || a || catOf(x).areaValue;
+};
 const STATUS = {
   waiting:  ['매칭 대기','w'],
   matched:  ['현장 확인 예정','m'],
@@ -2013,7 +2020,7 @@ function reqCard(r){
   return `<div class="ord">
     <div class="ord-top"><b>${esc(r.complex)}</b><span class="chip ${st[1]}">${st[0]}</span></div>
     <div class="ord-meta">${catOf(r).ico} ${catOf(r).label} · ${p.ico} ${p.label} · ${W(p.price)}</div>
-    <div class="ord-line">${catOf(r).dateWord} ${fmtDate(r.date)} (${ddayText(r.date)}) · ${esc(r.area || catOf(r).areaValue)}</div>
+    <div class="ord-line">${catOf(r).dateWord} ${fmtDate(r.date)} (${ddayText(r.date)}) · ${esc(areaText(r))}</div>
     ${meta ? `<div class="ord-line" style="color:var(--mint-dk)">${meta}</div>` : ''}
     <div class="steps">${stepsFor(r.status)}</div>
     ${action ? `<div class="ord-acts">${action}</div>` : ''}
@@ -2091,7 +2098,7 @@ function renderView(){
       <span>${cat.ico} ${cat.label}</span>
       <span>${p.ico} ${p.label}</span>
       <span>${cat.dateWord} ${fmtDate(r.date)} (${ddayText(r.date)})</span>
-      <span>${esc(r.area || cat.areaValue)}</span>
+      <span>${esc(areaText(r))}</span>
     </div>
   </div>
   <div class="pad" style="padding-top:0">
@@ -2362,7 +2369,7 @@ function renderInspector(){
     return `<div class="ord">
       <div class="ord-top"><b>${esc(r.complex)}</b><span class="chip ${ups.length >= D1_CONFIG.MAX_HEROES ? 'w' : 'v'}">${ups.length}/${D1_CONFIG.MAX_HEROES}명</span></div>
       <div class="ord-meta">${catOf(r).ico} ${catOf(r).label} · ${p.ico} ${p.label} · ${fmtDate(r.date)} (${ddayText(r.date)}) ${catOf(r).dateWord}</div>
-      <div class="ord-line">${esc(r.area)} · ${p.time}</div>
+      <div class="ord-line">${esc(areaText(r))} · ${p.time}</div>
       ${r.note ? `<div class="ord-line" style="color:#7A7365">“${esc(r.note)}”</div>` : ''}
       <div class="slot-bar"><div class="slot-dots">${dots}</div><span>${ups.length ? `긍정 ${pos} · 부정 ${ups.length-pos} 올라옴` : '아직 올라온 풍문 없음'} · 긍정 3,000 / 부정 6,000원</span></div>
       ${mineUp
@@ -2467,7 +2474,7 @@ function openCheck(reqId){
     <div class="card card-pad" style="display:flex;flex-direction:column;gap:6px;margin-bottom:12px">
       <span class="eyebrow"><i></i>${cat.ico} ${cat.label} · ${p.label} · ${p.time}</span>
       <b style="font-size:17px;font-weight:800;letter-spacing:-.03em">${esc(r.complex)}</b>
-      <span style="font-size:11.5px;color:#6E7B74">${esc(r.area)} · ${cat.dateWord} ${fmtDate(r.date)} (${ddayText(r.date)})</span>
+      <span style="font-size:11.5px;color:#6E7B74">${esc(areaText(r))} · ${cat.dateWord} ${fmtDate(r.date)} (${ddayText(r.date)})</span>
       ${r.note?`<span style="font-size:11.5px;color:#7A7365">의뢰인 요청: ${esc(r.note)}</span>`:''}
       <div class="slot-bar" style="margin-top:4px"><span class="chip v">히어로 ${me.name} · ${ups.length+1}번째 슬롯</span><span>이 의뢰에 ${ups.length}/${D1_CONFIG.MAX_HEROES}명 참여 중</span></div>
     </div>
@@ -2960,7 +2967,7 @@ function admCard(r){
   }
   return `<div class="adm">
     <div class="adm-top">
-      <div><b>${esc(r.complex)}</b><div class="adm-sub">${catOf(r).ico} ${catOf(r).label} · ${esc(r.area)} · ${p.label} · ${catOf(r).dateWord} ${fmtDate(r.date)}</div></div>
+      <div><b>${esc(r.complex)}</b><div class="adm-sub">${catOf(r).ico} ${catOf(r).label} · ${esc(areaText(r))} · ${p.label} · ${catOf(r).dateWord} ${fmtDate(r.date)}</div></div>
       <span class="chip ${st[1]}">${st[0]}</span>
     </div>
     <div class="adm-money"><span>의뢰비 ${W(p.price)}</span><em>업로드 ${ups.length}건 · 공개 ${pub.length} · 열람 ${views}건</em></div>
