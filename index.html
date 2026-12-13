@@ -1135,6 +1135,13 @@ function reqCard(r){
 }
 
 /* order submit */
+function updateDateHint(){
+  const d = $('#o-date').value, h = $('#o-date-hint');
+  if(!d){ h.textContent = '조사는 계약 전날 밤과 당일 아침에 진행돼요.'; return; }
+  const dt = new Date(d+'T00:00:00');
+  const prev = new Date(dt); prev.setDate(prev.getDate()-1);
+  h.textContent = `${dt.getMonth()+1}월 ${dt.getDate()}일 계약 · 조사는 ${prev.getMonth()+1}월 ${prev.getDate()}일 밤 / ${dt.getMonth()+1}월 ${dt.getDate()}일 아침`;
+}
 function initOrderForm(){
   const form = $('#order-form');
   form.addEventListener('change', e=>{
@@ -1142,9 +1149,7 @@ function initOrderForm(){
       const p = PRODUCTS[e.target.value];
       $('#o-sum').textContent = W(p.price);
     }
-    if(e.target.id === 'o-complex' || e.target.id === 'o-date'){
-      // nothing
-    }
+    if(e.target.id === 'o-date'){ updateDateHint(); }
   });
   form.addEventListener('submit', e=>{
     e.preventDefault();
@@ -1367,7 +1372,7 @@ function renderAdmin(){
     <div class="kpi navy"><span>승인 매출 (총 거래액)</span><b>${W(revenue)}</b></div>
     <div class="kpi amber"><span>플랫폼 수수료 30%</span><b>${W(Math.round(revenue*0.3))}</b></div>
     <div class="kpi mint"><span>조사원 정산 70%</span><b>${W(Math.round(revenue*0.7))}</b></div>
-    <div class="kpi"><span>검수 대기 금액</span><b>${W(pending)}<em>${reqs.filter(r=>r.status==='review').length}건</em></b></div>`;
+    <div class="kpi"><span>검수 대기 금액</span><b>${W(pending)}<em> · ${reqs.filter(r=>r.status==='review').length}건</em></b></div>`;
   $('#adm-all-count').textContent = reqs.length + '건';
 
   const list = admFilter === 'all' ? reqs : reqs.filter(r=>r.status===admFilter);
@@ -1707,7 +1712,7 @@ initDemandForm();
 // date defaults
 (function(){
   const d = $('#o-date');
-  if(d){ d.min = plus(1); d.value = plus(7); }
+  if(d){ d.min = plus(1); d.value = plus(7); updateDateHint(); }
 })();
 go('home');
 // expose for QA
