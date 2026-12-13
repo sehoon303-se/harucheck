@@ -1,0 +1,15 @@
+{
+  "name": "하루전체크 D1Check",
+  "short_name": "하루전체크",
+  "description": "계약 하루 전 밤·아침 현장조사 매칭 — 창원 파일럿",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F5F0",
+  "theme_color": "#0B1626",
+  "lang": "ko-KR",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
