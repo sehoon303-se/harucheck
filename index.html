@@ -821,7 +821,7 @@ details.law-more[open]>summary:after{content:"－"}
           <div class="pc-row pos"><span>긍정 풍문 열람비</span><b>5,000원</b><em>히어로 적립 3,000원</em></div>
           <div class="pc-row neg"><span>부정 풍문 열람비 (할증)</span><b>10,000원</b><em>히어로 적립 6,000원</em></div>
         </div>
-        <p class="lead" style="margin-top:9px;font-size:11.5px">부정적 내용은 열람비를 두 배로 올려 무분별한 클릭을 줄입니다. 열람비에서 히어로 적립금을 뺀 차액은 차량 번호판·얼굴 자동 모자이크와 동·호수 비식별 등 <b style="display:inline;font-weight:800">AI 법적 안전 편집·검수 비용</b>으로 사용됩니다.</p>
+        <p class="lead" style="margin-top:9px;font-size:11.5px">부정적 내용은 열람비를 두 배로 올려 무분별한 클릭을 줄입니다. 열람비에서 히어로 적립금을 뺀 차액은 차량 번호판·얼굴·송장·개인정보 자동 모자이크와 동·호수·연락처 비식별 등 <b style="display:inline;font-weight:800">AI 법적 안전 편집·검수 비용</b>으로 사용됩니다.</p>
         <div class="prods" style="margin-top:12px">
           <button class="prod" data-order="night">
             <span class="p-ico">🌙</span>
@@ -1723,7 +1723,7 @@ function demoProductUploads(){
     {
       id:'u7', reqId:'r5', slot:0, inspectorId:'b', inspectorName:'하늘', period:'use', cat:'product', at: plus(1)+' 20:10',
       photos: demoPhotos(3,'product'),
-      note:'3개월동안 매일 한 번씩 돌려 봤습니다. 거실 24평 기준 1회 청소에 68분, 물걸레 모드 소음은 평균 52dB였습니다. 2주에 한 번 먼지를 터러 주면 흡입력은 그대로였고 3개월 동안 고장은 없었습니다. AS는 채팅 상담 후 이틀 만에 교체 부품을 받았습니다.',
+      note:'3개월 동안 매일 한 번씩 돌려 봤습니다. 거실 24평 기준 1회 청소에 68분, 물걸레 모드 소음은 평균 52dB였습니다. 2주에 한 번 먼지를 털어 주면 흡입력은 그대로였고 3개월 동안 고장은 없었습니다. AS는 채팅 상담 후 이틀 만에 교체 부품을 받았습니다.',
       summary:'물걸레 소음은 조용한 편, 3개월 내구성과 AS 응대 모두 무난합니다.',
       answers:{
         use:{months:3, freq:'매일 1회', noise:52, runtime:68, level:'good', note:'1회 68분, 평균 52dB. 밤에는 돌리지 않는 걸 권합니다.'},
@@ -2198,7 +2198,7 @@ function askUnlock(uploadId){
       ${neg?`<div class="pb-row"><span>부정 내용 할증</span><em>긍정 ${W(D1_CONFIG.VIEW_PRICE_POSITIVE)}의 2배 · 클릭 억제용</em></div>`:''}
       <div class="pb-row"><span>결제 수단</span><em>테스트 모드 · 카드·계좌 연결 없음</em></div>
     </div>
-    <div class="pay-note">데모 결제입니다. 실제 돈이 오가지 않고, 아래 금액은 이 기기의 정산 원장에만 기록됩니다. 히어로 적립금을 뺀 차액은 번호판·얼굴 모자이크와 동·호수 비식별 등 AI 법적 안전 편집·검수 비용으로 사용됩니다.</div>
+    <div class="pay-note">데모 결제입니다. 실제 돈이 오가지 않고, 아래 금액은 이 기기의 정산 원장에만 기록됩니다. ${isProdCat(u) ? '히어로 적립금을 뺀 차액은 얼굴·송장·개인정보 모자이크와 비식별 등 AI 법적 안전 편집·검수 비용으로 사용됩니다.' : '히어로 적립금을 뺀 차액은 번호판·얼굴 모자이크와 동·호수 비식별 등 AI 법적 안전 편집·검수 비용으로 사용됩니다.'}</div>
     <button class="btn amber full" data-confirm-unlock="${u.id}">${W(c.price)} 내고 풍문 열기 (테스트)</button>
     <button class="btn line full" data-close-sheet="1">취소</button>
     ${disclaimerBox('sm')}`);
