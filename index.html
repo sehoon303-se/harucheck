@@ -72,8 +72,9 @@ h1,h2,h3,p{margin:0}
   border-bottom:1px solid rgba(232,227,216,.9);
 }
 .brand{display:flex;align-items:center;gap:9px;min-width:0}
-.brand-mark{width:32px;height:32px;border-radius:11px;display:grid;place-items:center;flex:none;
+.brand-mark{width:33px;height:33px;border-radius:11px;display:grid;place-items:center;flex:none;overflow:hidden;
   background:linear-gradient(150deg,#16293F 0%,#0B1626 70%);box-shadow:0 4px 12px rgba(11,22,38,.28)}
+.brand-mark img{width:100%;height:100%;object-fit:cover;display:block}
 .brand-name{display:flex;flex-direction:column;line-height:1.14}
 .brand-name b{font-size:16px;font-weight:800;letter-spacing:-.04em}
 .brand-name span{font-size:9px;font-weight:700;letter-spacing:.16em;color:var(--mute);text-transform:uppercase}
@@ -407,13 +408,7 @@ h1,h2,h3,p{margin:0}
 <!-- desktop side panel -->
 <aside class="desk" aria-hidden="true">
   <div class="dk-brand">
-    <span class="brand-mark">
-      <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <path d="M6 20.5a10 10 0 0 1 20 0" stroke="#FFC46B" stroke-width="2.4" stroke-linecap="round"/>
-        <path d="M8.5 24.5h15" stroke="#FFC46B" stroke-width="2.4" stroke-linecap="round" opacity=".5"/>
-        <path d="m12.5 15 3 3 5.5-5.5" stroke="#2CC08F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </span>
+    <span class="brand-mark"><img src="assets/d1check-symbol.png" alt="" width="33" height="33" decoding="async"></span>
     <div><b>하루전체크</b><span>D1CHECK</span></div>
   </div>
   <h2>낮에 못 본 그 집의<br>밤과 아침,<br><em>계약 하루 전</em> 대신 봐드립니다</h2>
@@ -432,13 +427,7 @@ h1,h2,h3,p{margin:0}
   <section class="scr on" id="scr-home">
     <header class="topbar">
       <div class="brand">
-        <span class="brand-mark">
-          <svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-            <path d="M6 20.5a10 10 0 0 1 20 0" stroke="#FFC46B" stroke-width="2.6" stroke-linecap="round"/>
-            <path d="M8.5 24.5h15" stroke="#FFC46B" stroke-width="2.6" stroke-linecap="round" opacity=".5"/>
-            <path d="m12.5 15 3 3 5.5-5.5" stroke="#2CC08F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </span>
+        <span class="brand-mark"><img src="assets/d1check-symbol.png" alt="" width="33" height="33" decoding="async"></span>
         <span class="brand-name"><b>하루전체크</b><span>D1Check</span></span>
       </div>
       <button class="ghost" data-act="reset">데모 초기화</button>
@@ -582,13 +571,7 @@ h1,h2,h3,p{margin:0}
   <section class="scr" id="scr-order">
     <header class="topbar">
       <div class="brand">
-        <span class="brand-mark">
-          <svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-            <path d="M6 20.5a10 10 0 0 1 20 0" stroke="#FFC46B" stroke-width="2.6" stroke-linecap="round"/>
-            <path d="M8.5 24.5h15" stroke="#FFC46B" stroke-width="2.6" stroke-linecap="round" opacity=".5"/>
-            <path d="m12.5 15 3 3 5.5-5.5" stroke="#2CC08F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </span>
+        <span class="brand-mark"><img src="assets/d1check-symbol.png" alt="" width="33" height="33" decoding="async"></span>
         <span class="brand-name"><b>의뢰자</b><span>Request</span></span>
       </div>
       <button class="ghost" data-go="home">홈으로</button>
@@ -674,13 +657,7 @@ h1,h2,h3,p{margin:0}
   <section class="scr" id="scr-inspector">
     <header class="topbar">
       <div class="brand">
-        <span class="brand-mark">
-          <svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-            <path d="M6 20.5a10 10 0 0 1 20 0" stroke="#FFC46B" stroke-width="2.6" stroke-linecap="round"/>
-            <path d="M8.5 24.5h15" stroke="#FFC46B" stroke-width="2.6" stroke-linecap="round" opacity=".5"/>
-            <path d="m12.5 15 3 3 5.5-5.5" stroke="#2CC08F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </span>
+        <span class="brand-mark"><img src="assets/d1check-symbol.png" alt="" width="33" height="33" decoding="async"></span>
         <span class="brand-name"><b>동네 조사원</b><span>Inspector</span></span>
       </div>
       <button class="ghost" data-go="home">홈으로</button>
@@ -737,13 +714,7 @@ h1,h2,h3,p{margin:0}
   <section class="scr" id="scr-admin">
     <header class="topbar">
       <div class="brand">
-        <span class="brand-mark">
-          <svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-            <path d="M6 20.5a10 10 0 0 1 20 0" stroke="#FFC46B" stroke-width="2.6" stroke-linecap="round"/>
-            <path d="M8.5 24.5h15" stroke="#FFC46B" stroke-width="2.6" stroke-linecap="round" opacity=".5"/>
-            <path d="m12.5 15 3 3 5.5-5.5" stroke="#2CC08F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </span>
+        <span class="brand-mark"><img src="assets/d1check-symbol.png" alt="" width="33" height="33" decoding="async"></span>
         <span class="brand-name"><b>관리자</b><span>Admin</span></span>
       </div>
       <button class="ghost" data-go="home">홈으로</button>
@@ -789,13 +760,7 @@ h1,h2,h3,p{margin:0}
   <section class="scr" id="scr-demand">
     <header class="topbar">
       <div class="brand">
-        <span class="brand-mark">
-          <svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-            <path d="M6 20.5a10 10 0 0 1 20 0" stroke="#FFC46B" stroke-width="2.6" stroke-linecap="round"/>
-            <path d="M8.5 24.5h15" stroke="#FFC46B" stroke-width="2.6" stroke-linecap="round" opacity=".5"/>
-            <path d="m12.5 15 3 3 5.5-5.5" stroke="#2CC08F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </span>
+        <span class="brand-mark"><img src="assets/d1check-symbol.png" alt="" width="33" height="33" decoding="async"></span>
         <span class="brand-name"><b>수요조사</b><span>Pilot</span></span>
       </div>
       <button class="ghost" data-go="home">홈으로</button>
