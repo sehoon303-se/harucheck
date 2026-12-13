@@ -309,7 +309,7 @@ h1,h2,h3,p{margin:0}
 .qr-card{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px;box-shadow:var(--sh)}
 .qr-card img{width:88px;height:88px;border-radius:10px;background:#fff;flex:none;border:1px solid var(--line2)}
 .qr-card b{display:block;font-size:13px;font-weight:800;letter-spacing:-.02em}
-.qr-card p{font-size:11px;color:var(--mute);margin-top:3px;line-height:1.5;word-break:break-all}
+.qr-card p{font-size:11px;color:var(--mute);margin-top:3px;line-height:1.5;letter-spacing:0;text-align:left;word-break:normal;overflow-wrap:anywhere}
 .qr-card .btn{height:34px;font-size:11.5px;margin-top:8px;border-radius:9px}
 .dm-count{display:flex;align-items:baseline;gap:6px}
 .dm-count b{font-size:22px;font-weight:800;letter-spacing:-.04em;color:var(--amber-dk)}
@@ -877,7 +877,7 @@ h1,h2,h3,p{margin:0}
           <img src="assets/harucheck-qr.png" alt="하루전체크 수요조사 QR 코드" width="88" height="88">
           <div style="flex:1;min-width:0">
             <b>QR을 찍으면 바로 열려요</b>
-            <p>sehoon303-se.github.io/harucheck/</p>
+            <p style="font-family:ui-monospace,Menlo,monospace;font-size:10.5px">sehoon303-se.github.io/harucheck/</p>
             <div class="btn-row" style="margin-top:6px">
               <button class="btn line sm" data-act="copy-link">링크 복사</button>
               <button class="btn navy sm" data-act="share-link">공유하기</button>
