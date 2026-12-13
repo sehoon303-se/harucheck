@@ -548,7 +548,7 @@ details.law-more[open]>summary:after{content:"－"}
   <div class="dk-points">
     <div><i>✓</i>5대 항목 · 사진과 수치로 정리한 리포트</div>
     <div><i>✓</i>계약 전날 밤, 카톡으로 도착</div>
-    <div><i>✓</i>동네 조사원에게 조사비 70% 정산</div>
+    <div><i>✓</i>동네 조사원에게 열람료 60% 정산</div>
   </div>
   <div class="dk-foot">© 2026 D1Check · 창원 파일럿 준비 중</div>
 </aside>
@@ -2342,7 +2342,7 @@ function admCard(r){
       <span class="chip ${st[1]}">${st[0]}</span>
     </div>
     <div class="adm-money"><span>조사비 ${W(p.price)}</span><em>업로드 ${ups.length}건 · 공개 ${pub.length} · 열람 ${views}건</em></div>
-    ${r.status==='waiting' ? `<div style="font-size:11px;color:#9A9488">아직 조사원이 수락하지 않았습니다.</div>` : ''}
+    ${r.status==='waiting' ? `<div style="font-size:11px;color:#9A9488">아직 참여한 조사원이 없습니다.</div>` : ''}
     ${r.status==='matched' ? `<div style="font-size:11px;color:#B4531A">조사원 조사 예정 · ${fmtDate(r.date)} 전날 밤</div>` : ''}
     ${r.status==='approved' && rep ? `<div class="btn-row"><button class="btn line sm" data-open-report="${rep.id}">승인된 리포트</button></div>` : ''}
     ${r.status==='rejected' ? `<div style="font-size:11px;color:#BF4E2E">반려 사유: ${esc(rep&&rep.rejectReason||'재조사 필요')}</div>` : ''}
