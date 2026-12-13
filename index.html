@@ -1702,6 +1702,12 @@ function migrate(s){
     s.uploads.forEach(u=>{ u.unlockedAt = ''; });
   }
   s.demands.forEach(d=>{ if(d.role === '조사원') d.role = '히어로'; });
+  (s.reports||[]).forEach(r=>{
+    if(typeof r.inspector === 'string'){
+      const nm = r.inspector.replace(/히어로|조사원/g,'').trim();
+      if(nm) r.inspector = '히어로 ' + nm;
+    }
+  });
   s.ledger.forEach(e=>{
     if(!e.verdict) e.verdict = 'pos';
     if(!e.price) e.price = e.amount;
@@ -1754,7 +1760,7 @@ function fmtDate(dateStr){
   const [y,m,d] = dateStr.split('-');
   return (+m)+'월 '+(+d)+'일';
 }
-const inspName = s => String(s||'하늘').replace(/^\s*히어로\s*|\s*히어로\s*$/,'');
+const inspName = s => String(s||'하늘').replace(/히어로|조사원/g,'').trim() || '하늘';
 const levelTag = lvl => ({good:['양호','good'],normal:['보통','normal'],warn:['주의','warn']})[lvl] || ['-','normal'];
 
 /* ── navigation ── */
@@ -1907,7 +1913,7 @@ function renderView(){
 
   const head = `
   <div class="vw-head">
-    <span class="badge">🧪 가려진 풍문 · 열람 전</span>
+    <span class="badge">🧪 가려진 풍문 · AI 편집 완료</span>
     <h1>${esc(r.complex)}</h1>
     <div class="vh-meta">
       <span>${p.ico} ${p.label}</span>
@@ -1929,7 +1935,7 @@ function renderView(){
       ${pend.length ? `<span>검수 중 ${pend.length}건</span>` : ''}
     </div>
     <div class="ms-tags">${Object.entries(tagCount).map(([t,n])=>`<span>${esc(t)} ${n}건</span>`).join('') || '<span>태그 없음</span>'}</div>
-    <div class="ms-note">긍정·부정 판정과 태그는 AI 법적 안전 편집 엔진이 사진·글을 먼저 분석해 붙입니다(주차·소음·조도·동선·공용부·주변환경). 부정 내용은 클릭 수를 낮추려고 열람비를 ${W(D1_CONFIG.VIEW_PRICE_NEGATIVE)}로 높였습니다. 사진 원본·본문·히어로 이름은 풍문을 열어야만 보입니다.${mine.length ? `<br><b style="color:#F7C67D">지금껏 연 풍문 ${mine.length}건 · ${W(spent)} 사용(데모)</b>` : ''}</div>
+    <div class="ms-note">긍정·부정 판정과 태그는 AI 법적 안전 편집 엔진이 사진·글을 먼저 분석해 붙입니다(주차·소음·조도·동선·공용부·주변환경). 부정 내용은 클릭 수를 낮추려고 열람비를 ${W(D1_CONFIG.VIEW_PRICE_NEGATIVE)}으로 높였습니다. 사진 원본·본문·히어로 이름은 풍문을 열어야만 보입니다.${mine.length ? `<br><b style="color:#F7C67D">지금껏 연 풍문 ${mine.length}건 · ${W(spent)} 사용(데모)</b>` : ''}</div>
   </div>`;
 
   const items = pub.map(u=>maskItem(u, r)).join('');
