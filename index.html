@@ -374,7 +374,7 @@ h1,h2,h3,p{margin:0}
 .law-banner{display:flex;gap:11px;align-items:flex-start;background:linear-gradient(150deg,#0F4A44,#0A3B36);color:#fff;border-radius:var(--r2);padding:15px 16px;box-shadow:var(--sh2)}
 .law-banner .lb-ico{width:34px;height:34px;border-radius:11px;background:rgba(247,198,125,.16);border:1px solid rgba(247,198,125,.35);display:grid;place-items:center;font-size:16px;flex:none}
 .law-banner b{display:block;font-size:13px;font-weight:800;letter-spacing:-.02em}
-.law-banner p{font-size:11.5px;color:#BFD6CF;line-height:1.6;margin-top:3px}
+.law-banner p{font-size:11.5px;color:#BFD6CF;line-height:1.6;margin-top:3px;word-break:keep-all}
 .law-grid{display:grid;gap:8px;margin-top:11px}
 .law-card{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 13px 12px 15px;box-shadow:var(--sh);overflow:hidden}
 .law-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--forest)}
@@ -387,7 +387,7 @@ h1,h2,h3,p{margin:0}
 .law-badge{font-size:9.5px;font-weight:800;color:var(--warn);background:var(--warn-bg);height:18px;padding:0 7px;border-radius:5px;display:inline-flex;align-items:center;white-space:nowrap;flex:none}
 .law-art{font:600 10px var(--mono);color:#8A6530;line-height:1.6;letter-spacing:0;margin-top:6px;word-break:keep-all}
 .law-case{font-size:10px;color:var(--mute);line-height:1.55;margin-top:1px;letter-spacing:0;word-break:keep-all}
-.law-keep{font-size:11.5px;color:var(--ink2);line-height:1.55;margin-top:7px;padding-top:7px;border-top:1px dashed var(--line2);letter-spacing:-.01em}
+.law-keep{font-size:11.5px;color:var(--ink2);line-height:1.55;margin-top:7px;padding-top:7px;border-top:1px dashed var(--line2);letter-spacing:-.01em;word-break:keep-all;overflow-wrap:break-word}
 .law-keep b{color:var(--forest);font-weight:800}
 details.law-more{margin-top:9px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--sh);overflow:hidden}
 details.law-more>summary{list-style:none;cursor:pointer;padding:13px 14px;font-size:12.5px;font-weight:800;color:var(--ink2);display:flex;align-items:center;gap:8px;letter-spacing:-.02em}
@@ -739,7 +739,7 @@ details.law-more[open]>summary:after{content:"－"}
           <span class="lb-ico">⚖️</span>
           <div>
             <b>D1체크는 중개하지 않습니다</b>
-            <p>매물 소개·거래조건 조율·시세·권리 판단·계약 추천은 하지 않습니다(공인중개사법 제2조·제9조·제48조). 조사원은 공도·인도·공개 주차장 등 열린 곳에서만 관찰하고, 공동현관·지하주차장·계단 등 단지 내부에는 들어가지 않습니다(형법 제319조, 대법원 2023도16019). 리포트에는 특정 동·호수·입주민·차량 번호판을 적지 않으며, 의뢰인 1인에게만 비공개로 전달합니다(정보통신망법 제70조·개인정보보호법 제17조).</p>
+            <p>매물 소개·거래조건 조율·시세·권리 판단·계약 추천은 하지 않습니다(공인중개사법 제2조·제9조). 공동현관·지하주차장 등 단지 내부에는 들어가지 않고, 특정 동·호수·입주민·차량 번호판은 적지 않습니다(형법 제319조 · 정보통신망법 제70조).</p>
           </div>
         </div>
       </div>
