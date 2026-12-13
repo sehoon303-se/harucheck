@@ -1573,7 +1573,7 @@ function reportHTML(rep){
       <div class="rc-head">
         <span class="rc-ico" style="background:var(--mint-bg)">🚇</span>
         <div><b>3. 아침 출근 &amp; 생활 동선</b><span>07:30 ~ 08:30 기준</span></div>
-        <em class="tag ${cc}">${com.min?'':'미조사'}</em>
+        ${com.min?'':`<em class="tag ${cc}">미조사</em>`}
       </div>
       ${com.min?`
       <div class="metrics">
