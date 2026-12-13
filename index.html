@@ -687,7 +687,7 @@ details.law-more[open]>summary:after{content:"－"}
         <div class="hero-body">
           <div class="hero-logo"><picture><source srcset="assets/logo-lockup.webp" type="image/webp"><img src="assets/logo-lockup.png" alt="D1체크 하루전체크 로고" width="150" height="107" decoding="async" fetchpriority="high"></picture></div>
           <span class="hero-badge"><i></i>창원 파일럿 준비 중</span>
-          <h1>낮에 못 본 그 집의<br>밤과 아침,<br><em>계약 하루 전</em> 대신 봐드립니다</h1>
+          <h1>낮에 못 본 그 집과 그 제품,<br>결정 <em>하루 전</em>에<br>대신 봐드립니다</h1>
           <p>집 계약부터 제품·기기 구매까지 — 결정 하루 전, 진짜 풍문을 대신 확인합니다. 밤 22~24시 주차·소음과 아침 출근 동선, 로봇청소기 3개월 실사용의 소음·내구성·AS까지. 여러 히어로의 관찰을 AI가 번호판·얼굴·개인정보를 가리고 <b style="display:inline;font-weight:800;color:#F7C67D">긍정·부정으로 나눠</b> 먼저 보여 드립니다. 의뢰비 10,000원, 긍정 풍문 5,000원 · 부정 풍문 10,000원에 열어보세요.</p>
           <div class="hero-btns">
             <button class="btn amber" data-go="order">의뢰 신청하기</button>
@@ -981,7 +981,7 @@ details.law-more[open]>summary:after{content:"－"}
             <div><b id="ins-open">0</b><span>참여 가능</span></div>
           </div>
         </div>
-        <p style="font-size:11px;color:#87806F;margin-top:9px;line-height:1.55">밤 22~24시 / 아침 07:30~08:30 방문 · 공도와 공개 주차장에서만 촬영 · 특정 호수 비방 금지</p>
+        <p style="font-size:11px;color:#87806F;margin-top:9px;line-height:1.55">집·부동산은 밤 22~24시 / 아침 07:30~08:30 방문 · 공도와 공개 주차장에서만 촬영. 제품·기기는 실사용 조건 그대로 확인 · 판매처·개인 비방 금지</p>
         <div class="notice" style="margin-top:10px;align-items:flex-start">
           <span class="n-ico">💰</span>
           <span><b>내 적립금은 이렇게 쌓입니다</b> — 긍정 풍문은 열람 1건당 3,000원, 부정 풍문은 6,000원.<br>열람비와의 차액은 번호판·얼굴 모자이크, 동·호수 비식별 등 <b>AI 법적 안전 편집·검수 비용</b>으로 사용됩니다.</span>
@@ -1025,6 +1025,11 @@ details.law-more[open]>summary:after{content:"－"}
             <p class="law-art">개인정보보호법 제15조·제17조·제26조</p>
             <p class="law-keep">비공개 링크로만 전달하고, 원본 사진·측정값은 30일 뒤 파기합니다. 검수는 이 4가지를 확인한 뒤 승인합니다.</p>
           </div>
+          <div class="law-card b1">
+            <div class="law-top"><span class="law-no">05</span><b>제품·기기는 실제 사용 경험만</b></div>
+            <p class="law-art">정보통신망법 제70조 · 형법 제307조 · 개인정보보호법 제25조·제26조</p>
+            <p class="law-keep">써 보지 않은 제품은 올리지 않고, 판매처·제조사를 지목한 비방과 출처 없는 허위·과장은 검수에서 반려합니다. 송장·주문서·연락처는 AI가 먼저 가립니다.</p>
+          </div>
         </div>
       </section>
 
@@ -1038,7 +1043,7 @@ details.law-more[open]>summary:after{content:"－"}
       <button class="icon-btn" data-go="inspector" aria-label="뒤로">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#152925" stroke-width="2" stroke-linecap="round"><path d="m15 18-6-6 6-6"/></svg>
       </button>
-      <span class="rt-title">현장 체크리스트</span>
+      <span class="rt-title">현장·실사용 체크리스트</span>
       <span style="width:38px"></span>
     </header>
     <div class="scroll">
@@ -1604,7 +1609,7 @@ const CAT_OPTS = {
   other: ['testdrive','history']
 };
 const catOf = x => CATS[(x && x.category) || 'estate'] || CATS.estate;
-const isProdCat = x => ((x && x.category) || 'estate') !== 'estate';
+const isProdCat = x => ((x && (x.category || x.cat)) || 'estate') !== 'estate';
 const STATUS = {
   waiting:  ['매칭 대기','w'],
   matched:  ['현장 확인 예정','m'],
@@ -1718,24 +1723,24 @@ function demoProductUploads(){
     {
       id:'u7', reqId:'r5', slot:0, inspectorId:'b', inspectorName:'하늘', period:'use', cat:'product', at: plus(1)+' 20:10',
       photos: demoPhotos(3,'product'),
-      note:'3개월동안 매일 한 번씩 돌려 봤습니다. 거실 24평 기준 1회 청소에 68분, 물결레 모드 소음은 평균 52dB였습니다. 2주에 한 번 먼지를 터러 주면 흡입력은 그대로였고 3개월 동안 고장은 없었습니다. AS는 채팅 상담 후 이틀 만에 교체 부품을 받았습니다.',
-      summary:'물결레 소음은 조용한 편, 3개월 내구성과 AS 응대 모두 무난합니다.',
+      note:'3개월동안 매일 한 번씩 돌려 봤습니다. 거실 24평 기준 1회 청소에 68분, 물걸레 모드 소음은 평균 52dB였습니다. 2주에 한 번 먼지를 터러 주면 흡입력은 그대로였고 3개월 동안 고장은 없었습니다. AS는 채팅 상담 후 이틀 만에 교체 부품을 받았습니다.',
+      summary:'물걸레 소음은 조용한 편, 3개월 내구성과 AS 응대 모두 무난합니다.',
       answers:{
         use:{months:3, freq:'매일 1회', noise:52, runtime:68, level:'good', note:'1회 68분, 평균 52dB. 밤에는 돌리지 않는 걸 권합니다.'},
         durab:{state:'양호', wear:'브러시 마모 적음', level:'good', note:'3개월 사용 후에도 흡입력 차이를 느끼지 못했습니다.'},
         asvc:{state:'양호', days:2, level:'good', note:'채팅 상담 후 이틀 만에 교체 부품 수령.'},
         value:{state:'보통', level:'normal', note:'구성은 무난하지만 소모품 주기는 짧은 편입니다.'},
-        good:{level:'good', note:'공개 카페 글에서 물결레 소음이 크지 않다는 언급 3건을 확인했습니다.', highlights:['물결레 소음 조용','AS 응대 빠름']}
+        good:{level:'good', note:'공개 카페 글에서 물걸레 소음이 크지 않다는 언급 3건을 확인했습니다.', highlights:['물걸레 소음 조용','AS 응대 빠름']}
       },
       status:'approved', reviewedAt: plus(1)+' 21:00', rejectReason:'', unlockedAt:''
     },
     {
       id:'u8', reqId:'r5', slot:1, inspectorId:'c', inspectorName:'보라', period:'use', cat:'product', at: plus(1)+' 20:40',
       photos: demoPhotos(2,'product'),
-      note:'같은 모델을 4개월 썼습니다. 3개월이 지나면서 물탱크 냄새가 났고 물결레 패드를 두 번 갈았습니다. AS는 상담 연결까지 18분, 기사 방문은 6일 걸렸습니다. 앱 업데이트 후 저장한 지도가 한 번 초기화됐습니다.',
-      summary:'소모품과 AS 대기 시간이 아쉽습니다. 물결레를 자주 쓰는 집이라면 확인해 보세요.',
+      note:'같은 모델을 4개월 썼습니다. 3개월이 지나면서 물탱크 냄새가 났고 물걸레 패드를 두 번 갈았습니다. AS는 상담 연결까지 18분, 기사 방문은 6일 걸렸습니다. 앱 업데이트 후 저장한 지도가 한 번 초기화됐습니다.',
+      summary:'소모품과 AS 대기 시간이 아쉽습니다. 물걸레를 자주 쓰는 집이라면 확인해 보세요.',
       answers:{
-        use:{months:4, freq:'주 5회', noise:58, runtime:74, level:'normal', note:'물결레 모드 58dB, 1회 74분. 낮에만 돌릴 만합니다.'},
+        use:{months:4, freq:'주 5회', noise:58, runtime:74, level:'normal', note:'물걸레 모드 58dB, 1회 74분. 낮에만 돌릴 만합니다.'},
         durab:{state:'주의', wear:'물탱크 냄새 · 패드 2회 교체', level:'warn', note:'3개월 후 물탱크 냄새가 났고 패드 이음음도 생겼습니다.'},
         asvc:{state:'주의', days:6, level:'warn', note:'상담 연결 18분, 기사 방문 6일 소요.'},
         value:{state:'보통', level:'normal', note:'소모품 주기가 짧아 유지비가 붙습니다.'},
@@ -2548,7 +2553,7 @@ function openCheck(reqId){
       ${prod ? prodChecklistBlocks(p) : ''}
       <div class="ck-block">
         <div class="ck-head"><span class="ck-ico">📝</span><div><b>한 줄 총평</b><span>열람한 의뢰인이 가장 먼저 봅니다</span></div></div>
-        <div class="fld"><textarea id="ck-summary" placeholder="예: 밤 주차·소음 모두 기준 이내, 아침 이동 18분. 무난한 단지입니다."></textarea></div>
+        <div class="fld"><textarea id="ck-summary" placeholder="${prod ? '예: 3개월 실사용 소음은 기준 이내, 내구성·AS 응대 무난합니다.' : '예: 밤 주차·소음 모두 기준 이내, 아침 이동 18분. 무난한 단지입니다.'}"></textarea></div>
       </div>
 
       <div class="legal-check">
