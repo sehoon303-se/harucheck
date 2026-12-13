@@ -610,7 +610,7 @@ details.law-more[open]>summary:after{content:"－"}
   <div class="dk-points">
     <div><i>✓</i>5대 항목 · 사진과 수치로 정리한 리포트</div>
     <div><i>✓</i>계약 전날 밤, 카톡으로 도착</div>
-    <div><i>✓</i>동네 히어로에게 열람소득 60% 정산</div>
+    <div><i>✓</i>동네 히어로에게 열람 1건당 3,000원~ 적립</div>
   </div>
   <div class="dk-foot">© 2026 D1Check · 창원 파일럿 준비 중</div>
 </aside>
@@ -712,7 +712,7 @@ details.law-more[open]>summary:after{content:"－"}
         <div class="flow" style="margin-top:12px">
           <div class="flow-step"><span class="flow-n">1</span><div><b>히어로 B~E가 같은 의뢰에 각자 올림</b><p>한 사람이 찍은 한 장이 아니라, 서로 다른 시선의 관찰이 쌓입니다.</p></div></div>
           <div class="flow-step"><span class="flow-n">2</span><div><b>AI 모자이크·비식별 · 긍정/부정 자동 판정</b><p>번호판·얼굴은 가리고 동·호수·실명은 지운 뒤, “22시 기준 주차 자리 3개 비어 있음”처럼 수치만 남긴 한 줄 요약을 붙입니다.</p></div></div>
-          <div class="flow-step"><span class="flow-n">3</span><div><b>궁금한 풍문만 골라 열기</b><p>긍정 5,000원은 히어로 3,000원·D1체크 2,000원, 부정 10,000원은 히어로 6,000원·D1체크 4,000원으로 나뉩니다. 부정은 클릭 수를 낮추려 열람비를 높였습니다.</p></div></div>
+          <div class="flow-step"><span class="flow-n">3</span><div><b>궁금한 풍문만 골라 열기</b><p>긍정 풍문은 5,000원, 부정 풍문은 10,000원에 열립니다. 열람할 때마다 그 히어로에게 적립금이 쌓이고, 남은 금액은 AI 편집·검수 비용으로 쓰입니다. 부정은 클릭 수를 낮추려 열람비를 높였습니다.</p></div></div>
         </div>
         <div class="notice" style="margin-top:10px">
           <span class="n-ico">🧪</span>
@@ -806,10 +806,10 @@ details.law-more[open]>summary:after{content:"－"}
         <div class="sec-h"><h2>의뢰비와 열람비</h2><span class="more">테스트 모드</span></div>
         <div class="price-card">
           <div class="pc-row"><span>의뢰비 — 밤·아침·풀 모두 같은 값</span><b>10,000원</b></div>
-          <div class="pc-row pos"><span>긍정 풍문 열람비</span><b>5,000원</b><em>히어로 3,000 · D1체크 2,000</em></div>
-          <div class="pc-row neg"><span>부정 풍문 열람비 (할증)</span><b>10,000원</b><em>히어로 6,000 · D1체크 4,000</em></div>
+          <div class="pc-row pos"><span>긍정 풍문 열람비</span><b>5,000원</b><em>히어로 적립 3,000원</em></div>
+          <div class="pc-row neg"><span>부정 풍문 열람비 (할증)</span><b>10,000원</b><em>히어로 적립 6,000원</em></div>
         </div>
-        <p class="lead" style="margin-top:9px;font-size:11.5px">부정적 내용은 열람비를 두 배로 올려 무분별한 클릭을 줄입니다. 열람료의 60%가 히어로에게, 40%가 D1체크로 돌아갑니다.</p>
+        <p class="lead" style="margin-top:9px;font-size:11.5px">부정적 내용은 열람비를 두 배로 올려 무분별한 클릭을 줄입니다. 열람비에서 히어로 적립금을 뺀 차액은 차량 번호판·얼굴 자동 모자이크와 동·호수 비식별 등 <b style="display:inline;font-weight:800">AI 법적 안전 편집·검수 비용</b>으로 사용됩니다.</p>
         <div class="prods" style="margin-top:12px">
           <button class="prod" data-order="night">
             <span class="p-ico">🌙</span>
@@ -980,6 +980,10 @@ details.law-more[open]>summary:after{content:"－"}
           </div>
         </div>
         <p style="font-size:11px;color:#87806F;margin-top:9px;line-height:1.55">밤 22~24시 / 아침 07:30~08:30 방문 · 공도와 공개 주차장에서만 촬영 · 특정 호수 비방 금지</p>
+        <div class="notice" style="margin-top:10px;align-items:flex-start">
+          <span class="n-ico">💰</span>
+          <span><b>내 적립금은 이렇게 쌓입니다</b> — 긍정 풍문은 열람 1건당 3,000원, 부정 풍문은 6,000원.<br>열람비와의 차액은 번호판·얼굴 모자이크, 동·호수 비식별 등 <b>AI 법적 안전 편집·검수 비용</b>으로 사용됩니다.</span>
+        </div>
         <div style="margin-top:10px">
           <div class="flabel" style="margin-bottom:5px">데모 · 히어로 전환 <span class="hint">같은 의뢰에 여러 명이 올리는 걸 체험</span></div>
           <div class="insp-switch" id="ins-switch"></div>
@@ -1022,7 +1026,7 @@ details.law-more[open]>summary:after{content:"－"}
         </div>
       </section>
 
-      <footer class="foot"><p>열람 1건당 <b>긍정 3,000원 · 부정 6,000원</b> 적립 (D1체크 40%)<br>승인 전 업로드는 의뢰인에게 가려서도 보이지 않습니다.</p></footer>
+      <footer class="foot"><p>열람 1건당 <b>긍정 3,000원 · 부정 6,000원</b> 적립<br>열람비와 적립금의 차액은 번호판·얼굴 모자이크, 동·호수 비식별 등 AI 법적 안전 편집·검수 비용으로 쓰입니다.<br>승인 전 업로드는 의뢰인에게 가려서도 보이지 않습니다.</p></footer>
     </div>
   </section>
 
@@ -1926,7 +1930,7 @@ function renderView(){
     </div>
   </div>
   <div class="pad" style="padding-top:0">
-    <div class="demo-strip"><i></i><span><b>테스트 모드</b> — 열람 버튼을 눌러도 돈은 나가지 않습니다. 히어로 적립·D1체크 몫은 이 기기의 데모 원장에만 기록됩니다.</span></div>
+    <div class="demo-strip"><i></i><span><b>테스트 모드</b> — 열람 버튼을 눌러도 돈은 나가지 않습니다. 히어로 적립금은 이 기기의 데모 원장에만 기록됩니다.</span></div>
   </div>`;
 
   const sum = `
@@ -1999,7 +2003,7 @@ function maskItem(u, r){
       <div><div class="dt-h">히어로 본문</div><p>${esc(u.note||'본문이 없습니다.')}</p></div>
       <div><div class="dt-h">히어로 메모 · ${esc(u.inspectorName)}</div><p>${esc(u.summary||'')}</p></div>
       ${bullets.length ? `<ul>${bullets.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>` : ''}
-      <div class="ledger-line"><span>${isNeg(u)?'부정':'긍정'} 풍문 ${W(c.price)} 열람 · 히어로 ${esc(u.inspectorName)} 적립 ${W(c.up)}</span><em>D1체크 ${W(c.pf)} · 테스트</em></div>
+      <div class="ledger-line"><span>풍문 열람 완료 · 히어로 ${esc(u.inspectorName)} 적립 ${W(c.up)}</span><em>테스트</em></div>
       <div class="btn-row">
         <button class="btn line sm" data-open-report="u:${u.id}">리포트 형식으로 보기</button>
         <button class="btn line sm" data-photo="${u.id}:0">사진 크게</button>
@@ -2026,11 +2030,9 @@ function askUnlock(uploadId){
     <div class="paybox">
       <div class="pb-main"><span>${neg?'부정 풍문 열람비':'긍정 풍문 열람비'}</span><b>${W(c.price)}</b></div>
       ${neg?`<div class="pb-row"><span>부정 내용 할증</span><em>긍정 ${W(D1_CONFIG.VIEW_PRICE_POSITIVE)}의 2배 · 클릭 억제용</em></div>`:''}
-      <div class="pb-row"><span>히어로 적립 (${PCT(D1_CONFIG.UPLOADER_SHARE)})</span><b>${W(c.up)}</b></div>
-      <div class="pb-row"><span>D1체크 몫 (${PCT(D1_CONFIG.PLATFORM_SHARE)})</span><b>${W(c.pf)}</b></div>
       <div class="pb-row"><span>결제 수단</span><em>테스트 모드 · 카드·계좌 연결 없음</em></div>
     </div>
-    <div class="pay-note">데모 결제입니다. 실제 돈이 오가지 않고, 아래 금액은 이 기기의 정산 원장에만 기록됩니다.</div>
+    <div class="pay-note">데모 결제입니다. 실제 돈이 오가지 않고, 아래 금액은 이 기기의 정산 원장에만 기록됩니다. 히어로 적립금을 뺀 차액은 번호판·얼굴 모자이크와 동·호수 비식별 등 AI 법적 안전 편집·검수 비용으로 사용됩니다.</div>
     <button class="btn amber full" data-confirm-unlock="${u.id}">${W(c.price)} 내고 풍문 열기 (테스트)</button>
     <button class="btn line full" data-close-sheet="1">취소</button>
     ${disclaimerBox('sm')}`);
@@ -2049,7 +2051,7 @@ function unlockUpload(uploadId){
   save();
   closeSheet();
   renderView();
-  toast(`${isNeg(u)?'부정':'긍정'} 풍문 열람 완료 · 히어로 ${W(c.up)} / D1체크 ${W(c.pf)} 적립 (테스트)`);
+  toast(`${isNeg(u)?'부정':'긍정'} 풍문 열람 완료 · 히어로 ${W(c.up)} 적립 (테스트)`);
 }
 function openPhoto(uploadId, idx){
   const u = S.uploads.find(x=>x.id === uploadId);
@@ -2211,6 +2213,7 @@ function openCheck(reqId){
         <div class="ai-step"><i>1</i><div><b>차량 번호판·인물 얼굴 모자이크</b><span id="ck-ai-1">사진을 넣으면 자동 처리</span></div><em id="ck-ai-1-st">대기</em></div>
         <div class="ai-step"><i>2</i><div><b>동·호수·실명·비방 표현 비식별</b><span>본문에서 사람을 특정할 수 있는 표현을 지웁니다</span></div><em id="ck-ai-2-st">자동</em></div>
         <div class="ai-step"><i>3</i><div><b>긍정/부정 자동 판정</b><span id="ck-ai-3">판정에 따라 열람비 5,000원 / 10,000원</span></div><em id="ck-ai-3-st">자동</em></div>
+        <p style="font-size:10.5px;color:#146B58;line-height:1.55;margin:0">이 AI 편집·검수 비용은 열람비와 내 적립금(긍정 3,000원 / 부정 6,000원)의 차액에서 충당됩니다.</p>
         <p class="law-foot" style="margin:0">AI가 먼저 가리고 관리자가 한 번 더 검수합니다. 그래도 올린 내용의 최종 책임은 작성자(히어로) 본인에게 있습니다.</p>
       </div>
       <div class="ck-block">
@@ -2291,7 +2294,8 @@ function openCheck(reqId){
           <div><span>긍정 풍문 · 열람 ${W(D1_CONFIG.VIEW_PRICE_POSITIVE)}</span><b>히어로 ${W(cutOf('pos').up)}</b></div>
           <div><span>부정 풍문 · 열람 ${W(D1_CONFIG.VIEW_PRICE_NEGATIVE)}</span><b>히어로 ${W(cutOf('neg').up)}</b></div>
         </div>
-        <p style="font-size:10px;color:#9A9488;text-align:center;line-height:1.5;margin:0">열람될 때마다 적립됩니다 · D1체크 몫 ${PCT(D1_CONFIG.PLATFORM_SHARE)} · 테스트 모드</p>
+        <p style="font-size:10px;color:#9A9488;text-align:center;line-height:1.5;margin:0">열람될 때마다 적립됩니다 · 테스트 모드</p>
+        <p style="font-size:10px;color:#146B58;text-align:center;line-height:1.5;margin:0">열람비와 적립금의 차액은 번호판·얼굴 모자이크 · 동·호수 비식별 등 AI 법적 안전 편집·검수 비용입니다.</p>
         <button class="btn mint full" type="submit">업로드하고 검수 요청</button>
       </div>
     </form>`;
