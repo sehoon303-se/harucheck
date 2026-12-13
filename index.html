@@ -1269,6 +1269,10 @@ details.law-more[open]>summary:after{content:"－"}
 /* ══════════════════════════════════════════════
    D1Check demo app · localStorage only
    ══════════════════════════════════════════════ */
+/* QA hook — 화면 오류를 조용히 모아 둡니다(콘솔 오류 0건 확인용) */
+window.__hcErrs = window.__hcErrs || [];
+window.addEventListener('error', e => window.__hcErrs.push(String((e && e.message) || e)));
+window.addEventListener('unhandledrejection', e => window.__hcErrs.push('promise: ' + String((e && e.reason) || e)));
 const LS_KEY = 'harucheck.v1';
 const W = n => (Number(n)||0).toLocaleString('ko-KR') + '원';
 const pad2 = n => String(n).padStart(2,'0');
