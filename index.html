@@ -474,7 +474,7 @@ details.law-more[open]>summary:after{content:"－"}
 .lightbox img{width:100%;border-radius:14px;display:block;background:#EFEAE0}
 .lightbox figcaption{font-size:10.5px;color:var(--mute);margin-top:8px;line-height:1.5}
 
-/* ── 조사원 전환 · 슬롯 ── */
+/* ── 히어로 전환 · 슬롯 ── */
 .insp-switch{display:flex;gap:5px;overflow-x:auto;padding:2px 0;scrollbar-width:none}
 .insp-switch::-webkit-scrollbar{display:none}
 .insp-switch button{flex:none;height:32px;padding:0 11px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:11.5px;font-weight:800;color:var(--mute)}
@@ -501,6 +501,68 @@ details.law-more[open]>summary:after{content:"－"}
   opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;text-align:center;line-height:1.45;
 }
 .toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ── AI 법적 안전 편집 · 모자이크 표시 ── */
+.ai-chips{display:flex;flex-wrap:wrap;gap:4px;padding:8px 13px 0}
+.ai-chips.sm{padding:0}
+.ai-chip{display:inline-flex;align-items:center;gap:3px;height:20px;padding:0 6px;border-radius:6px;background:#EAF3EE;color:#146B58;font-size:9.5px;font-weight:800}
+.ai-chip i{font-style:normal;font-size:9px;color:#1F8A72}
+.photo-grid button{position:relative}
+.aimask-tag{position:absolute;left:4px;bottom:4px;z-index:2;height:16px;padding:0 5px;border-radius:4px;background:rgba(10,59,54,.84);color:#F7C67D;font-size:8.5px;font-weight:800;display:inline-flex;align-items:center;letter-spacing:-.02em}
+.ai-block{display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:13px;box-shadow:var(--sh)}
+.ai-step{display:flex;gap:9px;align-items:flex-start;background:#F7FBF9;border:1px solid #E3EFEA;border-radius:10px;padding:9px 10px}
+.ai-step i{width:19px;height:19px;border-radius:6px;background:var(--night);color:#F7C67D;font-style:normal;font:800 10px var(--mono);display:grid;place-items:center;flex:none;margin-top:1px}
+.ai-step div{flex:1;min-width:0}
+.ai-step b{display:block;font-size:12.5px;font-weight:800;letter-spacing:-.02em}
+.ai-step span{display:block;font-size:10.5px;color:var(--mute);line-height:1.5;margin-top:2px;word-break:keep-all}
+.ai-step em{font-style:normal;font-size:9.5px;font-weight:800;color:#9A9488;background:#F3EFE5;border-radius:5px;height:18px;padding:0 6px;display:inline-flex;align-items:center;flex:none}
+.ai-step em.on{color:var(--mint-dk);background:var(--mint-bg)}
+.ai-note{font-size:11px!important;color:#4E6B62!important}
+.sur-note{margin:9px 13px 0;padding:7px 9px;border-radius:8px;background:var(--orange-bg);color:var(--orange-dk);font-size:10px;font-weight:800;line-height:1.45;word-break:keep-all}
+.mitem.is-neg{border-color:#F3DBCB}
+
+/* ── 면책 및 이용 고지 ── */
+.disc{background:#FFF8F1;border:1px solid #F3DDC9;border-radius:12px;padding:12px 13px}
+.disc b{display:block;font-size:11.5px;font-weight:900;color:#A2542A;letter-spacing:-.01em}
+.disc p{font-size:10.5px;color:#7A5B45;line-height:1.62;margin-top:5px;word-break:keep-all}
+.disc .disc-sub{color:#8A6530}
+.disc.big{background:#FDF4E9;border-color:#EEDCBE;padding:15px 16px;border-radius:16px;box-shadow:var(--sh)}
+.disc.big b{font-size:13px;color:#8A4A20}
+.disc.big p{font-size:11.5px;color:#6B5A44}
+.disc.sm{margin-top:2px}
+
+/* ── 가격표 ── */
+.price-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
+.pc-row{display:flex;align-items:center;gap:8px;padding:12px 13px;font-size:12px;font-weight:700;color:var(--ink2);border-top:1px solid var(--line2)}
+.pc-row:first-child{border-top:0;background:#FCFAF4}
+.pc-row span{flex:1;min-width:0;word-break:keep-all}
+.pc-row b{font-size:14.5px;font-weight:800;letter-spacing:-.03em;white-space:nowrap}
+.pc-row em{display:block;font-style:normal;font-size:9.5px;color:var(--mute);font-weight:600;margin-top:2px;text-align:right}
+.pc-row.neg b{color:var(--orange-dk)}
+.pc-row.pos b{color:var(--mint-dk)}
+
+/* ── 스폰서 광고 ── */
+.adcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 11px 8px;box-shadow:var(--sh)}
+.ad-label{display:flex;align-items:center;gap:5px;margin-bottom:6px}
+.ad-label b{font:800 8.5px var(--mono);letter-spacing:.12em;color:#fff;background:#9A9488;border-radius:4px;padding:2px 5px}
+.ad-label span{font-size:9px;font-weight:800;color:#9A9488;letter-spacing:-.01em}
+.ad-body{display:flex;align-items:center;gap:9px;width:100%;text-align:left}
+.ad-tag{flex:none;height:34px;min-width:34px;padding:0 8px;border-radius:9px;background:var(--amber-bg);color:var(--amber-dk);font-size:10.5px;font-weight:900;display:inline-flex;align-items:center;justify-content:center}
+.ad-main{flex:1;min-width:0}
+.ad-main b{display:block;font-size:11.5px;font-weight:800;letter-spacing:-.02em;line-height:1.4;color:var(--ink)}
+.ad-main span{display:block;font-size:9.5px;color:var(--mute);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ad-cta{flex:none;height:26px;padding:0 9px;border-radius:7px;background:var(--night);color:#fff;font-size:10px;font-weight:800;display:inline-flex;align-items:center}
+.ad-note{font-size:8.5px;color:#A79E8C;line-height:1.4;margin-top:6px;letter-spacing:-.01em}
+.ad-row{box-shadow:none}
+
+/* ── 히어로 수익 · 원장 ── */
+.pay-pair{display:flex;flex-direction:column;gap:5px}
+.pay-pair div{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border-radius:10px;background:#fff;border:1px solid var(--line)}
+.pay-pair span{font-size:11px;color:var(--mute);font-weight:700}
+.pay-pair b{font-size:13px;font-weight:800;color:var(--mint-dk)}
+.led-v{font-style:normal;font-weight:900;font-size:9.5px;border-radius:4px;padding:1px 4px;margin-right:3px}
+.led-v.neg{background:var(--orange-bg);color:var(--orange-dk)}
+.led-v.pos{background:var(--mint-bg);color:var(--mint-dk)}
 
 /* ── desktop ── */
 .desk{display:none}
@@ -548,7 +610,7 @@ details.law-more[open]>summary:after{content:"－"}
   <div class="dk-points">
     <div><i>✓</i>5대 항목 · 사진과 수치로 정리한 리포트</div>
     <div><i>✓</i>계약 전날 밤, 카톡으로 도착</div>
-    <div><i>✓</i>동네 조사원에게 열람료 60% 정산</div>
+    <div><i>✓</i>동네 히어로에게 열람소득 60% 정산</div>
   </div>
   <div class="dk-foot">© 2026 D1Check · 창원 파일럿 준비 중</div>
 </aside>
@@ -620,7 +682,7 @@ details.law-more[open]>summary:after{content:"－"}
           <div class="hero-logo"><picture><source srcset="assets/logo-lockup.webp" type="image/webp"><img src="assets/logo-lockup.png" alt="D1체크 하루전체크 로고" width="150" height="107" decoding="async" fetchpriority="high"></picture></div>
           <span class="hero-badge"><i></i>창원 파일럿 준비 중</span>
           <h1>낮에 못 본 그 집의<br>밤과 아침,<br><em>계약 하루 전</em> 대신 봐드립니다</h1>
-          <p>밤 22~24시 주차·소음, 아침 07:30~08:30 출근 동선까지 — 여러 조사원의 관찰을 <b style="display:inline;font-weight:800;color:#F7C67D">긍정·부정으로 가려서</b> 먼저 보여 드리고, 원하는 결과만 1,000원에 열람합니다.</p>
+          <p>밤 22~24시 주차·소음, 아침 07:30~08:30 출근 동선까지 — 여러 히어로의 관찰을 AI가 번호판·얼굴을 가리고 <b style="display:inline;font-weight:800;color:#F7C67D">긍정·부정으로 나눠</b> 먼저 보여 드립니다. 의뢰비 10,000원, 긍정 풍문 5,000원 · 부정 풍문 10,000원에 열어보세요.</p>
           <div class="hero-btns">
             <button class="btn amber" data-go="order">의뢰 신청하기</button>
             <button class="btn ghost-w" data-open-report="p1">샘플 리포트</button>
@@ -629,9 +691,9 @@ details.law-more[open]>summary:after{content:"－"}
       </div>
 
       <div class="stats">
-        <div><b>5가지</b><span>현장 체크 항목</span></div>
-        <div><b>조사원 4명</b><span>한 의뢰에 동시 조사</span></div>
-        <div><b>1,000원</b><span>원하는 결과만 열람</span></div>
+        <div><b>의뢰비 10,000원</b><span>밤·아침·풀 동일</span></div>
+        <div><b>히어로 4명</b><span>한 의뢰에 동시 확인</span></div>
+        <div><b>5,000원~</b><span>가려진 풍문 열기</span></div>
       </div>
 
       <section class="sec">
@@ -645,16 +707,26 @@ details.law-more[open]>summary:after{content:"－"}
       </section>
 
       <section class="sec">
-        <div class="sec-h"><h2>가려서 먼저, 고른 것만 열람</h2><span class="more">열람 1건 1,000원</span></div>
-        <p class="lead">한 의뢰에 B·C·D·E 조사원이 각자 사진과 관찰 글을 올립니다. 앱이 먼저 긍정·부정과 주제 태그, 한 줄 요약만 보여 드리고 — 사진과 본문은 열람할 때 공개됩니다.</p>
+        <div class="sec-h"><h2>가려진 풍문, 열어볼까요?</h2><span class="more">긍정 5,000 · 부정 10,000원</span></div>
+        <p class="lead">한 의뢰에 B·C·D·E 히어로가 각자 사진과 관찰 글을 올립니다. AI가 먼저 번호판·얼굴을 가리고 긍정·부정과 주제 태그, 한 줄 요약만 보여 드리고 — 사진과 본문은 풍문을 열 때 공개됩니다.</p>
         <div class="flow" style="margin-top:12px">
-          <div class="flow-step"><span class="flow-n">1</span><div><b>조사원 B~E가 같은 의뢰에 각자 올림</b><p>한 사람이 찍은 한 장이 아니라, 서로 다른 시선의 관찰이 쌓입니다.</p></div></div>
-          <div class="flow-step"><span class="flow-n">2</span><div><b>긍정·부정 · 태그 · 한 줄 요약만 먼저</b><p>“22시 기준 주차 자리 3개 비어 있음”처럼 수치만 남긴 한 줄 요약으로 먼저 판단하세요.</p></div></div>
-          <div class="flow-step"><span class="flow-n">3</span><div><b>궁금한 건만 1,000원에 열람</b><p>열람한 금액의 60%는 그 조사원에게, 40%는 플랫폼 운영비로 돌아갑니다.</p></div></div>
+          <div class="flow-step"><span class="flow-n">1</span><div><b>히어로 B~E가 같은 의뢰에 각자 올림</b><p>한 사람이 찍은 한 장이 아니라, 서로 다른 시선의 관찰이 쌓입니다.</p></div></div>
+          <div class="flow-step"><span class="flow-n">2</span><div><b>AI 모자이크·비식별 · 긍정/부정 자동 판정</b><p>번호판·얼굴은 가리고 동·호수·실명은 지운 뒤, “22시 기준 주차 자리 3개 비어 있음”처럼 수치만 남긴 한 줄 요약을 붙입니다.</p></div></div>
+          <div class="flow-step"><span class="flow-n">3</span><div><b>궁금한 풍문만 골라 열기</b><p>긍정 5,000원은 히어로 3,000원·D1체크 2,000원, 부정 10,000원은 히어로 6,000원·D1체크 4,000원으로 나뉩니다. 부정은 클릭 수를 낮추려 열람비를 높였습니다.</p></div></div>
         </div>
         <div class="notice" style="margin-top:10px">
           <span class="n-ico">🧪</span>
-          <span><b>지금은 테스트 모드</b> — 열람 결제는 실제로 오가지 않고, 이 기기의 데모 원장에만 기록됩니다.</span>
+          <span><b>지금은 테스트 모드</b> — 의뢰비·열람 결제는 실제로 오가지 않고, 이 기기의 데모 원장에만 기록됩니다.</span>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="sec-h"><h2>AI가 먼저 가리고, 법에 닿지 않게</h2><span class="more">AI 법적 안전 편집</span></div>
+        <p class="lead">히어로가 사진과 글을 올리면 「AI 법적 안전 편집 엔진」이 업로드 즉시 분석하고 편집합니다. 검수 전에 이미 가려져 있습니다.</p>
+        <div class="ai-block" style="margin-top:11px">
+          <div class="ai-step"><i>1</i><div><b>차량 번호판·인물 얼굴 자동 모자이크</b><span>사진에서 번호판과 얼굴을 찾아 픽셀로 가립니다.</span></div><em class="on">자동</em></div>
+          <div class="ai-step"><i>2</i><div><b>동·호수·실명·비방 표현 비식별 마스킹</b><span>사람을 특정할 수 있는 표현을 본문에서 지웁니다.</span></div><em class="on">자동</em></div>
+          <div class="ai-step"><i>3</i><div><b>긍정/부정 자동 판정</b><span>판정에 따라 열람비가 5,000원 또는 10,000원으로 정해집니다.</span></div><em class="on">자동</em></div>
         </div>
       </section>
 
@@ -722,27 +794,41 @@ details.law-more[open]>summary:after{content:"－"}
         <p class="law-foot">조문은 2026년 12월 현행 법령 기준입니다. 이 안내는 운영 기준이며 법률 자문이 아닙니다.</p>
       </section>
 
+      <section class="sec" id="disclaimer">
+        <div class="disc big">
+          <b>면책 및 이용 고지</b>
+          <p>D1체크(D1Check)는 계약 전 현장 관찰 정보의 중개 플랫폼으로서, 히어로가 등록한 개별 콘텐츠의 정확성·적법성 및 이로 인해 발생하는 민·형사상 법적 책임은 작성자(히어로) 본인에게 있으며 D1체크는 일체의 법적 책임을 지지 않습니다.</p>
+          <p class="disc-sub">AI 모자이크·비식별 처리와 관리자 검수는 위험을 줄이기 위한 <b>사전 차단 장치</b>이며, 법적 책임의 소재를 바꾸지 않습니다. 의뢰인은 열람한 풍문을 제3자에게 다시 유포하지 않는 조건으로 열람합니다.</p>
+        </div>
+      </section>
+
       <section class="sec">
-        <div class="sec-h"><h2>상품과 가격</h2><span class="more">조사비 + 열람</span></div>
-        <div class="prods">
+        <div class="sec-h"><h2>의뢰비와 열람비</h2><span class="more">테스트 모드</span></div>
+        <div class="price-card">
+          <div class="pc-row"><span>의뢰비 — 밤·아침·풀 모두 같은 값</span><b>10,000원</b></div>
+          <div class="pc-row pos"><span>긍정 풍문 열람비</span><b>5,000원</b><em>히어로 3,000 · D1체크 2,000</em></div>
+          <div class="pc-row neg"><span>부정 풍문 열람비 (할증)</span><b>10,000원</b><em>히어로 6,000 · D1체크 4,000</em></div>
+        </div>
+        <p class="lead" style="margin-top:9px;font-size:11.5px">부정적 내용은 열람비를 두 배로 올려 무분별한 클릭을 줄입니다. 열람료의 60%가 히어로에게, 40%가 D1체크로 돌아갑니다.</p>
+        <div class="prods" style="margin-top:12px">
           <button class="prod" data-order="night">
             <span class="p-ico">🌙</span>
             <span class="p-main"><b>밤 체크</b><span>주차 + 소음 · 22:00~24:00</span></span>
-            <span class="p-price">39,000원</span>
+            <span class="p-price">10,000원</span>
           </button>
           <button class="prod" data-order="morning">
             <span class="p-ico">🌅</span>
             <span class="p-main"><b>아침 체크</b><span>출근 + 동선 · 07:30~08:30</span></span>
-            <span class="p-price">29,000원</span>
+            <span class="p-price">10,000원</span>
           </button>
           <button class="prod dark" data-order="full">
             <span class="p-badge">가장 많이 선택</span>
             <span class="p-ico">🌗</span>
             <span class="p-main"><b>밤 + 아침 풀패키지</b><span>5대 항목 전체 · 이틀에 걸쳐</span></span>
-            <span class="p-price">59,000원</span>
+            <span class="p-price">10,000원</span>
           </button>
         </div>
-        <p class="lead" style="margin-top:10px;font-size:11.5px">조사 결과는 가려서 먼저 도착하고, 원하는 항목만 <b>1건 1,000원</b>에 열람합니다. 열람료의 60%는 조사원 몫입니다.</p>
+        <p class="lead" style="margin-top:10px;font-size:11.5px">풍문은 가려서 먼저 도착하고, 궁금한 것만 열어 봅니다. 히어로 4명이 올려도 의뢰비는 10,000원 한 번입니다.</p>
       </section>
 
       <section class="sec">
@@ -762,8 +848,10 @@ details.law-more[open]>summary:after{content:"－"}
         </div>
       </section>
 
+      <section class="sec" id="home-ad"></section>
+
       <footer class="foot">
-        <p><b>하루전체크 D1Check</b><br>경남 창원시 · 파일럿 준비 중<br>본 페이지는 시범(데모) 버전이며, 입력한 내용은 이 기기의 브라우저에만 저장됩니다.</p>
+        <p><b>하루전체크 D1Check</b><br>경남 창원시 · 파일럿 준비 중<br>현장 관찰 정보의 중개 플랫폼 · 개별 콘텐츠의 책임은 작성자(히어로)에게 있습니다.<br>본 페이지는 시범(데모) 버전이며, 입력한 내용은 이 기기의 브라우저에만 저장됩니다.</p>
       </footer>
     </div>
   </section>
@@ -782,7 +870,7 @@ details.law-more[open]>summary:after{content:"－"}
       <div class="pagehead">
         <span class="eyebrow"><i></i>계약 하루 전</span>
         <h1>그 집, 밤과 아침을<br>대신 확인해 드릴게요</h1>
-        <p>단지명과 계약 예정일만 알려 주세요. 창원 지역 조사원 B~E가 각자 확인해 올립니다.</p>
+        <p>단지명과 계약 예정일만 알려 주세요. 창원 지역 히어로 B~E가 각자 확인해 올립니다.</p>
       </div>
 
       <div class="pad" style="margin-top:14px">
@@ -795,29 +883,29 @@ details.law-more[open]>summary:after{content:"－"}
               <option value="팔용동 햇살아파트 3동 (의창구)"></option>
               <option value="봉림동 별빛빌라 B동 (의창구)"></option>
             </datalist>
-            <span class="hint" id="o-area-hint">동까지 적어 주시면 조사원 배정이 빨라져요.</span>
+            <span class="hint" id="o-area-hint">동까지 적어 주시면 히어로 배정이 빨라져요.</span>
           </div>
 
           <div class="fld">
-            <span class="flabel">상품 선택 <span class="hint">필수</span></span>
+            <span class="flabel">확인 시간대 <span class="hint">필수 · 의뢰비는 모두 10,000원</span></span>
             <div class="opt-grid" id="o-products">
               <label class="opt">
                 <input type="radio" name="product" value="night">
                 <span class="o-ico">🌙</span>
                 <span class="o-main"><b>밤 체크</b><span>주차 + 소음 · 22:00~24:00</span></span>
-                <span class="o-price">39,000원</span>
+                <span class="o-price">10,000원</span>
               </label>
               <label class="opt">
                 <input type="radio" name="product" value="morning">
                 <span class="o-ico">🌅</span>
                 <span class="o-main"><b>아침 체크</b><span>출근 + 동선 · 07:30~08:30</span></span>
-                <span class="o-price">29,000원</span>
+                <span class="o-price">10,000원</span>
               </label>
               <label class="opt">
                 <input type="radio" name="product" value="full">
                 <span class="o-ico">🌗</span>
                 <span class="o-main"><b>밤 + 아침 풀패키지</b><span>5대 항목 전체</span></span>
-                <span class="o-price">59,000원</span>
+                <span class="o-price">10,000원</span>
               </label>
             </div>
           </div>
@@ -838,10 +926,11 @@ details.law-more[open]>summary:after{content:"－"}
             <textarea id="o-note" placeholder="예: 엘리베이터 소리, 윗집 발소리, 주차가 제일 걱정이에요"></textarea>
           </div>
 
-          <div class="sumline"><span>선택한 상품 금액</span><b id="o-sum">-</b></div>
-          <p style="font-size:10.5px;color:#8A6530;background:var(--amber-bg);border:1px solid #F3E0BC;border-radius:10px;padding:9px 11px;line-height:1.55;margin:0;word-break:keep-all">조사 결과는 <b>가려서</b> 도착합니다. 긍정·부정과 한 줄 요약을 먼저 보고, 원하는 항목만 <b>1건 1,000원</b>에 열람하세요.</p>
+          <div class="sumline"><span>의뢰비 (건당)</span><b id="o-sum">-</b></div>
+          <p style="font-size:10.5px;color:#8A6530;background:var(--amber-bg);border:1px solid #F3E0BC;border-radius:10px;padding:9px 11px;line-height:1.55;margin:0;word-break:keep-all">풍문은 <b>가려서</b> 도착합니다. AI가 번호판·얼굴을 가리고 긍정·부정과 한 줄 요약을 붙입니다. 긍정은 <b>5,000원</b>, 부정은 <b>10,000원</b>에 열어보세요.</p>
           <button class="btn amber full" type="submit">이 조건으로 조사 신청하기</button>
           <p style="font-size:10.5px;color:#9A9488;text-align:center;line-height:1.55">데모 버전입니다 · 실제 결제는 파일럿 오픈 후 진행됩니다</p>
+          <div class="disc sm"><b>면책 및 이용 고지</b><p>D1체크(D1Check)는 계약 전 현장 관찰 정보의 중개 플랫폼으로서, 히어로가 등록한 개별 콘텐츠의 정확성·적법성 및 이로 인해 발생하는 민·형사상 법적 책임은 작성자(히어로) 본인에게 있으며 D1체크는 일체의 법적 책임을 지지 않습니다.</p></div>
         </form>
 
         <div class="law-banner" style="margin-top:12px;border-radius:14px">
@@ -859,7 +948,7 @@ details.law-more[open]>summary:after{content:"－"}
         <div class="list" id="my-list"></div>
       </section>
 
-      <footer class="foot"><p>문의 · 하루전체크 창원 파일럿<br>입력한 내용은 이 브라우저에만 저장됩니다.</p></footer>
+      <footer class="foot"><p>문의 · 하루전체크 창원 파일럿<br>현장 관찰 정보의 중개 플랫폼 · 개별 콘텐츠의 책임은 작성자(히어로)에게 있습니다.<br>입력한 내용은 이 브라우저에만 저장됩니다.</p></footer>
     </div>
   </section>
 
@@ -868,7 +957,7 @@ details.law-more[open]>summary:after{content:"－"}
     <header class="topbar">
       <div class="brand">
         <span class="brand-mark"><img src="assets/logo-mark-144.png" alt="" width="36" height="36" decoding="async"></span>
-        <span class="brand-name"><b>동네 조사원</b><span>Inspector</span></span>
+        <span class="brand-name"><b>동네 히어로</b><span>Hero</span></span>
       </div>
       <button class="ghost" data-go="home">홈으로</button>
     </header>
@@ -879,7 +968,7 @@ details.law-more[open]>summary:after{content:"－"}
           <div class="ih-top">
             <span class="ih-av">🕵️</span>
             <div style="flex:1;min-width:0">
-              <b id="ins-name">하늘 조사원</b>
+              <b id="ins-name">히어로 하늘</b>
               <div class="ih-sub" id="ins-sub">창원 의창구 · 성산구 담당</div>
             </div>
             <span class="chip" style="background:rgba(44,192,143,.16);color:#74D6BE">활동 중</span>
@@ -892,7 +981,7 @@ details.law-more[open]>summary:after{content:"－"}
         </div>
         <p style="font-size:11px;color:#87806F;margin-top:9px;line-height:1.55">밤 22~24시 / 아침 07:30~08:30 방문 · 공도와 공개 주차장에서만 촬영 · 특정 호수 비방 금지</p>
         <div style="margin-top:10px">
-          <div class="flabel" style="margin-bottom:5px">데모 · 조사원 전환 <span class="hint">같은 의뢰에 여러 명이 올리는 걸 체험</span></div>
+          <div class="flabel" style="margin-bottom:5px">데모 · 히어로 전환 <span class="hint">같은 의뢰에 여러 명이 올리는 걸 체험</span></div>
           <div class="insp-switch" id="ins-switch"></div>
         </div>
       </div>
@@ -933,7 +1022,7 @@ details.law-more[open]>summary:after{content:"－"}
         </div>
       </section>
 
-      <footer class="foot"><p>열람 1건당 <b>600원</b> 적립 · 플랫폼 400원<br>승인 전 업로드는 의뢰인에게 가려서도 보이지 않습니다.</p></footer>
+      <footer class="foot"><p>열람 1건당 <b>긍정 3,000원 · 부정 6,000원</b> 적립 (D1체크 40%)<br>승인 전 업로드는 의뢰인에게 가려서도 보이지 않습니다.</p></footer>
     </div>
   </section>
 
@@ -978,7 +1067,7 @@ details.law-more[open]>summary:after{content:"－"}
         <div class="filters" id="adm-filters">
           <button class="on" data-filter="all">전체</button>
           <button data-filter="waiting">매칭 대기</button>
-          <button data-filter="matched">조사 예정</button>
+          <button data-filter="matched">현장 확인 예정</button>
           <button data-filter="review">검수 대기</button>
           <button data-filter="approved">완료</button>
         </div>
@@ -987,18 +1076,25 @@ details.law-more[open]>summary:after{content:"－"}
 
       <section class="sec" style="padding-top:20px">
         <div class="sec-h"><h2>업로드 검수</h2><span class="more" id="adm-up-count"></span></div>
-        <p class="lead" style="margin:-4px 0 10px;font-size:11.5px">조사원 업로드는 승인 전까지 의뢰인에게 가려서도 보이지 않습니다. 3가지를 확인하면 열람 항목으로 공개됩니다.</p>
+        <p class="lead" style="margin:-4px 0 10px;font-size:11.5px">히어로 업로드는 승인 전까지 의뢰인에게 가려서도 보이지 않습니다. 3가지를 확인하면 열람 항목으로 공개됩니다.</p>
         <div class="list" id="adm-uploads"></div>
       </section>
 
       <section class="sec">
-        <div class="sec-h"><h2>조사원 정산</h2><span class="more">열람 기준</span></div>
+        <div class="sec-h"><h2>히어로 정산</h2><span class="more">열람 기준</span></div>
         <div class="list" id="adm-inspectors"></div>
       </section>
 
       <section class="sec">
         <div class="sec-h"><h2>정산 원장</h2><span class="more" id="adm-led-count"></span></div>
         <div class="list" id="adm-ledger"></div>
+      </section>
+
+      <section class="sec">
+        <div class="sec-h"><h2>스폰서 광고</h2><span class="more" id="adm-ad-state"></span></div>
+        <p class="lead" style="margin:-4px 0 10px;font-size:11.5px">홈·가려진 풍문·리포트 하단에 돌아가며 노출됩니다. 어떤 화면에도 <b>AD · 제휴 스폰서</b> 라벨과 “무관한 외부 제휴 광고” 안내가 함께 붙습니다.</p>
+        <div id="adm-ad-toggle" style="margin-bottom:9px"></div>
+        <div class="list" id="adm-ads"></div>
       </section>
 
       <section class="sec">
@@ -1024,7 +1120,7 @@ details.law-more[open]>summary:after{content:"－"}
         <div class="dm-hero">
           <span class="hero-badge"><i></i>창원 파일럿 · 2027년 1월 시작 목표</span>
           <h1>먼저 신청한 분께<br>파일럿 오픈을 먼저</h1>
-          <p>의창구·성산구부터 시작합니다. 계약 일정이 있는 분, 조사원으로 함께하고 싶은 분 모두 남겨 주세요.</p>
+          <p>의창구·성산구부터 시작합니다. 계약 일정이 있는 분, 히어로로 함께하고 싶은 분 모두 남겨 주세요.</p>
           <div class="dm-line"><span>밤 22~24시</span><span>아침 07:30~08:30</span><span>5대 항목 리포트</span></div>
         </div>
       </div>
@@ -1039,8 +1135,8 @@ details.law-more[open]>summary:after{content:"－"}
                 <span class="o-main"><b>의뢰자</b><span>집 계약 예정</span></span>
               </label>
               <label class="opt" style="padding:11px 12px">
-                <input type="radio" name="dm-role" value="조사원">
-                <span class="o-main"><b>조사원</b><span>현장 조사 참여</span></span>
+                <input type="radio" name="dm-role" value="히어로">
+                <span class="o-main"><b>히어로</b><span>현장 확인 참여</span></span>
               </label>
             </div>
           </div>
@@ -1062,9 +1158,9 @@ details.law-more[open]>summary:after{content:"－"}
           <div class="fld">
             <span class="flabel">관심 상품</span>
             <div class="opt-grid">
-              <label class="opt" style="padding:11px 12px"><input type="radio" name="dm-product" value="full" checked><span class="o-main"><b>풀패키지 · 밤+아침</b><span>59,000원</span></span></label>
-              <label class="opt" style="padding:11px 12px"><input type="radio" name="dm-product" value="night"><span class="o-main"><b>밤 체크</b><span>39,000원</span></span></label>
-              <label class="opt" style="padding:11px 12px"><input type="radio" name="dm-product" value="morning"><span class="o-main"><b>아침 체크</b><span>29,000원</span></span></label>
+              <label class="opt" style="padding:11px 12px"><input type="radio" name="dm-product" value="full" checked><span class="o-main"><b>풀패키지 · 밤+아침</b><span>10,000원</span></span></label>
+              <label class="opt" style="padding:11px 12px"><input type="radio" name="dm-product" value="night"><span class="o-main"><b>밤 체크</b><span>10,000원</span></span></label>
+              <label class="opt" style="padding:11px 12px"><input type="radio" name="dm-product" value="morning"><span class="o-main"><b>아침 체크</b><span>10,000원</span></span></label>
             </div>
           </div>
 
@@ -1078,7 +1174,7 @@ details.law-more[open]>summary:after{content:"－"}
 
           <div class="fld">
             <label for="d-note">한 줄 바람 <span class="hint">선택</span></label>
-            <textarea id="d-note" placeholder="예: 밤에 주차가 제일 걱정이에요 / 조사원으로 참여하고 싶어요"></textarea>
+            <textarea id="d-note" placeholder="예: 밤에 주차가 제일 걱정이에요 / 히어로로 참여하고 싶어요"></textarea>
           </div>
 
           <button class="btn amber full" type="submit">사전 신청 남기기</button>
@@ -1127,13 +1223,13 @@ details.law-more[open]>summary:after{content:"－"}
     <div class="scroll" id="rep-wrap"></div>
   </section>
 
-  <!-- ═══════════ VIEW · 가려진 조사 결과 (의뢰자) ═══════════ -->
+  <!-- ═══════════ VIEW · 가려진 풍문 (의뢰자) ═══════════ -->
   <section class="scr" id="scr-view">
     <header class="rep-top">
       <button class="icon-btn" data-go="order" aria-label="뒤로">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#152925" stroke-width="2" stroke-linecap="round"><path d="m15 18-6-6 6-6"/></svg>
       </button>
-      <span class="rt-title">가려진 조사 결과</span>
+      <span class="rt-title">가려진 풍문</span>
       <span class="chip v" style="margin-right:4px">테스트 모드</span>
     </header>
     <div class="scroll" id="view-wrap"></div>
@@ -1151,7 +1247,7 @@ details.law-more[open]>summary:after{content:"－"}
     </button>
     <button data-go="inspector">
       <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/><path d="m8.2 11 2 2 3.6-3.8"/></svg>
-      <span>조사원</span>
+      <span>히어로</span>
     </button>
     <button data-go="admin">
       <svg viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.4 3 8.1 7 9.5 4-1.4 7-5.1 7-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg>
@@ -1185,20 +1281,63 @@ const $$ = (s,r=document) => Array.from(r.querySelectorAll(s));
 
 /* ══════════════════════════════════════════════════════════════════
    D1_CONFIG — 수익 구조 · 금액과 비율은 여기 한 곳만 고치면 됩니다
-   (2026-12-14 음성 통화 기준 잠정값 · 사용자가 금액을 정하면 이 블록만 수정)
+   긍정/부정 열람비·배분율은 여기만 고치면 됩니다 (2026-12-14 사용자 확정값)
    ══════════════════════════════════════════════════════════════════ */
 const D1_CONFIG = {
-  VIEW_PRICE: 1000,     // 열람 1건 가격 (원)
-  UPLOADER_SHARE: 0.6,  // 조사원 몫 비율 (60%)
-  PLATFORM_SHARE: 0.4,  // 플랫폼 몫 비율 (40%)
-  MAX_INSPECTORS: 4,    // 의뢰 1건에 동시 참여할 수 있는 조사원 수 (B~E). 늘리면 슬롯 글자가 F, G로 이어집니다.
-  DEMO_PAYMENT: true    // true면 PG 없이 데모 원장에만 기록 (실제 결제·이체 없음)
+  REQUEST_FEE: 10000,          // 의뢰비 — 건당 10,000원 (밤·아침·풀 모두 같은 값)
+  VIEW_PRICE_POSITIVE: 5000,   // 긍정 내용 열람비
+  VIEW_PRICE_NEGATIVE: 10000,  // 부정 내용 열람비 — 무분별한 클릭을 줄이려고 긍정의 2배로 잡은 할증가
+  UPLOADER_SHARE: 0.6,         // 히어로 몫 비율 (60%)
+  PLATFORM_SHARE: 0.4,         // D1체크 몫 비율 (40%)
+  MAX_HEROES: 4,               // 의뢰 1건에 동시 참여할 수 있는 히어로 수 (B~E)
+  DEMO_PAYMENT: true,          // true면 PG 없이 데모 원장에만 기록 (실제 결제·이체 없음)
+
+  /* ── 스폰서 광고 슬롯 (AD · 제휴 스폰서) ──
+     문구·순서는 이 배열만 고치면 됩니다. 노출 ON/OFF는 관리자 화면에서 바꿉니다.
+     광고는 현장 확인·풍문 판정과 무관하고, 풍문의 등급·노출 순서에도 영향을 주지 않습니다. */
+  ADS: [
+    {id:'ad1', tag:'다방', title:'이사 갈 집 주변 원룸·전세 매물 한눈에 비교하기', sub:'전월세 시세와 주변 생활권을 한 화면에서', cta:'매물 보기'},
+    {id:'ad2', tag:'이사·청소', title:'포장이사·입주청소 3곳 무료 견적', sub:'같은 조건으로 견적 3곳을 한 번에 비교', cta:'견적 받기'},
+    {id:'ad3', tag:'지역 혜택', title:'창원맘 혜택 레이더 · 우리 동네 지원금 찾기', sub:'출산·육아·청년 지원금을 동네 기준으로', cta:'혜택 찾기'}
+  ]
 };
-/* 위 값에서 자동 계산 — 원 단위 반올림 오차가 생기지 않게 플랫폼 몫은 나머지로 계산합니다 */
-const CUT = (()=>{
-  const up = Math.round(D1_CONFIG.VIEW_PRICE * D1_CONFIG.UPLOADER_SHARE);
-  return { price: D1_CONFIG.VIEW_PRICE, up, pf: D1_CONFIG.VIEW_PRICE - up };
-})();
+/* 열람 1건의 가격과 배분 — 판정(긍정 pos / 부정 neg)에 따라 자동 계산.
+   원 단위 반올림 오차가 생기지 않게 플랫폼 몫은 나머지로 계산합니다 */
+function cutOf(verdict){
+  const price = verdict === 'neg' ? D1_CONFIG.VIEW_PRICE_NEGATIVE : D1_CONFIG.VIEW_PRICE_POSITIVE;
+  const up = Math.round(price * D1_CONFIG.UPLOADER_SHARE);
+  return { price, up, pf: price - up };
+}
+const CUT = cutOf('pos');                    // 기본(긍정) 단가 — 정적 안내 문구용
+const FEE = D1_CONFIG.REQUEST_FEE;           // 의뢰비
+const isNeg = u => !!(u && u.verdict === 'neg');
+const cutFor = u => cutOf(isNeg(u) ? 'neg' : 'pos');
+
+/* 면책 및 이용 고지 — 홈·의뢰·결제 시트·업로드 동의·푸터에 공통으로 쓰는 문구 */
+const DISCLAIMER_TXT = 'D1체크(D1Check)는 계약 전 현장 관찰 정보의 중개 플랫폼으로서, 히어로가 등록한 개별 콘텐츠의 정확성·적법성 및 이로 인해 발생하는 민·형사상 법적 책임은 작성자(히어로) 본인에게 있으며 D1체크는 일체의 법적 책임을 지지 않습니다.';
+const disclaimerBox = (cls='') => `<div class="disc ${cls}"><b>면책 및 이용 고지</b><p>${DISCLAIMER_TXT}</p></div>`;
+
+/* ── 스폰서 광고 ── */
+let adRot = 0;
+function adFor(){
+  if(!S || S.adsOn === false) return null;
+  const ads = D1_CONFIG.ADS || [];
+  if(!ads.length) return null;
+  return ads[(adRot++) % ads.length];
+}
+function adBanner(){
+  const ad = adFor();
+  if(!ad) return '';
+  return `<div class="adcard">
+    <div class="ad-label"><b>AD</b><span>제휴 스폰서</span></div>
+    <button type="button" class="ad-body" data-ad-click="${esc(ad.id)}">
+      <span class="ad-tag">${esc(ad.tag)}</span>
+      <span class="ad-main"><b>${esc(ad.title)}</b><span>${esc(ad.sub||'')}</span></span>
+      <span class="ad-cta">${esc(ad.cta||'보기')}</span>
+    </button>
+    <p class="ad-note">본 광고는 D1체크 현장 확인과 무관한 외부 제휴 광고입니다.</p>
+  </div>`;
+}
 const PCT = n => Math.round(n*100)+'%';
 const slotLetter = i => String.fromCharCode(66 + i);  // 0→B, 1→C, 2→D, 3→E, 4→F ...
 
@@ -1208,6 +1347,29 @@ const DEFAULT_INSPECTORS = [
   {id:'d', name:'도윤', zone:'창원 의창구 · 팔용동'},
   {id:'e', name:'이든', zone:'창원 마산회원구'}
 ];
+
+/* ── AI 자동 편집 시뮬레이션 ──
+   번호판·얼굴 자리에 모자이크(픽셀 블록)를 덮어, 데모에서도 편집 결과가 눈에 보이게 합니다.
+   실제 서비스에서는 AI가 검출한 좌표를 받아 같은 자리에 블러·픽셀 처리를 합니다. */
+const MOSAIC_AREAS = {
+  park:   [[50,257,34,13],[262,259,32,13]],  // 차량 번호판 2곳
+  street: [[202,222,22,26]],                 // 인물 얼굴·상반신
+  morning:[[66,261,36,13]]                   // 버스 번호판
+};
+function mosaicLayer(kind){
+  const areas = MOSAIC_AREAS[kind] || [];
+  if(!areas.length) return '';
+  const shade = ['#2F3B36','#4B5A53','#6C7A72','#8D9A91','#B4BDB4'];
+  return areas.map(([x,y,w,h], ai)=>{
+    const c = 4; let px = '';
+    for(let yy=y; yy<y+h; yy+=c) for(let xx=x; xx<x+w; xx+=c){
+      const t = Math.round(xx*0.7 + yy*1.3 + ai*3) % shade.length;
+      px += `<rect x="${xx}" y="${yy}" width="${c}" height="${c}" fill="${shade[t]}"/>`;
+    }
+    return `<g><rect x="${x-3}" y="${y-3}" width="${w+6}" height="${h+6}" rx="2" fill="#F7C67D" opacity=".22"/>${px}
+      <rect x="${x-3}" y="${y-3}" width="${w+6}" height="${h+6}" rx="2" fill="none" stroke="#F7C67D" stroke-width="1.4" stroke-dasharray="4 3"/></g>`;
+  }).join('');
+}
 
 /* ── 데모 사진 (SVG를 data URI로 · 파일 없이도 열람 화면을 보여 주기 위한 장치) ── */
 function sceneSVG(kind){
@@ -1257,12 +1419,12 @@ function sceneSVG(kind){
       <circle cx="120" cy="284" r="14" fill="#F0AE4E" opacity=".35"/><circle cx="150" cy="284" r="10" fill="#EA580C" opacity=".22"/>`
   };
   const body = S_[kind] || S_.park;
-  return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">' + body + '</svg>');
+  return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">' + body + mosaicLayer(kind) + '</svg>');
 }
 const DEMO_KINDS = ['park','street','common','trail','morning'];
 const DEMO_KINDS_AM = ['morning','trail','common','park','street'];
 const demoPhotos = (n, period) => (period === 'morning' ? DEMO_KINDS_AM : DEMO_KINDS).slice(0,n)
-  .map((k,i)=>({src:sceneSVG(k), kind:k, demo:true, label:'데모 사진 '+(i+1)}));
+  .map((k,i)=>({src:sceneSVG(k), kind:k, demo:true, aiMask:(MOSAIC_AREAS[k]||[]).length>0, label:'데모 사진 '+(i+1)}));
 
 /* ── 가림 판정 엔진 (규칙 기반 · AI 아님) ── */
 const POS_RE = /(여유|조용|양호|깨끗|가깝|편리|편하|밝|넉넉|정리|친절|공원|상가|점등|안전|좋|쾌적|조망)/g;
@@ -1332,7 +1494,7 @@ const earnedBy = inspId => (S.ledger||[]).filter(e=>e.inspectorId===inspId).redu
 const viewsBy = inspId => (S.ledger||[]).filter(e=>e.inspectorId===inspId).length;
 function isOpenReq(r){
   if(r.demo === false) return false;
-  return uploadsOf(r.id).length < D1_CONFIG.MAX_INSPECTORS;
+  return uploadsOf(r.id).length < D1_CONFIG.MAX_HEROES;
 }
 function syncReqStatus(r){
   const ups = uploadsOf(r.id);
@@ -1342,13 +1504,13 @@ function syncReqStatus(r){
 }
 
 const PRODUCTS = {
-  night:   {label:'밤 체크', tag:'주차 + 소음', price:39000, time:'22:00 ~ 24:00', ico:'🌙'},
-  morning: {label:'아침 체크', tag:'출근 + 동선', price:29000, time:'07:30 ~ 08:30', ico:'🌅'},
-  full:    {label:'풀패키지', tag:'밤 + 아침', price:59000, time:'밤 + 아침', ico:'🌗'}
+  night:   {label:'밤 체크', tag:'주차 + 소음', price:10000, time:'22:00 ~ 24:00', ico:'🌙'},
+  morning: {label:'아침 체크', tag:'출근 + 동선', price:10000, time:'07:30 ~ 08:30', ico:'🌅'},
+  full:    {label:'풀패키지', tag:'밤 + 아침', price:10000, time:'밤 + 아침', ico:'🌗'}
 };
 const STATUS = {
   waiting:  ['매칭 대기','w'],
-  matched:  ['조사 예정','m'],
+  matched:  ['현장 확인 예정','m'],
   review:   ['검수 대기','v'],
   approved: ['리포트 도착','a'],
   rejected: ['반려 · 재조사','x']
@@ -1451,7 +1613,8 @@ function demoUploads(s){
 
 function seed(){
   const base = {
-    v: 2,
+    v: 3,
+    adsOn: true,
     inspector: '하늘',
     inspectorId: 'b',
     inspectors: DEFAULT_INSPECTORS.map(x=>({...x})),
@@ -1464,7 +1627,7 @@ function seed(){
     ],
     reports: [
       {
-        id:'p1', reqId:'r1', product:'full', inspector:'하늘 조사원',
+        id:'p1', reqId:'r1', product:'full', inspector:'히어로 하늘',
         nightAt: plus(1)+' 22:40', morningAt: plus(2)+' 08:05',
         status:'approved', reviewedAt: plus(1)+' 23:52', reviewNote:'특정 호수 언급 없음 · 공개 장소 촬영 확인',
         answers:{
@@ -1486,7 +1649,7 @@ function seed(){
         legal:{publicOnly:true,noUnit:true,sourceOk:true}
       },
       {
-        id:'p2', reqId:'r2', product:'night', inspector:'하늘 조사원',
+        id:'p2', reqId:'r2', product:'night', inspector:'히어로 하늘',
         nightAt: plus(2)+' 23:05', morningAt:'',
         status:'review', reviewedAt:'', reviewNote:'',
         answers:{
@@ -1516,24 +1679,40 @@ function seed(){
 }
 
 let S;
+/* v:2 → v:3 마이그레이션
+   · 의뢰비 10,000 / 긍정 5,000 / 부정 10,000 새 가격과 '히어로' 명칭을 기존 방문자에게도 그대로 반영
+   · 가격 체계가 바뀌었으므로 이전 열람 원장(1,000원 시절)과 열람 표시는 새 단가로 다시 시작합니다.
+     (의뢰·업로드·사전신청 데이터는 그대로 보존) */
 function migrate(s){
-  s.v = 2;
+  const prev = Number(s.v) || 1;
+  s.v = 3;
   if(!Array.isArray(s.inspectors) || !s.inspectors.length) s.inspectors = DEFAULT_INSPECTORS.map(x=>({...x}));
   if(!Array.isArray(s.uploads)) s.uploads = [];
   if(!Array.isArray(s.ledger)) s.ledger = [];
   if(!Array.isArray(s.demands)) s.demands = [];
   if(!s.inspectorId) s.inspectorId = 'b';
   if(typeof s.seq !== 'number') s.seq = 10;
+  if(typeof s.adsOn !== 'boolean') s.adsOn = true;
   if(!s.uploadsSeeded){
     s.uploads = demoUploads(s).concat(s.uploads);
     s.uploadsSeeded = true;
   }
+  if(prev < 3){
+    s.ledger = [];
+    s.uploads.forEach(u=>{ u.unlockedAt = ''; });
+  }
+  s.demands.forEach(d=>{ if(d.role === '조사원') d.role = '히어로'; });
+  s.ledger.forEach(e=>{
+    if(!e.verdict) e.verdict = 'pos';
+    if(!e.price) e.price = e.amount;
+  });
   s.uploads.forEach(u=>{
     u.photos = Array.isArray(u.photos) ? u.photos : [];
     if(!u.verdict) u.verdict = judgeUpload(u.answers||{}, [u.note, u.summary].filter(Boolean).join(' ')).verdict;
     if(!u.tags) u.tags = tagsOf(u.answers||{});
     if(!u.brief) u.brief = briefLineOf(u);
     if(u.status === 'public') u.status = 'approved';
+    if(!u.ai) u.ai = {plate:true, face:true, mask:true};
   });
   s.inspector = (s.inspectors.find(i=>i.id===s.inspectorId)||s.inspectors[0]).name;
   return s;
@@ -1575,7 +1754,7 @@ function fmtDate(dateStr){
   const [y,m,d] = dateStr.split('-');
   return (+m)+'월 '+(+d)+'일';
 }
-const inspName = s => String(s||'하늘').replace(/\s*조사원\s*$/,'');
+const inspName = s => String(s||'하늘').replace(/^\s*히어로\s*|\s*히어로\s*$/,'');
 const levelTag = lvl => ({good:['양호','good'],normal:['보통','normal'],warn:['주의','warn']})[lvl] || ['-','normal'];
 
 /* ── navigation ── */
@@ -1628,7 +1807,13 @@ function openReport(id){
 }
 
 /* ── home ── */
-function renderHome(){ /* static; no dynamic parts yet */ }
+function renderHome(){
+  const box = $('#home-ad');
+  if(!box) return;
+  const html = adBanner('home');
+  box.innerHTML = html;
+  box.style.display = html ? '' : 'none';
+}
 
 /* ── order screen ── */
 function renderOrder(){
@@ -1657,13 +1842,13 @@ function reqCard(r){
   const unread = pub.filter(u=>!u.unlockedAt);
   const pos = pub.filter(u=>u.verdict === 'pos').length;
   const meta = ups.length
-    ? `조사원 ${ups.length}명 참여 · 긍정 ${pos} · 부정 ${pub.length-pos}${ups.length>pub.length ? ` · 검수 중 ${ups.length-pub.length}` : ''}`
+    ? `히어로 ${ups.length}명 참여 · 긍정 ${pos} · 부정 ${pub.length-pos}${ups.length>pub.length ? ` · 검수 중 ${ups.length-pub.length}` : ''}`
     : '';
   let action = '';
-  if(ups.length) action += `<button class="btn ${pub.length ? 'mint' : 'line'} sm" data-view="${r.id}">${pub.length ? (unread.length ? `가린 조사 결과 ${pub.length}건 보기` : `조사 결과 ${pub.length}건 · 모두 열람`) : `검수 중 ${ups.length}건 · 진행 보기`}</button>`;
+  if(ups.length) action += `<button class="btn ${pub.length ? 'mint' : 'line'} sm" data-view="${r.id}">${pub.length ? (unread.length ? `가려진 풍문 ${pub.length}건 열어보기` : `풍문 ${pub.length}건 · 모두 열어봄`) : `검수 중 ${ups.length}건 · 진행 보기`}</button>`;
   if(rep) action += `<button class="btn line sm" data-open-report="${rep.id}">종합 리포트</button>`;
-  if(!action && r.status === 'waiting') action = `<span style="font-size:11px;color:#9A9488">조사원을 찾고 있어요 · B~E 4자리</span>`;
-  if(!action && r.status === 'matched') action = `<span style="font-size:11px;color:#B4531A">조사원이 현장에 갈 예정이에요 · ${fmtDate(r.date)} 전날 밤</span>`;
+  if(!action && r.status === 'waiting') action = `<span style="font-size:11px;color:#9A9488">히어로를 찾고 있어요 · B~E 4자리</span>`;
+  if(!action && r.status === 'matched') action = `<span style="font-size:11px;color:#B4531A">히어로가 현장에 갈 예정이에요 · ${fmtDate(r.date)} 전날 밤</span>`;
   return `<div class="ord">
     <div class="ord-top"><b>${esc(r.complex)}</b><span class="chip ${st[1]}">${st[0]}</span></div>
     <div class="ord-meta">${p.ico} ${p.label} · ${p.tag} · ${W(p.price)}</div>
@@ -1674,7 +1859,7 @@ function reqCard(r){
   </div>`;
 }
 
-/* ══════ 가린 조사 결과 · 열람 화면 ══════ */
+/* ══════ 가려진 풍문 · 열람 화면 ══════ */
 let viewReqId = null;
 function openView(reqId){
   viewReqId = reqId;
@@ -1722,7 +1907,7 @@ function renderView(){
 
   const head = `
   <div class="vw-head">
-    <span class="badge">🧪 열람 전 요약</span>
+    <span class="badge">🧪 가려진 풍문 · 열람 전</span>
     <h1>${esc(r.complex)}</h1>
     <div class="vh-meta">
       <span>${p.ico} ${p.label}</span>
@@ -1731,69 +1916,80 @@ function renderView(){
     </div>
   </div>
   <div class="pad" style="padding-top:0">
-    <div class="demo-strip"><i></i><span><b>테스트 모드</b> — 열람 버튼을 눌러도 돈은 나가지 않습니다. 조사원 적립·플랫폼 몫은 이 기기의 데모 원장에만 기록됩니다.</span></div>
+    <div class="demo-strip"><i></i><span><b>테스트 모드</b> — 열람 버튼을 눌러도 돈은 나가지 않습니다. 히어로 적립·D1체크 몫은 이 기기의 데모 원장에만 기록됩니다.</span></div>
   </div>`;
 
   const sum = `
   <div class="mask-sum" style="margin-top:14px">
-    <div class="ms-eyebrow">MASKED SUMMARY</div>
-    <h2>조사원 ${pub.length + pend.length}명이 올렸어요<br>사진과 본문은 아직 가려져 있습니다</h2>
+    <div class="ms-eyebrow">MASKED RUMOR · 가려진 풍문</div>
+    <h2>히어로 ${pub.length + pend.length}명의 가려진 풍문<br>열어볼까요?</h2>
     <div class="ms-counts">
-      <span class="pos">긍정 ${pos}건</span>
-      <span class="neg">부정 ${neg}건</span>
+      <span class="pos">긍정 ${pos}건 · ${W(D1_CONFIG.VIEW_PRICE_POSITIVE)}</span>
+      <span class="neg">부정 ${neg}건 · ${W(D1_CONFIG.VIEW_PRICE_NEGATIVE)}</span>
       ${pend.length ? `<span>검수 중 ${pend.length}건</span>` : ''}
     </div>
     <div class="ms-tags">${Object.entries(tagCount).map(([t,n])=>`<span>${esc(t)} ${n}건</span>`).join('') || '<span>태그 없음</span>'}</div>
-    <div class="ms-note">긍정·부정 판정과 태그는 플랫폼이 정한 규칙으로 붙입니다(주차·소음·조도·동선·공용부·주변환경). 사진 원본·본문·조사원 이름은 열람한 뒤에만 보입니다.${mine.length ? `<br><b style="color:#F7C67D">열람 ${mine.length}건 · ${W(spent)} 사용(데모)</b>` : ''}</div>
+    <div class="ms-note">긍정·부정 판정과 태그는 AI 법적 안전 편집 엔진이 사진·글을 먼저 분석해 붙입니다(주차·소음·조도·동선·공용부·주변환경). 부정 내용은 클릭 수를 낮추려고 열람비를 ${W(D1_CONFIG.VIEW_PRICE_NEGATIVE)}로 높였습니다. 사진 원본·본문·히어로 이름은 풍문을 열어야만 보입니다.${mine.length ? `<br><b style="color:#F7C67D">지금껏 연 풍문 ${mine.length}건 · ${W(spent)} 사용(데모)</b>` : ''}</div>
   </div>`;
 
   const items = pub.map(u=>maskItem(u, r)).join('');
   const waitRows = pend.map(u=>`
     <article class="mitem wait">
-      <div class="mi-top"><span class="mi-slot">조사원 ${slotLetter(u.slot)}</span><span class="mi-verdict mid">검수 중</span><span class="mi-when">사진 ${(u.photos||[]).length}장</span></div>
+      <div class="mi-top"><span class="mi-slot">히어로 ${slotLetter(u.slot)}</span><span class="mi-verdict mid">검수 중</span><span class="mi-when">사진 ${(u.photos||[]).length}장</span></div>
       <p class="mi-line" style="color:#9A9488">관리자 법적 안전 검수를 마치면 가린 요약과 함께 공개됩니다.</p>
       <div class="mi-bar" style="background:#FBF7EC"><span>아직 열람할 수 없어요</span><span class="chip v">검수 대기</span></div>
     </article>`).join('');
 
   const empty = (!pub.length && !pend.length)
-    ? '<div class="empty" style="margin:14px 0"><b>아직 올라온 조사가 없어요</b>조사원이 사진과 관찰을 올리면 여기에 가려서 정리됩니다.</div>' : '';
+    ? '<div class="empty" style="margin:14px 0"><b>아직 올라온 조사가 없어요</b>히어로가 사진과 관찰을 올리면 여기에 가려서 정리됩니다.</div>' : '';
 
   wrap.innerHTML = head + sum + `<div class="mlist">${items}${waitRows}${empty}</div>`
-    + `<div class="pad" style="padding-top:14px"><div class="notice"><span class="n-ico">ℹ️</span><span><b>왜 가리나요?</b> 사진 원본과 본문은 개인을 특정할 수 있는 정보가 섞이기 쉬워, 먼저 수치와 한 줄 요약만 보여 드리고 열람하실 때 조사원에게 정산합니다.</span></div></div>`
+    + `<div class="pad" style="padding-top:14px"><div class="notice"><span class="n-ico">ℹ️</span><span><b>왜 가리나요?</b> 사진 원본과 본문은 개인을 특정할 수 있는 정보가 섞이기 쉬워, AI가 번호판·얼굴을 모자이크하고 동·호수·실명을 지운 뒤 수치와 한 줄 요약만 먼저 보여 드립니다. 풍문을 여실 때 히어로에게 정산합니다.</span></div></div>`
+    + `<div class="pad" style="padding-top:12px">${disclaimerBox()}</div>`
+    + `<div class="pad" style="padding-top:12px">${adBanner('view')}</div>`
     + `<div style="height:26px"></div>`;
 }
 function maskItem(u, r){
   const letter = slotLetter(u.slot);
   const unlocked = !!u.unlockedAt;
+  const c = cutFor(u);
   const lead = `
     <div class="mi-top">
-      <span class="mi-slot">조사원 ${letter}</span>
+      <span class="mi-slot">히어로 ${letter}</span>
       <span class="mi-verdict ${u.verdict==='pos'?'pos':'neg'}">${u.verdict==='pos'?'긍정':'부정'}</span>
       <span class="mi-when">${periodLabel(u)}</span>
     </div>
     <p class="mi-line"><b>요약</b>${esc(u.brief||'')}</p>
-    <div class="mi-tags">${(u.tags||[]).map(t=>`<span class="mtag">${esc(t)}</span>`).join('')}<span class="mtag ph">사진 ${(u.photos||[]).length}장</span></div>`;
+    <div class="mi-tags">${(u.tags||[]).map(t=>`<span class="mtag">${esc(t)}</span>`).join('')}<span class="mtag ph">사진 ${(u.photos||[]).length}장</span></div>
+    <div class="ai-chips">
+      <span class="ai-chip"><i>✓</i>AI 모자이크 · 번호판·얼굴</span>
+      <span class="ai-chip"><i>✓</i>비식별 · 동·호수·실명</span>
+      <span class="ai-chip"><i>✓</i>긍정/부정 자동 판정</span>
+    </div>`;
 
   if(!unlocked){
-    return `<article class="mitem" data-upload-card="${u.id}">
+    return `<article class="mitem ${isNeg(u)?'is-neg':''}" data-upload-card="${u.id}">
       ${lead}
+      ${isNeg(u) ? `<div class="sur-note">⚠ 부정적 내용이 포함되어 열람비가 상향(${W(c.price)}) 적용되었습니다 · 무분별한 클릭을 줄이기 위한 금액입니다</div>` : ''}
       <div class="mi-thumbs">${lockTiles((u.photos||[]).length)}</div>
       <div class="mi-bar">
-        <span>사진·본문·조사원 메모<br>열람 후 공개</span>
-        <button class="btn amber sm" data-unlock="${u.id}">열람하기 · ${W(CUT.price)}</button>
+        <span>사진·본문·히어로 메모<br>풍문을 열면 공개</span>
+        <button class="btn ${isNeg(u)?'navy':'amber'} sm" data-unlock="${u.id}">풍문 열기 · ${W(c.price)}</button>
       </div>
     </article>`;
   }
-  const photos = (u.photos||[]).map((ph,i)=>`<button data-photo="${u.id}:${i}" aria-label="사진 ${i+1} 크게 보기"><img src="${ph.src}" alt="현장 사진 ${i+1}" loading="lazy"></button>`).join('');
+  const photos = (u.photos||[]).map((ph,i)=>`<button data-photo="${u.id}:${i}" aria-label="사진 ${i+1} 크게 보기"><img src="${ph.src}" alt="현장 사진 ${i+1}" loading="lazy">${ph.aiMask?'<span class="aimask-tag">AI 모자이크</span>':''}</button>`).join('');
   const bullets = answerBullets(u.answers);
   return `<article class="mitem open" data-upload-card="${u.id}">
     ${lead}
+    ${isNeg(u) ? `<div class="sur-note">⚠ 부정적 내용이 포함되어 열람비가 상향(${W(c.price)}) 적용되었습니다</div>` : ''}
     <div class="photo-grid">${photos || '<span style="font-size:11px;color:#9A9488">등록된 사진이 없습니다.</span>'}</div>
     <div class="detail">
-      <div><div class="dt-h">조사원 본문</div><p>${esc(u.note||'본문이 없습니다.')}</p></div>
-      <div><div class="dt-h">조사원 메모 · ${esc(u.inspectorName)} 조사원</div><p>${esc(u.summary||'')}</p></div>
+      <div><div class="dt-h">AI 자동 편집</div><p class="ai-note">번호판·얼굴 모자이크와 동·호수·실명·비방 표현 비식별을 마치고 열렸습니다.${(u.photos||[]).some(x=>x.aiMask)?' 금색 점선이 AI가 가린 영역입니다.':''}</p></div>
+      <div><div class="dt-h">히어로 본문</div><p>${esc(u.note||'본문이 없습니다.')}</p></div>
+      <div><div class="dt-h">히어로 메모 · ${esc(u.inspectorName)}</div><p>${esc(u.summary||'')}</p></div>
       ${bullets.length ? `<ul>${bullets.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>` : ''}
-      <div class="ledger-line"><span>열람 완료 · 조사원 ${esc(u.inspectorName)} 적립 ${W(CUT.up)}</span><em>플랫폼 ${W(CUT.pf)} · 테스트</em></div>
+      <div class="ledger-line"><span>${isNeg(u)?'부정':'긍정'} 풍문 ${W(c.price)} 열람 · 히어로 ${esc(u.inspectorName)} 적립 ${W(c.up)}</span><em>D1체크 ${W(c.pf)} · 테스트</em></div>
       <div class="btn-row">
         <button class="btn line sm" data-open-report="u:${u.id}">리포트 형식으로 보기</button>
         <button class="btn line sm" data-photo="${u.id}:0">사진 크게</button>
@@ -1812,34 +2008,38 @@ function askUnlock(uploadId){
   const u = S.uploads.find(x=>x.id === uploadId);
   if(!u) return;
   if(u.unlockedAt){ renderView(); return; }
+  const c = cutFor(u), neg = isNeg(u);
   openSheet(`
     <span class="eyebrow"><i></i>테스트 모드 · 실제 결제 없음</span>
-    <h3>이 조사 결과를 열람할까요?</h3>
-    <p class="sh-sub">조사원 ${slotLetter(u.slot)}의 사진 ${(u.photos||[]).length}장과 본문, 메모가 열립니다.</p>
+    <h3>이 풍문을 열어볼까요?</h3>
+    <p class="sh-sub">히어로 ${slotLetter(u.slot)}의 사진 ${(u.photos||[]).length}장과 본문, 메모가 열립니다. 번호판·얼굴은 AI가 모자이크하고 동·호수·실명은 지운 상태입니다.</p>
     <div class="paybox">
-      <div class="pb-main"><span>열람 1건</span><b>${W(CUT.price)}</b></div>
-      <div class="pb-row"><span>조사원 적립 (${PCT(D1_CONFIG.UPLOADER_SHARE)})</span><b>${W(CUT.up)}</b></div>
-      <div class="pb-row"><span>플랫폼 몫 (${PCT(D1_CONFIG.PLATFORM_SHARE)})</span><b>${W(CUT.pf)}</b></div>
+      <div class="pb-main"><span>${neg?'부정 풍문 열람비':'긍정 풍문 열람비'}</span><b>${W(c.price)}</b></div>
+      ${neg?`<div class="pb-row"><span>부정 내용 할증</span><em>긍정 ${W(D1_CONFIG.VIEW_PRICE_POSITIVE)}의 2배 · 클릭 억제용</em></div>`:''}
+      <div class="pb-row"><span>히어로 적립 (${PCT(D1_CONFIG.UPLOADER_SHARE)})</span><b>${W(c.up)}</b></div>
+      <div class="pb-row"><span>D1체크 몫 (${PCT(D1_CONFIG.PLATFORM_SHARE)})</span><b>${W(c.pf)}</b></div>
       <div class="pb-row"><span>결제 수단</span><em>테스트 모드 · 카드·계좌 연결 없음</em></div>
     </div>
     <div class="pay-note">데모 결제입니다. 실제 돈이 오가지 않고, 아래 금액은 이 기기의 정산 원장에만 기록됩니다.</div>
-    <button class="btn amber full" data-confirm-unlock="${u.id}">${W(CUT.price)} 열람하기 (테스트)</button>
-    <button class="btn line full" data-close-sheet="1">취소</button>`);
+    <button class="btn amber full" data-confirm-unlock="${u.id}">${W(c.price)} 내고 풍문 열기 (테스트)</button>
+    <button class="btn line full" data-close-sheet="1">취소</button>
+    ${disclaimerBox('sm')}`);
 }
 function unlockUpload(uploadId){
   const u = S.uploads.find(x=>x.id === uploadId);
   if(!u || u.unlockedAt){ closeSheet(); if(u) renderView(); return; }
   const now = new Date();
   const at = iso(now) + ' ' + pad2(now.getHours()) + ':' + pad2(now.getMinutes());
+  const c = cutFor(u);
   S.ledger.unshift({
     id:'l'+(++S.seq), uploadId:u.id, reqId:u.reqId, inspectorId:u.inspectorId, inspectorName:u.inspectorName,
-    amount:CUT.price, uploaderCut:CUT.up, platformCut:CUT.pf, at, mode:'demo'
+    verdict: isNeg(u) ? 'neg' : 'pos', price:c.price, amount:c.price, uploaderCut:c.up, platformCut:c.pf, at, mode:'demo'
   });
   u.unlockedAt = at;
   save();
   closeSheet();
   renderView();
-  toast('열람 완료 · 조사원 ' + W(CUT.up) + ' / 플랫폼 ' + W(CUT.pf) + ' 적립 (테스트)');
+  toast(`${isNeg(u)?'부정':'긍정'} 풍문 열람 완료 · 히어로 ${W(c.up)} / D1체크 ${W(c.pf)} 적립 (테스트)`);
 }
 function openPhoto(uploadId, idx){
   const u = S.uploads.find(x=>x.id === uploadId);
@@ -1847,7 +2047,7 @@ function openPhoto(uploadId, idx){
   const ph = (u.photos||[])[idx];
   if(!ph) return;
   openSheet(`<div class="lightbox"><img src="${ph.src}" alt="현장 사진">
-    <figcaption>${esc(u.inspectorName)} 조사원 · ${periodLabel(u)} · ${ph.demo ? '데모 이미지' : '조사원 촬영'}</figcaption></div>
+    <figcaption>히어로 ${esc(u.inspectorName)} · ${periodLabel(u)} · ${ph.demo ? '데모 이미지' : '히어로 촬영'}${ph.aiMask ? ' · AI 모자이크 적용(번호판·얼굴)' : ''}</figcaption></div>
     <button class="btn line full" data-close-sheet="1">닫기</button>`);
 }
 
@@ -1898,7 +2098,7 @@ function initOrderForm(){
     form.reset();
     $('#o-sum').textContent = '-';
     $('#o-complex').value = '';
-    toast('신청 완료! 조사원이 배정되면 알려드릴게요.');
+    toast('신청 완료! 히어로가 배정되면 알려드릴게요.');
     renderOrder();
     $('#scr-order .scroll').scrollTo({top: 0, behavior:'smooth'});
     // small celebration
@@ -1914,8 +2114,8 @@ function renderInspector(){
   const earned = earnedBy(me.id);
   const openReqs = S.requests.filter(isOpenReq);
 
-  $('#ins-name').textContent = me.name + ' 조사원';
-  $('#ins-sub').textContent = me.zone + ' 담당 · 열람 1건당 ' + W(CUT.up);
+  $('#ins-name').textContent = '히어로 ' + me.name;
+  $('#ins-sub').textContent = me.zone + ' 담당 · 긍정 3,000원 / 부정 6,000원 적립';
   $('#ins-done').textContent = publicMine.length;
   $('#ins-expected').textContent = W(earned);
   $('#ins-open').textContent = openReqs.length;
@@ -1928,16 +2128,16 @@ function renderInspector(){
     const ups = uploadsOf(r.id);
     const mineUp = ups.find(u=>u.inspectorId === me.id);
     const pos = ups.filter(u=>u.verdict === 'pos').length;
-    const dots = Array.from({length: D1_CONFIG.MAX_INSPECTORS}).map((_,i)=>{
+    const dots = Array.from({length: D1_CONFIG.MAX_HEROES}).map((_,i)=>{
       const taken = ups.some(u=>u.slot === i);
       return `<i class="${taken ? 'on' : ''}">${slotLetter(i)}</i>`;
     }).join('');
     return `<div class="ord">
-      <div class="ord-top"><b>${esc(r.complex)}</b><span class="chip ${ups.length >= D1_CONFIG.MAX_INSPECTORS ? 'w' : 'v'}">${ups.length}/${D1_CONFIG.MAX_INSPECTORS}명</span></div>
+      <div class="ord-top"><b>${esc(r.complex)}</b><span class="chip ${ups.length >= D1_CONFIG.MAX_HEROES ? 'w' : 'v'}">${ups.length}/${D1_CONFIG.MAX_HEROES}명</span></div>
       <div class="ord-meta">${p.ico} ${p.label} · ${fmtDate(r.date)} (${ddayText(r.date)}) 계약</div>
       <div class="ord-line">${esc(r.area)} · ${p.time}</div>
       ${r.note ? `<div class="ord-line" style="color:#7A7365">“${esc(r.note)}”</div>` : ''}
-      <div class="slot-bar"><div class="slot-dots">${dots}</div><span>${ups.length ? `긍정 ${pos} · 부정 ${ups.length-pos} 올라옴` : '아직 올라온 결과 없음'} · 열람 1건당 ${W(CUT.up)}</span></div>
+      <div class="slot-bar"><div class="slot-dots">${dots}</div><span>${ups.length ? `긍정 ${pos} · 부정 ${ups.length-pos} 올라옴` : '아직 올라온 풍문 없음'} · 긍정 3,000 / 부정 6,000원</span></div>
       ${mineUp
         ? `<div class="ord-acts"><span style="font-size:11px;color:#146B58;font-weight:800">이미 올렸어요 · ${mineUp.status === 'review' ? '검수 중' : '공개됨'}</span></div>`
         : `<div class="ord-acts"><button class="btn mint sm" data-act="check" data-req="${r.id}">사진·관찰 올리기</button></div>`}
@@ -1947,12 +2147,14 @@ function renderInspector(){
   $('#insp-mine').innerHTML = myUps.length ? myUps.map(u=>{
     const r = S.requests.find(x=>x.id === u.reqId) || {};
     const cnt = S.ledger.filter(e=>e.uploadId === u.id).length;
+    const earn = S.ledger.filter(e=>e.uploadId === u.id).reduce((s,e)=>s+e.uploaderCut,0);
     const stChip = u.status === 'approved' ? ['a','공개됨'] : (u.status === 'rejected' ? ['x','반려'] : ['v','검수 대기']);
     return `<div class="ord">
       <div class="ord-top"><b>${esc(r.complex || '의뢰')}</b><span class="chip ${stChip[0]}">${stChip[1]}</span></div>
       <div class="ord-meta">${u.verdict === 'pos' ? '긍정' : '부정'} · ${(u.tags||[]).join(' · ')} · 사진 ${(u.photos||[]).length}장</div>
       <div class="ord-line">“${esc(u.brief || '')}”</div>
-      <div class="ord-line" style="color:var(--mint-dk);font-weight:800">열람 ${cnt}건 · 적립 ${W(cnt * CUT.up)}</div>
+      <div class="ord-line" style="color:#146B58">AI 모자이크·비식별 완료 · ${u.verdict === 'pos' ? '긍정' : '부정'} 판정 · ${u.verdict === 'pos' ? '열람 5,000원' : '열람 10,000원(할증)'}</div>
+      <div class="ord-line" style="color:var(--mint-dk);font-weight:800">열람 ${cnt}건 · 적립 ${W(earn)}</div>
       ${u.status === 'rejected' ? `<div class="ord-line" style="color:#BF4E2E">반려 사유: ${esc(u.rejectReason || '재조사 필요')}</div>` : ''}
     </div>`;
   }).join('') : '<div class="empty"><b>아직 올린 결과가 없어요</b>대기 중인 의뢰에 사진과 관찰을 올려 보세요.</div>';
@@ -1966,7 +2168,7 @@ function openCheck(reqId){
   const me = myInspector();
   const ups = uploadsOf(r.id);
   if(ups.some(u=>u.inspectorId === me.id)){ toast('이 의뢰에는 이미 올렸어요. 한 사람당 1건입니다.'); return; }
-  if(ups.length >= D1_CONFIG.MAX_INSPECTORS){ toast(`이 의뢰는 ${D1_CONFIG.MAX_INSPECTORS}자리가 모두 찼어요.`); return; }
+  if(ups.length >= D1_CONFIG.MAX_HEROES){ toast(`이 의뢰는 ${D1_CONFIG.MAX_HEROES}자리가 모두 찼어요.`); return; }
   ckReqId = reqId;
   ckPhotos = [];
   const p = PRODUCTS[r.product] || PRODUCTS.full;
@@ -1981,7 +2183,7 @@ function openCheck(reqId){
       <b style="font-size:17px;font-weight:800;letter-spacing:-.03em">${esc(r.complex)}</b>
       <span style="font-size:11.5px;color:#6E7B74">${esc(r.area)} · 계약 ${fmtDate(r.date)} (${ddayText(r.date)})</span>
       ${r.note?`<span style="font-size:11.5px;color:#7A7365">의뢰인 요청: ${esc(r.note)}</span>`:''}
-      <div class="slot-bar" style="margin-top:4px"><span class="chip v">조사원 ${me.name} · ${ups.length+1}번째 슬롯</span><span>이 의뢰에 ${ups.length}/${D1_CONFIG.MAX_INSPECTORS}명 참여 중</span></div>
+      <div class="slot-bar" style="margin-top:4px"><span class="chip v">히어로 ${me.name} · ${ups.length+1}번째 슬롯</span><span>이 의뢰에 ${ups.length}/${D1_CONFIG.MAX_HEROES}명 참여 중</span></div>
     </div>
     <form class="ck-form" id="ck-form" novalidate>
       <div class="ck-block">
@@ -1993,6 +2195,13 @@ function openCheck(reqId){
           <button type="button" class="btn line sm" id="ck-demo">데모 사진 3장</button>
         </div>
         <span class="hint" id="ck-photo-hint" style="font-size:10.5px;color:#6E7B74">최대 4장 · 데모에서는 자동으로 줄여 이 기기에만 저장합니다.</span>
+      </div>
+      <div class="ck-block ai-block" id="ck-ai">
+        <div class="ck-head"><span class="ck-ico">🛡️</span><div><b>AI 법적 안전 편집 엔진</b><span>올리는 순간 자동으로 분석하고 가립니다</span></div></div>
+        <div class="ai-step"><i>1</i><div><b>차량 번호판·인물 얼굴 모자이크</b><span id="ck-ai-1">사진을 넣으면 자동 처리</span></div><em id="ck-ai-1-st">대기</em></div>
+        <div class="ai-step"><i>2</i><div><b>동·호수·실명·비방 표현 비식별</b><span>본문에서 사람을 특정할 수 있는 표현을 지웁니다</span></div><em id="ck-ai-2-st">자동</em></div>
+        <div class="ai-step"><i>3</i><div><b>긍정/부정 자동 판정</b><span id="ck-ai-3">판정에 따라 열람비 5,000원 / 10,000원</span></div><em id="ck-ai-3-st">자동</em></div>
+        <p class="law-foot" style="margin:0">AI가 먼저 가리고 관리자가 한 번 더 검수합니다. 그래도 올린 내용의 최종 책임은 작성자(히어로) 본인에게 있습니다.</p>
       </div>
       <div class="ck-block">
         <div class="ck-head"><span class="ck-ico">🅿️</span><div><b>1. 밤 주차 &amp; 밤길 안전</b><span>22~24시 기준</span></div></div>
@@ -2062,13 +2271,17 @@ function openCheck(reqId){
         <label class="tog"><input type="checkbox" id="ck-l1"><span>공도·공개 주차장 등 공개된 장소에서만 촬영했습니다. <i class="lc-art">형법 제319조</i></span></label>
         <label class="tog"><input type="checkbox" id="ck-l2"><span>특정 동·호수·입주민을 지목하거나 비방하지 않았습니다. <i class="lc-art">정보통신망법 제70조</i></span></label>
         <label class="tog"><input type="checkbox" id="ck-l3"><span>출처 없는 소문은 쓰지 않고 공개된 글만 인용했습니다. <i class="lc-art">형법 제307조</i></span></label>
-        <p class="law-foot" style="margin:2px 0 0">이 3가지를 확인하지 않으면 제출되지 않습니다. 반려되면 의뢰인 열람 공개와 적립이 보류됩니다.</p>
+        <label class="tog"><input type="checkbox" id="ck-disc"><span><b>면책 및 이용 고지에 동의합니다.</b> 내가 올린 콘텐츠의 정확성·적법성과 민·형사상 책임은 작성자(나)에게 있습니다. D1체크는 현장 관찰 정보의 중개 플랫폼으로서 일체의 법적 책임을 지지 않습니다.</span></label>
+        <p class="law-foot" style="margin:2px 0 0">이 4가지를 확인하지 않으면 제출되지 않습니다. 반려되면 의뢰인 공개와 적립이 보류됩니다.</p>
       </div>
 
       <div class="sticky-submit">
         <button type="button" class="btn line full" id="ck-fill" style="height:38px;font-size:12px">데모 값 자동으로 채우기</button>
-        <div class="payout"><span>열람 1건당 적립 (${PCT(D1_CONFIG.UPLOADER_SHARE)})</span><b>${W(CUT.up)}</b></div>
-        <p style="font-size:10px;color:#9A9488;text-align:center;line-height:1.5;margin:0">열람될 때마다 적립됩니다 · 플랫폼 ${W(CUT.pf)} · 테스트 모드</p>
+        <div class="pay-pair">
+          <div><span>긍정 풍문 · 열람 ${W(D1_CONFIG.VIEW_PRICE_POSITIVE)}</span><b>히어로 ${W(cutOf('pos').up)}</b></div>
+          <div><span>부정 풍문 · 열람 ${W(D1_CONFIG.VIEW_PRICE_NEGATIVE)}</span><b>히어로 ${W(cutOf('neg').up)}</b></div>
+        </div>
+        <p style="font-size:10px;color:#9A9488;text-align:center;line-height:1.5;margin:0">열람될 때마다 적립됩니다 · D1체크 몫 ${PCT(D1_CONFIG.PLATFORM_SHARE)} · 테스트 모드</p>
         <button class="btn mint full" type="submit">업로드하고 검수 요청</button>
       </div>
     </form>`;
@@ -2090,6 +2303,14 @@ function renderCkPhotos(){
     || '<span style="font-size:11px;color:#9A9488;grid-column:1/-1">아직 사진이 없습니다. 1장 이상 필요해요.</span>';
   const hint = $('#ck-photo-hint');
   if(hint) hint.textContent = `최대 4장 · ${ckPhotos.length}장 선택됨 · 데모에서는 자동으로 줄여 이 기기에만 저장합니다.`;
+  /* AI 편집 엔진 상태 표시 (사진이 들어오면 1·2단계 완료로 표시) */
+  const a1 = $('#ck-ai-1'), a1s = $('#ck-ai-1-st');
+  if(a1 && a1s){
+    const done = ckPhotos.length > 0;
+    a1.textContent = done ? `번호판·얼굴 ${ckPhotos.filter(p=>p.aiMask).length}곳 모자이크 완료` : '사진을 넣으면 자동 처리';
+    a1s.textContent = done ? '완료' : '대기';
+    a1s.className = done ? 'on' : '';
+  }
 }
 function onCkFiles(e){
   const files = Array.from(e.target.files || []).slice(0, 4 - ckPhotos.length);
@@ -2139,7 +2360,7 @@ function fillCkSample(){
   set('#ck-body', `${v.free}면 여유를 확인하고 22시부터 한 시간 간격으로 다시 봤습니다. 평균 소음은 ${v.avg}dB였고, 아침에는 도보 ${v.walk}분·차량 ${v.min}분이 걸렸습니다. 단지 밖 공도에서만 확인했습니다.`);
   set('#ck-good', v.good); set('#ck-high', (v.high||[]).join(', '));
   set('#ck-summary', `${v.avg <= 45 ? '밤 소음은 기준 이내' : '밤 소음이 기준을 넘는 시간이 있음'}, 주차 자리 ${v.free}면. ${v.items ? '복도 적치물은 확인이 필요합니다.' : '공용부 상태는 양호합니다.'}`);
-  ['#ck-l1','#ck-l2','#ck-l3'].forEach(id=>{ const el=$(id); if(el) el.checked = true; });
+  ['#ck-l1','#ck-l2','#ck-l3','#ck-disc'].forEach(id=>{ const el=$(id); if(el) el.checked = true; });
   if(!ckPhotos.length){ const rr = S.requests.find(x=>x.id===ckReqId)||{}; ckPhotos = demoPhotos(3, rr.product === 'morning' ? 'morning' : 'night'); renderCkPhotos(); }
   toast('데모 값을 채웠어요. 그대로 제출해 보세요.');
 }
@@ -2150,7 +2371,7 @@ function submitCheck(e){
   const me = myInspector();
   const existing = uploadsOf(r.id);
   if(existing.some(u=>u.inspectorId === me.id)){ toast('이 의뢰에는 이미 올렸어요. 한 사람당 1건입니다.'); return; }
-  if(existing.length >= D1_CONFIG.MAX_INSPECTORS){ toast(`이 의뢰는 ${D1_CONFIG.MAX_INSPECTORS}자리가 모두 찼어요.`); return; }
+  if(existing.length >= D1_CONFIG.MAX_HEROES){ toast(`이 의뢰는 ${D1_CONFIG.MAX_HEROES}자리가 모두 찼어요.`); return; }
 
   const num = id => { const el = $(id); if(!el) return null; const v = el.value.trim(); return v === '' ? null : Number(v); };
   const txt = id => { const el = $(id); return el ? el.value.trim() : ''; };
@@ -2168,6 +2389,9 @@ function submitCheck(e){
   if(good.length < 10){ toast('동네 좋은 소문·장점을 10자 이상 적어 주세요.'); $('#ck-good').focus(); return; }
   if(!($('#ck-l1').checked && $('#ck-l2').checked && $('#ck-l3').checked)){
     toast('법적 안전 확인 3가지를 모두 체크해 주세요.'); return;
+  }
+  if(!$('#ck-disc').checked){
+    toast('면책 및 이용 고지에 동의해 주세요.'); return;
   }
 
   const commonState = $('#ck-common').value;
@@ -2193,6 +2417,7 @@ function submitCheck(e){
     at: r.date + ' ' + hhmm,
     photos: ckPhotos.slice(0, 4), note: body, summary,
     answers, verdict: j.verdict, tags: tagsOf(answers),
+    ai: {plate:true, face:true, mask:true, ranAt: iso(new Date())},
     status: 'review', reviewedAt: '', rejectReason: '', unlockedAt: ''
   };
   u.brief = briefLineOf(u);
@@ -2200,7 +2425,7 @@ function submitCheck(e){
   if(r.status === 'waiting') r.status = 'matched';
   syncReqStatus(r);
   save();
-  toast('업로드 완료 · 검수 후 의뢰인에게 가려서 공개됩니다.');
+  toast(`업로드 완료 · AI 모자이크·비식별 적용, ${j.verdict==='neg'?'부정':'긍정'} 판정 → 검수 후 공개`);
   go('inspector');
 }
 
@@ -2213,11 +2438,16 @@ function renderAdmin(){
   const upTotal = led.reduce((s,e)=>s+e.uploaderCut,0);
   const pfTotal = led.reduce((s,e)=>s+e.platformCut,0);
   const pend = S.uploads.filter(u=>u.status === 'review');
+  const posLed = led.filter(e=>e.verdict !== 'neg');
+  const negLed = led.filter(e=>e.verdict === 'neg');
+  const feeTotal = reqs.length * FEE;
 
   $('#adm-kpis').innerHTML = `
     <div class="kpi navy"><span>열람 매출 (테스트)</span><b>${W(total)}<em> · ${led.length}건</em></b></div>
-    <div class="kpi mint"><span>조사원 적립 ${PCT(D1_CONFIG.UPLOADER_SHARE)}</span><b>${W(upTotal)}</b></div>
-    <div class="kpi amber"><span>플랫폼 몫 ${PCT(D1_CONFIG.PLATFORM_SHARE)}</span><b>${W(pfTotal)}</b></div>
+    <div class="kpi"><span>의뢰비 접수 (테스트)</span><b>${W(feeTotal)}<em> · ${reqs.length}건</em></b></div>
+    <div class="kpi mint"><span>히어로 적립 ${PCT(D1_CONFIG.UPLOADER_SHARE)}</span><b>${W(upTotal)}</b></div>
+    <div class="kpi amber"><span>D1체크 몫 ${PCT(D1_CONFIG.PLATFORM_SHARE)}</span><b>${W(pfTotal)}</b></div>
+    <div class="kpi"><span>풍문 열람 (긍정 / 부정)</span><b>${posLed.length} / ${negLed.length}<em>건</em></b></div>
     <div class="kpi"><span>업로드 검수 대기</span><b>${pend.length}<em>건</em></b></div>`;
   $('#adm-all-count').textContent = reqs.length + '건';
 
@@ -2226,29 +2456,41 @@ function renderAdmin(){
 
   $('#adm-up-count').textContent = pend.length + '건';
   $('#adm-uploads').innerHTML = pend.length ? pend.map(uploadCard).join('')
-    : '<div class="empty"><b>검수할 업로드가 없어요</b>조사원이 올리면 이곳에서 승인·반려합니다.</div>';
+    : '<div class="empty"><b>검수할 업로드가 없어요</b>히어로가 올리면 이곳에서 승인·반려합니다.</div>';
 
   const byInsp = {};
   led.forEach(e=>{
-    const k = e.inspectorName || '조사원';
-    byInsp[k] = byInsp[k] || {count:0, payout:0};
+    const k = e.inspectorName || '히어로';
+    byInsp[k] = byInsp[k] || {count:0, payout:0, pos:0, neg:0};
     byInsp[k].count++; byInsp[k].payout += e.uploaderCut;
+    if(e.verdict === 'neg') byInsp[k].neg++; else byInsp[k].pos++;
   });
   const rows = Object.entries(byInsp);
   $('#adm-inspectors').innerHTML = rows.length ? rows.map(([name,v])=>`
-    <div class="insp-sum"><div><b>${esc(name)}</b><span> · 열람 ${v.count}건</span></div><em>${W(v.payout)}</em></div>`).join('')
-    : '<div class="empty"><b>아직 열람 정상이 없어요</b>의뢰인이 열람하면 조사원 몫이 쌓입니다.</div>';
+    <div class="insp-sum"><div><b>히어로 ${esc(name)}</b><span> · 긍정 ${v.pos} · 부정 ${v.neg}</span></div><em>${W(v.payout)}</em></div>`).join('')
+    : '<div class="empty"><b>아직 열람 정상이 없어요</b>의뢰인이 풍문을 열면 히어로 몫이 쌓입니다.</div>';
 
   $('#adm-led-count').textContent = led.length + '건';
   $('#adm-ledger').innerHTML = led.length ? led.slice(0,12).map(e=>{
     const r = reqs.find(x=>x.id === e.reqId) || {};
-    return `<div class="led"><div class="ld-mid"><b>${esc(r.complex || '의뢰')}</b><span>${esc(e.inspectorName)} · ${esc(e.at)} · ${W(e.amount)}</span></div><em>+${W(e.uploaderCut)}<i>플랫폼 ${W(e.platformCut)}</i></em></div>`;
-  }).join('') : '<div class="empty"><b>원장이 비어 있어요</b>가린 조사 결과를 열람하면 이곳에 쌓입니다.</div>';
+    const neg = e.verdict === 'neg';
+    return `<div class="led"><div class="ld-mid"><b>${esc(r.complex || '의뢰')}</b><span><i class="led-v ${neg?'neg':'pos'}">${neg?'부정':'긍정'}</i> ${esc(e.inspectorName)} · ${esc(e.at)} · ${W(e.amount)}</span></div><em>+${W(e.uploaderCut)}<i>D1체크 ${W(e.platformCut)}</i></em></div>`;
+  }).join('') : '<div class="empty"><b>원장이 비어 있어요</b>가려진 풍문을 열면 이곳에 쌓입니다.</div>';
 
   $('#adm-demand-count').textContent = S.demands.length + '명';
   $('#adm-demands').innerHTML = S.demands.length ? S.demands.slice().reverse().map(d=>`
-    <div class="dm-item"><div><b>${esc(d.name)}</b> <span>${esc(d.area)} · ${esc(d.timing)}</span></div><span class="chip ${d.role==='조사원'?'a':'v'}">${esc(d.role)}</span></div>`).join('')
+    <div class="dm-item"><div><b>${esc(d.name)}</b> <span>${esc(d.area)} · ${esc(d.timing)}</span></div><span class="chip ${d.role==='히어로'?'a':'v'}">${esc(d.role)}</span></div>`).join('')
     : '<div class="empty"><b>아직 사전 신청이 없어요</b>수요조사 탭에서 신청을 받아 보세요.</div>';
+
+  /* 스폰서 광고 — 노출 ON/OFF 와 현재 슬롯 목록 */
+  const adsOn = S.adsOn !== false;
+  $('#adm-ad-state').textContent = adsOn ? '노출 중' : '꺼짐';
+  $('#adm-ad-toggle').innerHTML = `<button class="btn ${adsOn?'line':'mint'} sm full" data-act="ads-toggle">${adsOn?'스폰서 광고 끄기':'스폰서 광고 켜기'}</button>`;
+  $('#adm-ads').innerHTML = (D1_CONFIG.ADS||[]).map((ad,i)=>`
+    <div class="adm ad-row">
+      <div class="adm-top"><div><b>${i+1}. [${esc(ad.tag)}] ${esc(ad.title)}</b><div class="adm-sub">${esc(ad.sub||'')} · CTA “${esc(ad.cta||'보기')}”</div></div><span class="chip ${adsOn?'a':'w'}">${adsOn?'노출':'숨김'}</span></div>
+      <p class="ad-note" style="margin:0">본 광고는 D1체크 현장 확인과 무관한 외부 제휴 광고입니다.</p>
+    </div>`).join('');
 
   bindReviewBoxes();
 }
@@ -2264,13 +2506,19 @@ function bindReviewBoxes(){
 }
 function uploadCard(u){
   const r = S.requests.find(x=>x.id === u.reqId) || {};
-  const photos = (u.photos||[]).slice(0,3).map((p,i)=>`<button data-photo="${u.id}:${i}" aria-label="사진 ${i+1}"><img src="${p.src}" alt=""></button>`).join('');
+  const c = cutFor(u);
+  const photos = (u.photos||[]).slice(0,3).map((p,i)=>`<button data-photo="${u.id}:${i}" aria-label="사진 ${i+1}"><img src="${p.src}" alt="">${p.aiMask?'<span class="aimask-tag">AI 모자이크</span>':''}</button>`).join('');
   return `<div class="adm">
     <div class="adm-top">
-      <div><b>${esc(r.complex || '의뢰')}</b><div class="adm-sub">조사원 ${slotLetter(u.slot)} · ${esc(u.inspectorName)} · ${periodLabel(u)} · 사진 ${(u.photos||[]).length}장</div></div>
+      <div><b>${esc(r.complex || '의뢰')}</b><div class="adm-sub">히어로 ${slotLetter(u.slot)} · ${esc(u.inspectorName)} · ${periodLabel(u)} · 사진 ${(u.photos||[]).length}장</div></div>
       <span class="chip ${u.verdict === 'pos' ? 'a' : 'x'}">${u.verdict === 'pos' ? '긍정' : '부정'}</span>
     </div>
-    <div class="adm-money"><span>“${esc(u.brief || '')}”</span><em>열람가 ${W(CUT.price)}</em></div>
+    <div class="adm-money"><span>“${esc(u.brief || '')}”</span><em>${isNeg(u)?'부정':'긍정'} 열람 ${W(c.price)} · 히어로 ${W(c.up)}</em></div>
+    <div class="ai-chips sm">
+      <span class="ai-chip"><i>✓</i>AI 모자이크</span>
+      <span class="ai-chip"><i>✓</i>비식별</span>
+      <span class="ai-chip"><i>✓</i>${u.verdict==='neg'?'부정':'긍정'} 판정</span>
+    </div>
     <div class="photo-grid">${photos}</div>
     <div class="review-box" data-up="${u.id}">
       <div class="rb-h"><span>🔍 업로드 검수</span><span style="font-weight:700">${(u.tags||[]).join(' · ')}</span></div>
@@ -2309,7 +2557,7 @@ function rejectUpload(id){
   const r = S.requests.find(x=>x.id === u.reqId);
   if(r) syncReqStatus(r);
   save(); renderAdmin();
-  toast('반려했어요. 조사원에게 사유가 전달됩니다.');
+  toast('반려했어요. 히어로에게 사유가 전달됩니다.');
 }
 function admCard(r){
   const p = PRODUCTS[r.product] || PRODUCTS.full;
@@ -2321,7 +2569,7 @@ function admCard(r){
   let review = '';
   if(r.status === 'review' && rep){
     review = `<div class="review-box" data-req="${r.id}">
-      <div class="rb-h"><span>🔍 리포트 검수 · ${esc(inspName(rep.inspector))} 조사원</span><span style="font-weight:700">${W(p.price)}</span></div>
+      <div class="rb-h"><span>🔍 리포트 검수 · 히어로 ${esc(inspName(rep.inspector))}</span><span style="font-weight:700">${W(p.price)}</span></div>
       <p style="font-size:11px;color:#8A6530;line-height:1.55">${esc(rep.summary||'')}</p>
       <label class="tog"><input type="checkbox" data-lc="public"><span>공도·공개 주차장 등 공개된 장소 촬영 확인</span></label>
       <label class="tog"><input type="checkbox" data-lc="unit"><span>특정 동·호수 지목·비방 없음 확인</span></label>
@@ -2341,9 +2589,9 @@ function admCard(r){
       <div><b>${esc(r.complex)}</b><div class="adm-sub">${esc(r.area)} · ${p.label} · 계약 ${fmtDate(r.date)}</div></div>
       <span class="chip ${st[1]}">${st[0]}</span>
     </div>
-    <div class="adm-money"><span>조사비 ${W(p.price)}</span><em>업로드 ${ups.length}건 · 공개 ${pub.length} · 열람 ${views}건</em></div>
-    ${r.status==='waiting' ? `<div style="font-size:11px;color:#9A9488">아직 참여한 조사원이 없습니다.</div>` : ''}
-    ${r.status==='matched' ? `<div style="font-size:11px;color:#B4531A">조사원 조사 예정 · ${fmtDate(r.date)} 전날 밤</div>` : ''}
+    <div class="adm-money"><span>의뢰비 ${W(p.price)}</span><em>업로드 ${ups.length}건 · 공개 ${pub.length} · 열람 ${views}건</em></div>
+    ${r.status==='waiting' ? `<div style="font-size:11px;color:#9A9488">아직 참여한 히어로가 없습니다.</div>` : ''}
+    ${r.status==='matched' ? `<div style="font-size:11px;color:#B4531A">히어로 현장 확인 예정 · ${fmtDate(r.date)} 전날 밤</div>` : ''}
     ${r.status==='approved' && rep ? `<div class="btn-row"><button class="btn line sm" data-open-report="${rep.id}">승인된 리포트</button></div>` : ''}
     ${r.status==='rejected' ? `<div style="font-size:11px;color:#BF4E2E">반려 사유: ${esc(rep&&rep.rejectReason||'재조사 필요')}</div>` : ''}
     ${review}
@@ -2371,7 +2619,7 @@ function rejectReq(reqId){
   rep.rejectReason = reason.trim();
   r.status = 'rejected';
   save();
-  toast('반려했어요. 조사원에게 사유가 전달됩니다.');
+  toast('반려했어요. 히어로에게 사유가 전달됩니다.');
   renderAdmin();
 }
 
@@ -2383,7 +2631,7 @@ function renderDemand(){
     $('#dm-list').innerHTML = '<div class="empty"><b>아직 사전 신청이 없어요</b>이 페이지의 첫 신청자가 되어 주세요.</div>';
   }else{
     $('#dm-list').innerHTML = S.demands.slice().reverse().slice(0,8).map(d=>
-      `<div class="dm-item"><div><b>${esc(d.name)}</b> <span>${esc(d.area)} · ${esc(d.timing)}</span></div><span class="chip ${d.role==='조사원'?'a':'v'}">${esc(d.role)}</span></div>`).join('');
+      `<div class="dm-item"><div><b>${esc(d.name)}</b> <span>${esc(d.area)} · ${esc(d.timing)}</span></div><span class="chip ${d.role==='히어로'?'a':'v'}">${esc(d.role)}</span></div>`).join('');
   }
 }
 function initDemandForm(){
@@ -2457,7 +2705,7 @@ function reportHTML(rep){
       <span>${p.ico} ${p.label}</span>
       <span>${esc(r.area||'창원')}</span>
       <span>${rep.nightAt?('밤 '+esc(rep.nightAt.split(' ').pop())):''}${rep.morningAt?(' · 아침 '+esc(rep.morningAt.split(' ').pop())):''} 조사</span>
-      <span>조사원 ${esc(inspName(rep.inspector))}</span>
+      <span>히어로 ${esc(inspName(rep.inspector))}</span>
     </div>
   </div>
 
@@ -2543,16 +2791,19 @@ function reportHTML(rep){
 
     <div class="legal-note">
       <span>🔒</span>
-      <span><b>법적 안전 안내</b> — 이 리포트는 공도·공개 주차장 등 공개된 장소에서 확인 가능한 정보만 담았습니다(형법 제319조, 대법원 2021도15507·2023도16019). 특정 동·호수·입주민에 대한 지목이나 비방은 포함하지 않으며(정보통신망법 제70조·형법 제307조), 소문은 공개된 글만 인용했습니다. 중개·가격·권리 판단은 하지 않습니다(공인중개사법 제2조·제9조).</span>
+      <span><b>법적 안전 안내</b> — 이 리포트는 공도·공개 주차장 등 공개된 장소에서 확인 가능한 정보만 담았습니다(형법 제319조, 대법원 2021도15507·2023도16019). 특정 동·호수·입주민에 대한 지목이나 비방은 포함하지 않으며(정보통신망법 제70조·형법 제307조), 소문은 공개된 글만 인용했습니다. 중개·가격·권리 판단은 하지 않습니다(공인중개사법 제2조·제9조). 사진의 번호판·얼굴은 AI가 모자이크했고 동·호수·실명은 지웠습니다.</span>
     </div>
+
+    ${disclaimerBox('sm')}
 
     ${rep.status==='review' ? `<div class="notice"><span class="n-ico">⏳</span><span><b>검수 대기 중</b> — 관리자가 법적 안전 체크 3항목을 확인하면 의뢰인에게 발송됩니다.</span></div>` : ''}
     ${rep.status==='rejected' ? `<div class="notice" style="background:var(--warn-bg);border-color:#EFCEC1"><span class="n-ico">↩️</span><span><b>반려된 리포트</b> — ${esc(rep.rejectReason||'재조사가 필요합니다.')}</span></div>` : ''}
 
     <div class="rep-foot">
-      <p>하루전체크 D1Check · 창원 파일럿<br>조사원 ${esc(inspName(rep.inspector))} · 촬영 시각·GPS 기록 확인됨</p>
+      <p>하루전체크 D1Check · 창원 파일럿<br>히어로 ${esc(inspName(rep.inspector))} · 촬영 시각·GPS 기록 확인됨</p>
       <p style="margin-top:6px">※ 데모용 샘플 리포트입니다. 실제 단지·입주민 정보와 무관합니다.</p>
     </div>
+    ${adBanner('report')}
   </div>`;
 }
 
@@ -2573,6 +2824,8 @@ document.addEventListener('click', e=>{
   }
   const repBtn = e.target.closest('[data-open-report]');
   if(repBtn){ e.preventDefault(); openReport(repBtn.dataset.openReport); return; }
+  const adBtn = e.target.closest('[data-ad-click]');
+  if(adBtn){ e.preventDefault(); toast('스폰서 광고 데모 영역입니다 · 실제 제휴·광고가 아닙니다.'); return; }
   const viewBtn = e.target.closest('[data-view]');
   if(viewBtn){ e.preventDefault(); openView(viewBtn.dataset.view); return; }
   const inspBtn = e.target.closest('[data-insp]');
@@ -2581,7 +2834,7 @@ document.addEventListener('click', e=>{
     S.inspectorId = inspBtn.dataset.insp;
     S.inspector = myInspector().name;
     save(); renderInspector();
-    toast(myInspector().name + ' 조사원으로 전환했어요.');
+    toast(myInspector().name + ' 히어로로 전환했어요.');
     return;
   }
   const unBtn = e.target.closest('[data-unlock]');
@@ -2611,6 +2864,11 @@ document.addEventListener('click', e=>{
     if(a === 'reject'){ rejectReq(act.dataset.req); }
     if(a === 'approve-upload'){ approveUpload(act.dataset.up); }
     if(a === 'reject-upload'){ rejectUpload(act.dataset.up); }
+    if(a === 'ads-toggle'){
+      S.adsOn = S.adsOn === false ? true : false;
+      save(); renderAdmin();
+      toast(S.adsOn ? '스폰서 광고를 켰어요.' : '스폰서 광고를 껐어요.');
+    }
     if(a === 'report-back'){ go(backScr || 'home'); }
     if(a === 'print-report'){ window.print(); }
     if(a === 'copy-link'){
