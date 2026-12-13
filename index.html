@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>하루전체크 D1Check · 계약 하루 전 밤·아침 현장조사</title>
-<meta name="description" content="계약 하루 전, 그 집의 밤과 아침을 히어로 4명이 확인합니다. 의뢰비 10,000원, AI가 번호판·얼굴을 가린 가려진 풍문을 긍정 5,000원·부정 10,000원에 열어보세요. 창원 파일럿 준비 중.">
+<title>하루전체크 D1Check · 결정 하루 전 집·제품 풍문 확인</title>
+<meta name="description" content="집 계약부터 제품·기기 구매까지, 결정 하루 전 풍문을 히어로 4명이 확인합니다. 의뢰비 10,000원, AI가 번호판·얼굴·개인정보를 가린 가려진 풍문을 긍정 5,000원·부정 10,000원에 열어보세요. 창원 파일럿 준비 중.">
 <meta name="theme-color" content="#134E4A">
 <meta property="og:title" content="하루전체크 D1Check · 계약 하루 전 밤·아침 현장조사">
-<meta property="og:description" content="계약 하루 전, 밤 22~24시와 아침 07:30~08:30의 그 집을 대신 확인해 드립니다.">
+<meta property="og:description" content="계약 하루 전 그 집의 밤과 아침, 3개월 실사용 제품의 소음·내구성·AS까지 대신 확인해 드립니다.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sehoon303-se.github.io/harucheck/">
 <meta property="og:image" content="https://sehoon303-se.github.io/harucheck/assets/og.png">
@@ -215,6 +215,12 @@ h1,h2,h3,p{margin:0}
 .opt .o-price{font-size:13.5px;font-weight:800;white-space:nowrap}
 .opt:has(input:checked){border-color:var(--amber);background:#FFFCF4;box-shadow:0 0 0 3px rgba(232,163,61,.09)}
 .opt:has(input:checked) .o-price{color:var(--amber-dk)}
+/* ── 대상 카테고리 칩 ── */
+.cat-chips{display:flex;gap:6px}
+.cat{position:relative;flex:1;min-width:0}
+.cat input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.cat .cx{display:block;text-align:center;padding:10px 3px;border:1.5px solid var(--line);border-radius:13px;background:#fff;font-size:11.5px;font-weight:800;letter-spacing:-.03em;color:#4C5A54;word-break:keep-all;line-height:1.35}
+.cat:has(input:checked) .cx{border-color:var(--mint);background:var(--mint-bg);color:var(--mint-dk);box-shadow:0 0 0 3px rgba(31,138,114,.09)}
 .sumline{display:flex;align-items:center;justify-content:space-between;padding:13px 14px;border-radius:12px;background:var(--night);color:#fff}
 .sumline span{font-size:12px;color:#BFD6CF;font-weight:600}
 .sumline b{font-size:17px;font-weight:800;color:#F7C67D;letter-spacing:-.03em}
@@ -605,11 +611,11 @@ details.law-more[open]>summary:after{content:"－"}
     <span class="brand-mark"><img src="assets/logo-mark-144.png" alt="" width="36" height="36" decoding="async"></span>
     <div><b>하루전체크</b><span>D1CHECK</span></div>
   </div>
-  <h2>낮에 못 본 그 집의<br>밤과 아침,<br><em>계약 하루 전</em> 대신 봐드립니다</h2>
-  <p>밤 22~24시의 주차와 소음, 아침 07:30~08:30의 출근 동선까지. 창원에서 먼저 시작하는 계약 전 현장조사 매칭 서비스입니다.</p>
+  <h2>낮에 못 본 그 집과 그 제품,<br>결정 <em>하루 전</em>에<br>대신 봐드립니다</h2>
+  <p>밤 22~24시의 주차와 소음, 아침 07:30~08:30의 출근 동선까지. 집 계약부터 제품·기기 구매까지, 결정 하루 전 진짜 풍문을 대신 확인합니다.</p>
   <div class="dk-points">
+    <div><i>✓</i>집·부동산 · 제품·기기 · 중고차 모두</div>
     <div><i>✓</i>5대 항목 · 사진과 수치로 정리한 리포트</div>
-    <div><i>✓</i>계약 전날 밤, 카톡으로 도착</div>
     <div><i>✓</i>동네 히어로에게 열람 1건당 3,000원~ 적립</div>
   </div>
   <div class="dk-foot">© 2026 D1Check · 창원 파일럿 준비 중</div>
@@ -682,7 +688,7 @@ details.law-more[open]>summary:after{content:"－"}
           <div class="hero-logo"><picture><source srcset="assets/logo-lockup.webp" type="image/webp"><img src="assets/logo-lockup.png" alt="D1체크 하루전체크 로고" width="150" height="107" decoding="async" fetchpriority="high"></picture></div>
           <span class="hero-badge"><i></i>창원 파일럿 준비 중</span>
           <h1>낮에 못 본 그 집의<br>밤과 아침,<br><em>계약 하루 전</em> 대신 봐드립니다</h1>
-          <p>밤 22~24시 주차·소음, 아침 07:30~08:30 출근 동선까지 — 여러 히어로의 관찰을 AI가 번호판·얼굴을 가리고 <b style="display:inline;font-weight:800;color:#F7C67D">긍정·부정으로 나눠</b> 먼저 보여 드립니다. 의뢰비 10,000원, 긍정 풍문 5,000원 · 부정 풍문 10,000원에 열어보세요.</p>
+          <p>집 계약부터 제품·기기 구매까지 — 결정 하루 전, 진짜 풍문을 대신 확인합니다. 밤 22~24시 주차·소음과 아침 출근 동선, 로봇청소기 3개월 실사용의 소음·내구성·AS까지. 여러 히어로의 관찰을 AI가 번호판·얼굴·개인정보를 가리고 <b style="display:inline;font-weight:800;color:#F7C67D">긍정·부정으로 나눠</b> 먼저 보여 드립니다. 의뢰비 10,000원, 긍정 풍문 5,000원 · 부정 풍문 10,000원에 열어보세요.</p>
           <div class="hero-btns">
             <button class="btn amber" data-go="order">의뢰 신청하기</button>
             <button class="btn ghost-w" data-open-report="p1">샘플 리포트</button>
@@ -708,7 +714,7 @@ details.law-more[open]>summary:after{content:"－"}
 
       <section class="sec">
         <div class="sec-h"><h2>가려진 풍문, 열어볼까요?</h2><span class="more">긍정 5,000 · 부정 10,000원</span></div>
-        <p class="lead">한 의뢰에 B·C·D·E 히어로가 각자 사진과 관찰 글을 올립니다. AI가 먼저 번호판·얼굴을 가리고 긍정·부정과 주제 태그, 한 줄 요약만 보여 드리고 — 사진과 본문은 풍문을 열 때 공개됩니다.</p>
+        <p class="lead">집·부동산이면 밤과 아침을, 제품·기기면 실사용 소음·내구성·AS를 맡습니다. 한 의뢰에 B·C·D·E 히어로가 각자 사진과 관찰 글을 올리고, AI가 먼저 번호판·얼굴·개인정보를 가린 뒤 긍정·부정과 주제 태그, 한 줄 요약만 보여 드립니다 — 사진과 본문은 풍문을 열 때 공개됩니다.</p>
         <div class="flow" style="margin-top:12px">
           <div class="flow-step"><span class="flow-n">1</span><div><b>히어로 B~E가 같은 의뢰에 각자 올림</b><p>한 사람이 찍은 한 장이 아니라, 서로 다른 시선의 관찰이 쌓입니다.</p></div></div>
           <div class="flow-step"><span class="flow-n">2</span><div><b>AI 모자이크·비식별 · 긍정/부정 자동 판정</b><p>번호판·얼굴은 가리고 동·호수·실명은 지운 뒤, “22시 기준 주차 자리 3개 비어 있음”처럼 수치만 남긴 한 줄 요약을 붙입니다.</p></div></div>
@@ -731,7 +737,8 @@ details.law-more[open]>summary:after{content:"－"}
       </section>
 
       <section class="sec">
-        <div class="sec-h"><h2>5대 체크 항목</h2><span class="more">현실 + 긍정 균형</span></div>
+        <div class="sec-h"><h2>5대 체크 항목</h2><span class="more">집·부동산 기준</span></div>
+        <p class="lead" style="margin:-4px 0 10px">제품·기기는 같은 방식으로 <b style="display:inline;font-weight:800">실사용 소음 · 내구성 · AS 응대 · 구성/가격 · 장단점</b>을 확인해 풍문으로 올립니다.</p>
         <div class="checks">
           <div class="check-card"><span class="check-ico">🅿️</span><div><b>밤 주차 &amp; 밤길 안전</b><p>22~24시 지상·지하 빈자리, 이중주차, 가로등·CCTV·어두운 구간</p></div></div>
           <div class="check-card"><span class="check-ico">🔊</span><div><b>밤 소음(dB) &amp; 야간 분위기</b><p>시간대별 소음 측정, 최고 소음 원인, 23시 이후 거리 분위기</p></div></div>
@@ -750,6 +757,11 @@ details.law-more[open]>summary:after{content:"－"}
             <p>의뢰인이 이미 정한 주소에 대해, 일반 공중에게 열린 장소에서 물리적 환경만 관찰해 수치와 사진으로 정리하는 <b style="display:inline;font-weight:800">현장 사실 조사</b>입니다. 거래를 알선하거나 가격·권리를 판단하지 않습니다.</p>
           </div>
         </div>
+        <div class="law-banner" style="margin-top:10px">
+          <span class="lb-ico">📦</span>
+          <div>
+            <b>제품·기기 풍문도 같은 원칙입니다</b>
+            <p>실제로 써 본 사람이 직접 확인한 사실과 수치(소음·사용 시간·마모·AS 소요일)만 적습니다. 특정 판매처·제조사·판매자를 지목해 비방하거나, 출처 없는 허위·과장을 쓰지 않습니다(정보통신망법 제70조·형법 제307조). 얼굴·송장·주문서·연락처 같은 개인정보는 AI가 가리고 비식별합니다(개인정보보호법 제15조·제25조·제26조). 리뷰 대행이 아니라 직접 사용한 경험만 풍문으로 올립니다.</p>
         <div class="law-grid">
           <div class="law-card b1">
             <div class="law-top"><span class="law-no">01</span><b>공인중개사법</b><span class="law-badge">중개 금지</span></div>
@@ -797,7 +809,7 @@ details.law-more[open]>summary:after{content:"－"}
       <section class="sec" id="disclaimer">
         <div class="disc big">
           <b>면책 및 이용 고지</b>
-          <p>D1체크(D1Check)는 계약 전 현장 관찰 정보의 중개 플랫폼으로서, 히어로가 등록한 개별 콘텐츠의 정확성·적법성 및 이로 인해 발생하는 민·형사상 법적 책임은 작성자(히어로) 본인에게 있으며 D1체크는 일체의 법적 책임을 지지 않습니다.</p>
+          <p>D1체크(D1Check)는 집·부동산과 제품·기기의 사전 확인 정보를 전달하는 중개 플랫폼으로서, 히어로가 등록한 개별 콘텐츠의 정확성·적법성 및 이로 인해 발생하는 민·형사상 법적 책임은 작성자(히어로) 본인에게 있으며 D1체크는 일체의 법적 책임을 지지 않습니다.</p>
           <p class="disc-sub">AI 모자이크·비식별 처리와 관리자 검수는 위험을 줄이기 위한 <b>사전 차단 장치</b>이며, 법적 책임의 소재를 바꾸지 않습니다. 의뢰인은 열람한 풍문을 제3자에게 다시 유포하지 않는 조건으로 열람합니다.</p>
         </div>
       </section>
@@ -868,15 +880,24 @@ details.law-more[open]>summary:after{content:"－"}
 
     <div class="scroll">
       <div class="pagehead">
-        <span class="eyebrow"><i></i>계약 하루 전</span>
-        <h1>그 집, 밤과 아침을<br>대신 확인해 드릴게요</h1>
-        <p>단지명과 계약 예정일만 알려 주세요. 창원 지역 히어로 B~E가 각자 확인해 올립니다.</p>
+        <span class="eyebrow"><i></i>결정 하루 전</span>
+        <h1>그 집도, 그 제품도<br>대신 확인해 드릴게요</h1>
+        <p>주소든 제품명이든, 확인할 대상과 날짜만 알려 주세요. 창원 지역 히어로 B~E가 각자 확인해 올립니다.</p>
       </div>
 
       <div class="pad" style="margin-top:14px">
         <form class="card card-pad form" id="order-form" novalidate>
           <div class="fld">
-            <label for="o-complex">단지명 · 주소 <span class="hint">필수</span></label>
+            <span class="flabel">무엇을 확인할까요? <span class="hint">필수</span></span>
+            <div class="cat-chips" id="o-cats">
+              <label class="cat"><input type="radio" name="category" value="estate" checked><span class="cx">🏠 집·부동산</span></label>
+              <label class="cat"><input type="radio" name="category" value="product"><span class="cx">📦 제품·기기</span></label>
+              <label class="cat"><input type="radio" name="category" value="other"><span class="cx">🚗 중고차·기타</span></label>
+            </div>
+          </div>
+
+          <div class="fld">
+            <label for="o-complex"><span id="o-complex-label">단지명 · 주소</span> <span class="hint">필수</span></label>
             <input id="o-complex" list="area-list" placeholder="예: 상남동 소망더봄 101동" autocomplete="off">
             <datalist id="area-list">
               <option value="상남동 소망더봄 101동 (성산구)"></option>
@@ -887,31 +908,12 @@ details.law-more[open]>summary:after{content:"－"}
           </div>
 
           <div class="fld">
-            <span class="flabel">확인 시간대 <span class="hint">필수 · 의뢰비는 모두 10,000원</span></span>
-            <div class="opt-grid" id="o-products">
-              <label class="opt">
-                <input type="radio" name="product" value="night">
-                <span class="o-ico">🌙</span>
-                <span class="o-main"><b>밤 체크</b><span>주차 + 소음 · 22:00~24:00</span></span>
-                <span class="o-price">10,000원</span>
-              </label>
-              <label class="opt">
-                <input type="radio" name="product" value="morning">
-                <span class="o-ico">🌅</span>
-                <span class="o-main"><b>아침 체크</b><span>출근 + 동선 · 07:30~08:30</span></span>
-                <span class="o-price">10,000원</span>
-              </label>
-              <label class="opt">
-                <input type="radio" name="product" value="full">
-                <span class="o-ico">🌗</span>
-                <span class="o-main"><b>밤 + 아침 풀패키지</b><span>5대 항목 전체</span></span>
-                <span class="o-price">10,000원</span>
-              </label>
-            </div>
+            <span class="flabel">확인 종류 <span class="hint">필수 · 의뢰비는 모두 10,000원</span></span>
+            <div class="opt-grid" id="o-products"></div>
           </div>
 
           <div class="fld">
-            <label for="o-date">계약 예정일 <span class="hint">필수</span></label>
+            <label for="o-date"><span id="o-date-label">계약 예정일</span> <span class="hint">필수</span></label>
             <input id="o-date" type="date">
             <span class="hint" id="o-date-hint">조사는 계약 전날 밤과 당일 아침에 진행돼요.</span>
           </div>
@@ -927,10 +929,10 @@ details.law-more[open]>summary:after{content:"－"}
           </div>
 
           <div class="sumline"><span>의뢰비 (건당)</span><b id="o-sum">-</b></div>
-          <p style="font-size:10.5px;color:#8A6530;background:var(--amber-bg);border:1px solid #F3E0BC;border-radius:10px;padding:9px 11px;line-height:1.55;margin:0;word-break:keep-all">풍문은 <b>가려서</b> 도착합니다. AI가 번호판·얼굴을 가리고 긍정·부정과 한 줄 요약을 붙입니다. 긍정은 <b>5,000원</b>, 부정은 <b>10,000원</b>에 열어보세요.</p>
+          <p style="font-size:10.5px;color:#8A6530;background:var(--amber-bg);border:1px solid #F3E0BC;border-radius:10px;padding:9px 11px;line-height:1.55;margin:0;word-break:keep-all">풍문은 <b>가려서</b> 도착합니다. AI가 번호판·얼굴·개인정보를 가리고 긍정·부정과 한 줄 요약을 붙입니다. 긍정은 <b>5,000원</b>, 부정은 <b>10,000원</b>에 열어보세요.</p>
           <button class="btn amber full" type="submit">이 조건으로 조사 신청하기</button>
           <p style="font-size:10.5px;color:#9A9488;text-align:center;line-height:1.55">데모 버전입니다 · 실제 결제는 파일럿 오픈 후 진행됩니다</p>
-          <div class="disc sm"><b>면책 및 이용 고지</b><p>D1체크(D1Check)는 계약 전 현장 관찰 정보의 중개 플랫폼으로서, 히어로가 등록한 개별 콘텐츠의 정확성·적법성 및 이로 인해 발생하는 민·형사상 법적 책임은 작성자(히어로) 본인에게 있으며 D1체크는 일체의 법적 책임을 지지 않습니다.</p></div>
+          <div class="disc sm"><b>면책 및 이용 고지</b><p>D1체크(D1Check)는 집·부동산과 제품·기기의 사전 확인 정보를 전달하는 중개 플랫폼으로서, 히어로가 등록한 개별 콘텐츠의 정확성·적법성 및 이로 인해 발생하는 민·형사상 법적 책임은 작성자(히어로) 본인에게 있으며 D1체크는 일체의 법적 책임을 지지 않습니다.</p></div>
         </form>
 
         <div class="law-banner" style="margin-top:12px;border-radius:14px">
@@ -1322,7 +1324,7 @@ const isNeg = u => !!(u && u.verdict === 'neg');
 const cutFor = u => cutOf(isNeg(u) ? 'neg' : 'pos');
 
 /* 면책 및 이용 고지 — 홈·의뢰·결제 시트·업로드 동의·푸터에 공통으로 쓰는 문구 */
-const DISCLAIMER_TXT = 'D1체크(D1Check)는 계약 전 현장 관찰 정보의 중개 플랫폼으로서, 히어로가 등록한 개별 콘텐츠의 정확성·적법성 및 이로 인해 발생하는 민·형사상 법적 책임은 작성자(히어로) 본인에게 있으며 D1체크는 일체의 법적 책임을 지지 않습니다.';
+const DISCLAIMER_TXT = 'D1체크(D1Check)는 집·부동산과 제품·기기의 사전 확인 정보를 전달하는 중개 플랫폼으로서, 히어로가 등록한 개별 콘텐츠의 정확성·적법성 및 이로 인해 발생하는 민·형사상 법적 책임은 작성자(히어로) 본인에게 있으며 D1체크는 일체의 법적 책임을 지지 않습니다.';
 const disclaimerBox = (cls='') => `<div class="disc ${cls}"><b>면책 및 이용 고지</b><p>${DISCLAIMER_TXT}</p></div>`;
 
 /* ── 스폰서 광고 ── */
@@ -1362,7 +1364,8 @@ const DEFAULT_INSPECTORS = [
 const MOSAIC_AREAS = {
   park:   [[50,257,34,13],[262,259,32,13]],  // 차량 번호판 2곳
   street: [[202,222,22,26]],                 // 인물 얼굴·상반신
-  morning:[[66,261,36,13]]                   // 버스 번호판
+  morning:[[66,261,36,13]],                  // 버스 번호판
+  box:    [[126,136,126,72]]                 // 송장·주소(개인정보)
 };
 function mosaicLayer(kind){
   const areas = MOSAIC_AREAS[kind] || [];
@@ -1424,33 +1427,75 @@ function sceneSVG(kind){
       <g fill="#8A7355"><rect x="56" y="164" width="10" height="52" rx="3"/><rect x="318" y="160" width="10" height="56" rx="3"/></g>
       <path d="M170 300c0-60 26-96 62-124s34-58 20-92" stroke="#E8DFC9" stroke-width="26" fill="none" stroke-linecap="round"/>
       <path d="M170 300c0-60 26-96 62-124s34-58 20-92" stroke="#D8C9A8" stroke-width="3" fill="none" stroke-dasharray="10 12"/>
-      <circle cx="120" cy="284" r="14" fill="#F0AE4E" opacity=".35"/><circle cx="150" cy="284" r="10" fill="#EA580C" opacity=".22"/>`
+      <circle cx="120" cy="284" r="14" fill="#F0AE4E" opacity=".35"/><circle cx="150" cy="284" r="10" fill="#EA580C" opacity=".22"/>`,
+    /* ── 제품·기기 데모 사진 ── */
+    device: `<rect width="400" height="300" fill="#F6F1E6"/>
+      <rect y="176" width="400" height="124" fill="#DCCFB6"/>
+      <g stroke="#CDBFA4" stroke-width="2" opacity=".7"><path d="M0 212h400M0 250h400"/><path d="M64 176v124M144 176v124M224 176v124M304 176v124M384 176v124"/></g>
+      <rect y="172" width="400" height="6" fill="#C9BBA0"/>
+      <rect x="286" y="106" width="56" height="70" rx="10" fill="#134E4A"/>
+      <rect x="296" y="118" width="36" height="18" rx="5" fill="#F7C67D" opacity=".85"/>
+      <rect x="296" y="146" width="36" height="6" rx="3" fill="#CFE3DA" opacity=".55"/>
+      <circle cx="180" cy="238" r="46" fill="#2C3B36" opacity=".16"/>
+      <circle cx="176" cy="234" r="46" fill="#1F8A72"/>
+      <circle cx="176" cy="234" r="39" fill="#175A51"/>
+      <circle cx="176" cy="222" r="16" fill="#0E443F"/>
+      <circle cx="176" cy="222" r="8" fill="#F0AE4E" opacity=".85"/>
+      <rect x="140" y="264" width="72" height="9" rx="4" fill="#0A3B36" opacity=".35"/>
+      <circle cx="266" cy="236" r="7" fill="#0A3B36" opacity=".25"/>
+      <rect x="0" y="0" width="400" height="176" fill="#FBF7EC" opacity=".35"/>`,
+    box: `<rect width="400" height="300" fill="#F6F1E6"/>
+      <rect y="196" width="400" height="104" fill="#E2D7C1"/>
+      <rect x="96" y="84" width="208" height="152" rx="6" fill="#C9A578"/>
+      <rect x="96" y="84" width="208" height="26" fill="#B9945F"/>
+      <rect x="188" y="84" width="26" height="152" fill="#D8B98C" opacity=".8"/>
+      <rect x="126" y="136" width="126" height="72" rx="4" fill="#FBF7EC"/>
+      <g fill="#B7AC94"><rect x="136" y="148" width="74" height="6" rx="3"/><rect x="136" y="160" width="96" height="6" rx="3"/><rect x="136" y="172" width="58" height="6" rx="3"/></g>
+      <rect x="136" y="186" width="32" height="12" rx="2" fill="#8A7C60" opacity=".45"/>
+      <circle cx="330" cy="70" r="34" fill="#F0AE4E" opacity=".16"/>
+      <rect x="316" y="196" width="56" height="10" rx="4" fill="#B9AC94" opacity=".4"/>`
   };
   const body = S_[kind] || S_.park;
   return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">' + body + mosaicLayer(kind) + '</svg>');
 }
 const DEMO_KINDS = ['park','street','common','trail','morning'];
 const DEMO_KINDS_AM = ['morning','trail','common','park','street'];
-const demoPhotos = (n, period) => (period === 'morning' ? DEMO_KINDS_AM : DEMO_KINDS).slice(0,n)
+const DEMO_KINDS_PROD = ['device','box','common'];
+const demoPhotos = (n, period) => (period === 'morning' ? DEMO_KINDS_AM : (period === 'product' ? DEMO_KINDS_PROD : DEMO_KINDS)).slice(0,n)
   .map((k,i)=>({src:sceneSVG(k), kind:k, demo:true, aiMask:(MOSAIC_AREAS[k]||[]).length>0, label:'데모 사진 '+(i+1)}));
 
 /* ── 가림 판정 엔진 (규칙 기반 · AI 아님) ── */
-const POS_RE = /(여유|조용|양호|깨끗|가깝|편리|편하|밝|넉넉|정리|친절|공원|상가|점등|안전|좋|쾌적|조망)/g;
-const NEG_RE = /(만차|이중주차|어둡|어두|불편|시끄|넘|지저분|적치|방치|불량|위험|냄새|곰팡|누수|파손|빡빡|정체|힘들|심하|민원|쌓여|쌓인|아쉽)/g;
-function judgeUpload(a, more){
+const POS_RE = /(여유|조용|양호|깨끗|가깝|편리|편하|밝|넉넉|정리|친절|공원|상가|점등|안전|좋|쾌적|조망|만족|트튼|무난|빠르|괜찮|추천)/g;
+const NEG_RE = /(만차|이중주차|어둡|어두|불편|시끄|넘|지저분|적치|방치|불량|위험|냄새|곰팡|누수|파손|빡빡|정체|힘들|심하|민원|쌓여|쌓인|아쉽|고장|마모|지연|끊김|초기화|비싸|따로|걸렸)/g;
+function judgeUpload(a, more, cat){
+  const prod = (cat || 'estate') !== 'estate';
+  const keys = prod ? ['use','durab','asvc','value'] : ['parking','noise','commute','common'];
   let score = 0;
-  ['parking','noise','commute','common'].forEach(k=>{
+  keys.forEach(k=>{
     const lv = a && a[k] && a[k].level;
     score += (lv === 'good' ? 1 : (lv === 'warn' ? -1 : 0)) * 2;   // 항목 판정은 두 배로
   });
-  const text = [a && a.parking && a.parking.note, a && a.noise && a.noise.note, a && a.common && a.common.note, a && a.good && a.good.note, a && a.summary, more]
+  const text = (prod
+      ? [a && a.use && a.use.note, a && a.durab && a.durab.note, a && a.asvc && a.asvc.note, a && a.value && a.value.note, a && a.good && a.good.note, a && a.summary, more]
+      : [a && a.parking && a.parking.note, a && a.noise && a.noise.note, a && a.common && a.common.note, a && a.good && a.good.note, a && a.summary, more])
     .filter(Boolean).join(' ');
   const pos = (text.match(POS_RE) || []).length;
   const neg = (text.match(NEG_RE) || []).length;
   score += Math.min(pos, 2) - Math.min(neg, 2);
   return { verdict: score >= 0 ? 'pos' : 'neg', score };
 }
-function tagsOf(a){
+function tagsOf(a, cat){
+  a = a || {};
+  if((cat || 'estate') !== 'estate'){
+    const u = a.use || {}, d = a.durab || {}, s = a.asvc || {}, v = a.value || {}, g = a.good || {};
+    const t = [];
+    if(u.level && u.level !== 'normal') t.push('소음');
+    if(d.level && d.level !== 'normal') t.push('내구성');
+    if(s.level && s.level !== 'normal') t.push('AS');
+    if(v.level && v.level !== 'normal') t.push('구성');
+    if((g.highlights || []).length || (g.note || '').length >= 10) t.push('장단점');
+    return t.length ? t : ['실사용'];
+  }
   const p = a && a.parking || {}, n = a && a.noise || {}, c = a && a.commute || {}, cm = a && a.common || {}, g = a && a.good || {};
   const t = [];
   if(p.level && p.level !== 'normal') t.push('주차');
@@ -1475,7 +1520,22 @@ function hourOf(at){
   return m ? Number(m[1]) : null;
 }
 function briefLineOf(u){
-  const a = u.answers || {}, p = a.parking || {}, n = a.noise || {}, c = a.commute || {}, cm = a.common || {}, g = a.good || {};
+  const a = u.answers || {};
+  /* ── 제품·기기/중고차 풍문: 수치·상태만 15~30자로 압축 ── */
+  if((u.cat || 'estate') !== 'estate'){
+    const uu = a.use || {}, d = a.durab || {}, s = a.asvc || {}, g = a.good || {};
+    let line = '';
+    if(uu.months != null && uu.noise != null) line = `${uu.months}개월 실사용 · 평균 소음 ${uu.noise}dB`;
+    else if(d.level === 'warn' && d.state) line = `내구성 ${d.state}${d.wear ? ' · ' + d.wear : ''}`;
+    else if(s.level === 'warn') line = `AS ${s.state || '주의'}${s.days ? ' · ' + s.days + '일 소요' : ''}`;
+    else if(uu.months != null) line = `${uu.months}개월 실사용 · ${d.state || '내구성 양호'}`;
+    else if((g.highlights || []).length) line = `${g.highlights.join(' · ')} 확인`;
+    else line = '실사용 관찰 기록';
+    line = fitLine(line);
+    if(line.length < 15) line = fitLine(`${line} · 실사용 ${uu.months || 3}개월`);
+    return line;
+  }
+  const p = a.parking || {}, n = a.noise || {}, c = a.commute || {}, cm = a.common || {}, g = a.good || {};
   const h = hourOf(u.at);
   const when = (h != null ? h + '시' : (u.period === 'morning' ? '07시' : '22시'));
   const tags = tagsOf(a);
@@ -1514,8 +1574,37 @@ function syncReqStatus(r){
 const PRODUCTS = {
   night:   {label:'밤 체크', tag:'주차 + 소음', price:10000, time:'22:00 ~ 24:00', ico:'🌙'},
   morning: {label:'아침 체크', tag:'출근 + 동선', price:10000, time:'07:30 ~ 08:30', ico:'🌅'},
-  full:    {label:'풀패키지', tag:'밤 + 아침', price:10000, time:'밤 + 아침', ico:'🌗'}
+  full:    {label:'풀패키지', tag:'밤 + 아침', price:10000, time:'밤 + 아침', ico:'🌗'},
+  /* ── 제품·기기 / 중고차·기타 ── */
+  use3:    {label:'실사용 3개월', tag:'내구성 + AS', price:10000, time:'실사용 후', ico:'📦'},
+  openbox: {label:'신품 개봉 확인', tag:'초기 불량 + 구성품', price:10000, time:'개봉·설치', ico:'📦'},
+  testdrive:{label:'시승·주행 확인', tag:'주행 + 소음', price:10000, time:'시승 30분', ico:'🚗'},
+  history: {label:'정비·사고 이력', tag:'이력 + 부품', price:10000, time:'이력 확인', ico:'🔧'}
 };
+/* ── 대상 카테고리 ──
+   집·부동산 외에 제품·기기와 중고차·기타도 같은 구조(히어로 관찰 → AI 가림 → 긍정/부정 풍문)로 처리합니다.
+   라벨·입력 힌트만 카테고리에 따라 바뀝니다. */
+const CATS = {
+  estate:  {label:'집·부동산', ico:'🏠', target:'단지명 · 주소', targetPh:'예: 상남동 소망더봄 101동',
+            areaHint:'동까지 적어 주시면 히어로 배정이 빨라져요.', areaValue:'창원',
+            dateLabel:'계약 예정일', dateWord:'계약', dateHintEmpty:'조사는 계약 전날 밤과 당일 아침에 진행돼요.',
+            needTarget:'단지명이나 주소를 적어 주세요.', subject:'현장'},
+  product: {label:'제품·기기', ico:'📦', target:'제품명 · 모델명', targetPh:'예: 로보락 S8 맥스 울트라',
+            areaHint:'모델명까지 적으면 같은 제품을 써 본 히어로로 배정돼요.', areaValue:'제품·기기',
+            dateLabel:'구매 예정일', dateWord:'구매', dateHintEmpty:'확인은 구매 예정일 하루 전에 진행돼요.',
+            needTarget:'제품명이나 모델명을 적어 주세요.', subject:'실사용'},
+  other:   {label:'중고차·기타', ico:'🚗', target:'차량 · 대상 이름', targetPh:'예: 2019년식 아반떼 CN7',
+            areaHint:'연식·주행거리를 함께 적으면 히어로 확인이 빨라져요.', areaValue:'중고차·기타',
+            dateLabel:'확인 예정일', dateWord:'확인', dateHintEmpty:'확인은 예정일 하루 전에 진행돼요.',
+            needTarget:'차량이나 확인할 대상을 적어 주세요.', subject:'사용'}
+};
+const CAT_OPTS = {
+  estate: ['night','morning','full'],
+  product: ['use3','openbox'],
+  other: ['testdrive','history']
+};
+const catOf = x => CATS[(x && x.category) || 'estate'] || CATS.estate;
+const isProdCat = x => ((x && x.category) || 'estate') !== 'estate';
 const STATUS = {
   waiting:  ['매칭 대기','w'],
   matched:  ['현장 확인 예정','m'],
@@ -1528,7 +1617,8 @@ const STATUS = {
 function demoUploads(s){
   const out = [];
   const has = id => (s.requests||[]).some(r=>r.id===id);
-  if(has('r1')){
+  const hasUps = id => (s.uploads||[]).some(u=>u.reqId===id);
+  if(has('r1') && !hasUps('r1')){
     out.push({
       id:'u1', reqId:'r1', slot:0, inspectorId:'b', inspectorName:'하늘', period:'night', at: plus(1)+' 22:40',
       photos: demoPhotos(3),
@@ -1586,7 +1676,7 @@ function demoUploads(s){
       status:'approved', reviewedAt: plus(2)+' 08:50', rejectReason:'', unlockedAt:''
     });
   }
-  if(has('r2')){
+  if(has('r2') && !hasUps('r2')){
     out.push({
       id:'u5', reqId:'r2', slot:0, inspectorId:'b', inspectorName:'하늘', period:'night', at: plus(2)+' 23:05',
       photos: demoPhotos(2),
@@ -1616,12 +1706,49 @@ function demoUploads(s){
       status:'review', reviewedAt:'', rejectReason:'', unlockedAt:''
     });
   }
+  if(has('r5') && !hasUps('r5')){
+    out.push(...demoProductUploads());
+  }
   return out;
+}
+
+/* ── 제품·기기 샘플 풍문 (긍정 1 · 부정 1) — 가려진 풍문 화면에서 바로 열어볼 수 있습니다 ── */
+function demoProductUploads(){
+  return [
+    {
+      id:'u7', reqId:'r5', slot:0, inspectorId:'b', inspectorName:'하늘', period:'use', cat:'product', at: plus(1)+' 20:10',
+      photos: demoPhotos(3,'product'),
+      note:'3개월동안 매일 한 번씩 돌려 봤습니다. 거실 24평 기준 1회 청소에 68분, 물결레 모드 소음은 평균 52dB였습니다. 2주에 한 번 먼지를 터러 주면 흡입력은 그대로였고 3개월 동안 고장은 없었습니다. AS는 채팅 상담 후 이틀 만에 교체 부품을 받았습니다.',
+      summary:'물결레 소음은 조용한 편, 3개월 내구성과 AS 응대 모두 무난합니다.',
+      answers:{
+        use:{months:3, freq:'매일 1회', noise:52, runtime:68, level:'good', note:'1회 68분, 평균 52dB. 밤에는 돌리지 않는 걸 권합니다.'},
+        durab:{state:'양호', wear:'브러시 마모 적음', level:'good', note:'3개월 사용 후에도 흡입력 차이를 느끼지 못했습니다.'},
+        asvc:{state:'양호', days:2, level:'good', note:'채팅 상담 후 이틀 만에 교체 부품 수령.'},
+        value:{state:'보통', level:'normal', note:'구성은 무난하지만 소모품 주기는 짧은 편입니다.'},
+        good:{level:'good', note:'공개 카페 글에서 물결레 소음이 크지 않다는 언급 3건을 확인했습니다.', highlights:['물결레 소음 조용','AS 응대 빠름']}
+      },
+      status:'approved', reviewedAt: plus(1)+' 21:00', rejectReason:'', unlockedAt:''
+    },
+    {
+      id:'u8', reqId:'r5', slot:1, inspectorId:'c', inspectorName:'보라', period:'use', cat:'product', at: plus(1)+' 20:40',
+      photos: demoPhotos(2,'product'),
+      note:'같은 모델을 4개월 썼습니다. 3개월이 지나면서 물탱크 냄새가 났고 물결레 패드를 두 번 갈았습니다. AS는 상담 연결까지 18분, 기사 방문은 6일 걸렸습니다. 앱 업데이트 후 저장한 지도가 한 번 초기화됐습니다.',
+      summary:'소모품과 AS 대기 시간이 아쉽습니다. 물결레를 자주 쓰는 집이라면 확인해 보세요.',
+      answers:{
+        use:{months:4, freq:'주 5회', noise:58, runtime:74, level:'normal', note:'물결레 모드 58dB, 1회 74분. 낮에만 돌릴 만합니다.'},
+        durab:{state:'주의', wear:'물탱크 냄새 · 패드 2회 교체', level:'warn', note:'3개월 후 물탱크 냄새가 났고 패드 이음음도 생겼습니다.'},
+        asvc:{state:'주의', days:6, level:'warn', note:'상담 연결 18분, 기사 방문 6일 소요.'},
+        value:{state:'보통', level:'normal', note:'소모품 주기가 짧아 유지비가 붙습니다.'},
+        good:{level:'good', note:'흡입 자체는 만족한다는 공개 후기가 많았습니다.', highlights:['흡입력 만족']}
+      },
+      status:'approved', reviewedAt: plus(1)+' 21:00', rejectReason:'', unlockedAt:''
+    }
+  ];
 }
 
 function seed(){
   const base = {
-    v: 3,
+    v: 4,
     adsOn: true,
     inspector: '하늘',
     inspectorId: 'b',
@@ -1631,7 +1758,8 @@ function seed(){
       {id:'r1', complex:'상남동 소망더봄 101동', area:'성산구 상남동', product:'full', date:plus(2), name:'김민정', phone:'010-****-2214', note:'엘리베이터 소리도 같이 확인 부탁드려요', status:'approved', createdAt:plus(-2)+' 21:10'},
       {id:'r2', complex:'팔용동 햇살아파트 3동', area:'의창구 팔용동', product:'night', date:plus(3), name:'이준호', phone:'010-****-7741', note:'주차가 제일 걱정이에요', status:'review', createdAt:plus(-1)+' 09:40'},
       {id:'r3', complex:'봉림동 별빛빌라 B동', area:'의창구 봉림동', product:'morning', date:plus(5), name:'박선영', phone:'010-****-3390', note:'', status:'waiting', createdAt:plus(-1)+' 14:05'},
-      {id:'r4', complex:'용호동 한들마을 2단지', area:'성산구 용호동', product:'full', date:plus(6), name:'최영수', phone:'010-****-8120', note:'아침에 학원 셔틀 있는지 궁금해요', status:'waiting', createdAt:plus(0)+' 08:20'}
+      {id:'r4', complex:'용호동 한들마을 2단지', area:'성산구 용호동', product:'full', date:plus(6), name:'최영수', phone:'010-****-8120', note:'아침에 학원 셔틀 있는지 궁금해요', status:'waiting', createdAt:plus(0)+' 08:20'},
+      {id:'r5', category:'product', complex:'로보락 S8 맥스 울트라', area:'제품·기기 · 로봇청소기', product:'use3', date:plus(2), name:'한지우', phone:'010-****-5521', note:'실사용 3개월 · 물걸레 소음과 AS 응대가 궁금해요', status:'approved', createdAt:plus(-1)+' 19:20'}
     ],
     reports: [
       {
@@ -1693,7 +1821,7 @@ let S;
      (의뢰·업로드·사전신청 데이터는 그대로 보존) */
 function migrate(s){
   const prev = Number(s.v) || 1;
-  s.v = 3;
+  s.v = 4;
   if(!Array.isArray(s.inspectors) || !s.inspectors.length) s.inspectors = DEFAULT_INSPECTORS.map(x=>({...x}));
   if(!Array.isArray(s.uploads)) s.uploads = [];
   if(!Array.isArray(s.ledger)) s.ledger = [];
@@ -1701,7 +1829,17 @@ function migrate(s){
   if(!s.inspectorId) s.inspectorId = 'b';
   if(typeof s.seq !== 'number') s.seq = 10;
   if(typeof s.adsOn !== 'boolean') s.adsOn = true;
+  if(!Array.isArray(s.requests)) s.requests = [];
+  s.requests.forEach(r=>{ if(!r.category) r.category = 'estate'; });
   if(!s.uploadsSeeded){
+    s.uploads = demoUploads(s).concat(s.uploads);
+    s.uploadsSeeded = true;
+  }
+  /* v:3 → v:4 · 집·부동산 + 제품·기기 카테고리 확장
+     · 기존 의뢰·업로드는 그대로 두고 부동산(estate)으로 설정
+     · 제품·기기 샘플 풍문(r5)을 한 번만 추가해 가려진 풍문 화면에서 바로 볼 수 있게 합니다. */
+  if(prev < 4){
+    if(!s.requests.some(r=>r.id === 'r5')) s.requests.push(SEED_REQ_PRODUCT());
     s.uploads = demoUploads(s).concat(s.uploads);
     s.uploadsSeeded = true;
   }
@@ -1721,9 +1859,13 @@ function migrate(s){
     if(!e.price) e.price = e.amount;
   });
   s.uploads.forEach(u=>{
+    if(!u.cat){
+      const rq = s.requests.find(x=>x.id === u.reqId);
+      u.cat = (rq && rq.category) || 'estate';
+    }
     u.photos = Array.isArray(u.photos) ? u.photos : [];
-    if(!u.verdict) u.verdict = judgeUpload(u.answers||{}, [u.note, u.summary].filter(Boolean).join(' ')).verdict;
-    if(!u.tags) u.tags = tagsOf(u.answers||{});
+    if(!u.verdict) u.verdict = judgeUpload(u.answers||{}, [u.note, u.summary].filter(Boolean).join(' '), u.cat).verdict;
+    if(!u.tags) u.tags = tagsOf(u.answers||{}, u.cat);
     if(!u.brief) u.brief = briefLineOf(u);
     if(u.status === 'public') u.status = 'approved';
     if(!u.ai) u.ai = {plate:true, face:true, mask:true};
@@ -1865,8 +2007,8 @@ function reqCard(r){
   if(!action && r.status === 'matched') action = `<span style="font-size:11px;color:#B4531A">히어로가 현장에 갈 예정이에요 · ${fmtDate(r.date)} 전날 밤</span>`;
   return `<div class="ord">
     <div class="ord-top"><b>${esc(r.complex)}</b><span class="chip ${st[1]}">${st[0]}</span></div>
-    <div class="ord-meta">${p.ico} ${p.label} · ${p.tag} · ${W(p.price)}</div>
-    <div class="ord-line">계약 ${fmtDate(r.date)} (${ddayText(r.date)}) · ${esc(r.area||'창원')}</div>
+    <div class="ord-meta">${catOf(r).ico} ${catOf(r).label} · ${p.ico} ${p.label} · ${W(p.price)}</div>
+    <div class="ord-line">${catOf(r).dateWord} ${fmtDate(r.date)} (${ddayText(r.date)}) · ${esc(r.area || catOf(r).areaValue)}</div>
     ${meta ? `<div class="ord-line" style="color:var(--mint-dk)">${meta}</div>` : ''}
     <div class="steps">${stepsFor(r.status)}</div>
     ${action ? `<div class="ord-acts">${action}</div>` : ''}
@@ -1886,6 +2028,10 @@ function openView(reqId){
   $('#view-wrap').scrollTop = 0;
 }
 function periodLabel(u){
+  if((u.cat || 'estate') !== 'estate'){
+    const m = u.answers && u.answers.use && u.answers.use.months;
+    return m ? `실사용 ${m}개월` : '실사용 확인';
+  }
   const h = hourOf(u.at);
   const bit = u.period === 'morning' ? '아침 조사' : '밤 조사';
   return h != null ? `${bit} · ${pad2(h)}시경` : bit;
@@ -1893,8 +2039,19 @@ function periodLabel(u){
 function lockTiles(n){
   return Array.from({length: Math.min(n,3)}).map(()=>'<span class="lock-tile"></span>').join('');
 }
-function answerBullets(a){
+function answerBullets(a, cat){
   a = a || {};
+  if((cat || 'estate') !== 'estate'){
+    const u = a.use || {}, d = a.durab || {}, s = a.asvc || {}, v = a.value || {}, g = a.good || {};
+    const out = [];
+    if(u.months != null) out.push(`실사용 — ${u.months}개월${u.freq ? ' · ' + u.freq : ''}${u.runtime ? ' · 1회 ' + u.runtime + '분' : ''}`);
+    if(u.noise != null) out.push(`소음 — 평균 ${u.noise}dB`);
+    if(d.state) out.push(`내구성 — ${d.state}${d.wear ? ' · ' + d.wear : ''}`);
+    if(s.state) out.push(`AS — ${s.state}${s.days ? ' · ' + s.days + '일 소요' : ''}`);
+    if(v.state) out.push(`구성·가격 — ${v.state}`);
+    if((g.highlights || []).length) out.push(`장단점 — ${g.highlights.join(' · ')}`);
+    return out;
+  }
   const p = a.parking || {}, n = a.noise || {}, c = a.commute || {}, cm = a.common || {}, g = a.good || {};
   const out = [];
   if(p.free != null) out.push(`주차 — 빈자리 ${p.free}면 / 이중주차 ${p.double||0}대`);
@@ -1918,15 +2075,18 @@ function renderView(){
   pub.forEach(u => (u.tags||[]).forEach(t => tagCount[t] = (tagCount[t]||0) + 1));
   const mine = S.ledger.filter(e=>e.reqId === r.id);
   const spent = mine.reduce((s,e)=>s+e.amount,0);
+  const cat = catOf(r);
+  const prod = isProdCat(r);
 
   const head = `
   <div class="vw-head">
     <span class="badge">🧪 가려진 풍문 · AI 편집 완료</span>
     <h1>${esc(r.complex)}</h1>
     <div class="vh-meta">
+      <span>${cat.ico} ${cat.label}</span>
       <span>${p.ico} ${p.label}</span>
-      <span>계약 ${fmtDate(r.date)} (${ddayText(r.date)})</span>
-      <span>${esc(r.area||'창원')}</span>
+      <span>${cat.dateWord} ${fmtDate(r.date)} (${ddayText(r.date)})</span>
+      <span>${esc(r.area || cat.areaValue)}</span>
     </div>
   </div>
   <div class="pad" style="padding-top:0">
@@ -1943,7 +2103,7 @@ function renderView(){
       ${pend.length ? `<span>검수 중 ${pend.length}건</span>` : ''}
     </div>
     <div class="ms-tags">${Object.entries(tagCount).map(([t,n])=>`<span>${esc(t)} ${n}건</span>`).join('') || '<span>태그 없음</span>'}</div>
-    <div class="ms-note">긍정·부정 판정과 태그는 AI 법적 안전 편집 엔진이 사진·글을 먼저 분석해 붙입니다(주차·소음·조도·동선·공용부·주변환경). 부정 내용은 클릭 수를 낮추려고 열람비를 ${W(D1_CONFIG.VIEW_PRICE_NEGATIVE)}으로 높였습니다. 사진 원본·본문·히어로 이름은 풍문을 열어야만 보입니다.${mine.length ? `<br><b style="color:#F7C67D">지금껏 연 풍문 ${mine.length}건 · ${W(spent)} 사용(데모)</b>` : ''}</div>
+    <div class="ms-note">긍정·부정 판정과 태그는 AI 법적 안전 편집 엔진이 사진·글을 먼저 분석해 붙입니다(${prod ? '소음·내구성·AS·구성·장단점' : '주차·소음·조도·동선·공용부·주변환경'}). 부정 내용은 클릭 수를 낮추려고 열람비를 ${W(D1_CONFIG.VIEW_PRICE_NEGATIVE)}으로 높였습니다. 사진 원본·본문·히어로 이름은 풍문을 열어야만 보입니다.${mine.length ? `<br><b style="color:#F7C67D">지금껏 연 풍문 ${mine.length}건 · ${W(spent)} 사용(데모)</b>` : ''}</div>
   </div>`;
 
   const items = pub.map(u=>maskItem(u, r)).join('');
@@ -1958,7 +2118,7 @@ function renderView(){
     ? '<div class="empty" style="margin:14px 0"><b>아직 올라온 조사가 없어요</b>히어로가 사진과 관찰을 올리면 여기에 가려서 정리됩니다.</div>' : '';
 
   wrap.innerHTML = head + sum + `<div class="mlist">${items}${waitRows}${empty}</div>`
-    + `<div class="pad" style="padding-top:14px"><div class="notice"><span class="n-ico">ℹ️</span><span><b>왜 가리나요?</b> 사진 원본과 본문은 개인을 특정할 수 있는 정보가 섞이기 쉬워, AI가 번호판·얼굴을 모자이크하고 동·호수·실명을 지운 뒤 수치와 한 줄 요약만 먼저 보여 드립니다. 풍문을 여실 때 히어로에게 정산합니다.</span></div></div>`
+    + `<div class="pad" style="padding-top:14px"><div class="notice"><span class="n-ico">ℹ️</span><span><b>왜 가리나요?</b> ${prod ? '사진 원본과 본문에는 얼굴·송장·주문서·연락처·특정 판매처처럼 사람과 거래처를 특정할 수 있는 정보가 섞이기 쉬워, AI가 먼저 가리고 비식별한 뒤 수치와 한 줄 요약만 보여 드립니다. 풍문을 열 때 히어로에게 적립금이 정산됩니다.' : '사진 원본과 본문은 개인을 특정할 수 있는 정보가 섞이기 쉬워, AI가 번호판·얼굴을 모자이크하고 동·호수·실명을 지운 뒤 수치와 한 줄 요약만 먼저 보여 드립니다. 풍문을 여실 때 히어로에게 정산합니다.'}</span></div></div>`
     + `<div class="pad" style="padding-top:12px">${disclaimerBox()}</div>`
     + `<div class="pad" style="padding-top:12px">${adBanner('view')}</div>`
     + `<div style="height:26px"></div>`;
@@ -1967,6 +2127,7 @@ function maskItem(u, r){
   const letter = slotLetter(u.slot);
   const unlocked = !!u.unlockedAt;
   const c = cutFor(u);
+  const prod = isProdCat(u);
   const lead = `
     <div class="mi-top">
       <span class="mi-slot">히어로 ${letter}</span>
@@ -1976,8 +2137,8 @@ function maskItem(u, r){
     <p class="mi-line"><b>요약</b>${esc(u.brief||'')}</p>
     <div class="mi-tags">${(u.tags||[]).map(t=>`<span class="mtag">${esc(t)}</span>`).join('')}<span class="mtag ph">사진 ${(u.photos||[]).length}장</span></div>
     <div class="ai-chips">
-      <span class="ai-chip"><i>✓</i>AI 모자이크 · 번호판·얼굴</span>
-      <span class="ai-chip"><i>✓</i>비식별 · 동·호수·실명</span>
+      <span class="ai-chip"><i>✓</i>${prod ? 'AI 모자이크 · 얼굴·송장' : 'AI 모자이크 · 번호판·얼굴'}</span>
+      <span class="ai-chip"><i>✓</i>${prod ? '비식별 · 개인정보·판매처' : '비식별 · 동·호수·실명'}</span>
       <span class="ai-chip"><i>✓</i>긍정/부정 자동 판정</span>
     </div>`;
 
@@ -1993,19 +2154,19 @@ function maskItem(u, r){
     </article>`;
   }
   const photos = (u.photos||[]).map((ph,i)=>`<button data-photo="${u.id}:${i}" aria-label="사진 ${i+1} 크게 보기"><img src="${ph.src}" alt="현장 사진 ${i+1}" loading="lazy">${ph.aiMask?'<span class="aimask-tag">AI 모자이크</span>':''}</button>`).join('');
-  const bullets = answerBullets(u.answers);
+  const bullets = answerBullets(u.answers, u.cat);
   return `<article class="mitem open" data-upload-card="${u.id}">
     ${lead}
     ${isNeg(u) ? `<div class="sur-note">⚠ 부정적 내용이 포함되어 열람비가 상향(${W(c.price)}) 적용되었습니다</div>` : ''}
     <div class="photo-grid">${photos || '<span style="font-size:11px;color:#9A9488">등록된 사진이 없습니다.</span>'}</div>
     <div class="detail">
-      <div><div class="dt-h">AI 자동 편집</div><p class="ai-note">번호판·얼굴 모자이크와 동·호수·실명·비방 표현 비식별을 마치고 열렸습니다.${(u.photos||[]).some(x=>x.aiMask)?' 금색 점선이 AI가 가린 영역입니다.':''}</p></div>
+      <div><div class="dt-h">AI 자동 편집</div><p class="ai-note">${prod ? '얼굴·송장·주문서 모자이크와 실명·연락처·특정 판매처 표현 비식별을 마치고 열렸습니다.' : '번호판·얼굴 모자이크와 동·호수·실명·비방 표현 비식별을 마치고 열렸습니다.'}${(u.photos||[]).some(x=>x.aiMask)?' 금색 점선이 AI가 가린 영역입니다.':''}</p></div>
       <div><div class="dt-h">히어로 본문</div><p>${esc(u.note||'본문이 없습니다.')}</p></div>
       <div><div class="dt-h">히어로 메모 · ${esc(u.inspectorName)}</div><p>${esc(u.summary||'')}</p></div>
       ${bullets.length ? `<ul>${bullets.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>` : ''}
       <div class="ledger-line"><span>풍문 열람 완료 · 히어로 ${esc(u.inspectorName)} 적립 ${W(c.up)}</span><em>테스트</em></div>
       <div class="btn-row">
-        <button class="btn line sm" data-open-report="u:${u.id}">리포트 형식으로 보기</button>
+        ${prod ? '' : `<button class="btn line sm" data-open-report="u:${u.id}">리포트 형식으로 보기</button>`}
         <button class="btn line sm" data-photo="${u.id}:0">사진 크게</button>
       </div>
     </div>
@@ -2026,7 +2187,7 @@ function askUnlock(uploadId){
   openSheet(`
     <span class="eyebrow"><i></i>테스트 모드 · 실제 결제 없음</span>
     <h3>이 풍문을 열어볼까요?</h3>
-    <p class="sh-sub">히어로 ${slotLetter(u.slot)}의 사진 ${(u.photos||[]).length}장과 본문, 메모가 열립니다. 번호판·얼굴은 AI가 모자이크하고 동·호수·실명은 지운 상태입니다.</p>
+    <p class="sh-sub">히어로 ${slotLetter(u.slot)}의 사진 ${(u.photos||[]).length}장과 본문, 메모가 열립니다. ${isProdCat(u) ? '얼굴·송장·개인정보는 AI가 가리고, 특정 판매처·개인을 지목한 표현은 지운 상태입니다.' : '번호판·얼굴은 AI가 모자이크하고 동·호수·실명은 지운 상태입니다.'}</p>
     <div class="paybox">
       <div class="pb-main"><span>${neg?'부정 풍문 열람비':'긍정 풍문 열람비'}</span><b>${W(c.price)}</b></div>
       ${neg?`<div class="pb-row"><span>부정 내용 할증</span><em>긍정 ${W(D1_CONFIG.VIEW_PRICE_POSITIVE)}의 2배 · 클릭 억제용</em></div>`:''}
@@ -2064,36 +2225,85 @@ function openPhoto(uploadId, idx){
 }
 
 /* order submit */
+function currentCat(){
+  const el = document.querySelector('#o-cats input[name="category"]:checked');
+  return el ? el.value : 'estate';
+}
+function renderProductOpts(cat){
+  const box = $('#o-products');
+  if(!box) return;
+  box.innerHTML = (CAT_OPTS[cat] || CAT_OPTS.estate).map(k=>{
+    const p = PRODUCTS[k];
+    return `<label class="opt">
+      <input type="radio" name="product" value="${k}">
+      <span class="o-ico">${p.ico}</span>
+      <span class="o-main"><b>${p.label}</b><span>${p.tag} · ${p.time}</span></span>
+      <span class="o-price">${W(p.price)}</span>
+    </label>`;
+  }).join('');
+}
+function applyCategory(cat){
+  const c = CATS[cat] || CATS.estate;
+  const lab = $('#o-complex-label');
+  if(lab) lab.textContent = c.target;
+  const inp = $('#o-complex');
+  if(inp){
+    inp.placeholder = c.targetPh;
+    if(cat === 'estate'){ inp.setAttribute('list','area-list'); }
+    else { inp.removeAttribute('list'); }
+  }
+  const hint = $('#o-area-hint');
+  if(hint) hint.textContent = c.areaHint;
+  const dl = $('#o-date-label');
+  if(dl) dl.textContent = c.dateLabel;
+  renderProductOpts(cat);
+  const sum = $('#o-sum');
+  if(sum) sum.textContent = '-';
+  updateDateHint();
+}
 function updateDateHint(){
   const d = $('#o-date').value, h = $('#o-date-hint');
-  if(!d){ h.textContent = '조사는 계약 전날 밤과 당일 아침에 진행돼요.'; return; }
+  const c = CATS[currentCat()] || CATS.estate;
+  if(!h) return;
+  if(!d){ h.textContent = c.dateHintEmpty; return; }
   const dt = new Date(d+'T00:00:00');
   const prev = new Date(dt); prev.setDate(prev.getDate()-1);
-  h.textContent = `${dt.getMonth()+1}월 ${dt.getDate()}일 계약 · 조사는 ${prev.getMonth()+1}월 ${prev.getDate()}일 밤 / ${dt.getMonth()+1}월 ${dt.getDate()}일 아침`;
+  if(currentCat() === 'estate'){
+    h.textContent = `${dt.getMonth()+1}월 ${dt.getDate()}일 계약 · 조사는 ${prev.getMonth()+1}월 ${prev.getDate()}일 밤 / ${dt.getMonth()+1}월 ${dt.getDate()}일 아침`;
+  } else {
+    h.textContent = `${dt.getMonth()+1}월 ${dt.getDate()}일 ${c.dateWord} 예정 · ${c.subject} 확인은 ${prev.getMonth()+1}월 ${prev.getDate()}일부터 가능해요`;
+  }
 }
 function initOrderForm(){
   const form = $('#order-form');
+  applyCategory(currentCat());
   form.addEventListener('change', e=>{
+    if(e.target.name === 'category'){ applyCategory(e.target.value); return; }
     if(e.target.name === 'product'){
       const p = PRODUCTS[e.target.value];
-      $('#o-sum').textContent = W(p.price);
+      if(p) $('#o-sum').textContent = W(p.price);
     }
     if(e.target.id === 'o-date'){ updateDateHint(); }
   });
   form.addEventListener('submit', e=>{
     e.preventDefault();
+    const category = currentCat();
+    const c = CATS[category] || CATS.estate;
     const complex = $('#o-complex').value.trim();
     const product = (form.querySelector('input[name="product"]:checked')||{}).value;
     const date = $('#o-date').value;
-    if(!complex){ toast('단지명이나 주소를 적어 주세요.'); $('#o-complex').focus(); return; }
-    if(!product){ toast('상품을 하나 골라 주세요.'); return; }
-    if(!date){ toast('계약 예정일을 골라 주세요.'); $('#o-date').focus(); return; }
+    if(!complex){ toast(c.needTarget); $('#o-complex').focus(); return; }
+    if(!product){ toast('확인 종류를 하나 골라 주세요.'); return; }
+    if(!date){ toast(`${c.dateLabel}을 골라 주세요.`); $('#o-date').focus(); return; }
     const today = iso(new Date());
-    if(date <= today){ toast('계약 예정일은 내일 이후로 골라 주세요.'); $('#o-date').focus(); return; }
+    if(date <= today){ toast(`${c.dateLabel}은 내일 이후로 골라 주세요.`); $('#o-date').focus(); return; }
     const areaMatch = complex.match(/\(([^)]+)\)/);
-    const area = areaMatch ? areaMatch[1] : (complex.includes('동') ? '창원 ' + complex.split(' ')[0] : '창원');
+    const area = category === 'estate'
+      ? (areaMatch ? areaMatch[1] : (complex.includes('동') ? '창원 ' + complex.split(' ')[0] : '창원'))
+      : c.label;
     const req = {
       id: 'r'+(++S.seq),
+      category,
       complex: complex.replace(/\s*\([^)]*\)\s*$/,'').trim(),
       area,
       product,
@@ -2108,7 +2318,7 @@ function initOrderForm(){
     S.requests.unshift(req);
     save();
     form.reset();
-    $('#o-sum').textContent = '-';
+    applyCategory('estate');
     $('#o-complex').value = '';
     toast('신청 완료! 히어로가 배정되면 알려드릴게요.');
     renderOrder();
@@ -2146,7 +2356,7 @@ function renderInspector(){
     }).join('');
     return `<div class="ord">
       <div class="ord-top"><b>${esc(r.complex)}</b><span class="chip ${ups.length >= D1_CONFIG.MAX_HEROES ? 'w' : 'v'}">${ups.length}/${D1_CONFIG.MAX_HEROES}명</span></div>
-      <div class="ord-meta">${p.ico} ${p.label} · ${fmtDate(r.date)} (${ddayText(r.date)}) 계약</div>
+      <div class="ord-meta">${catOf(r).ico} ${catOf(r).label} · ${p.ico} ${p.label} · ${fmtDate(r.date)} (${ddayText(r.date)}) ${catOf(r).dateWord}</div>
       <div class="ord-line">${esc(r.area)} · ${p.time}</div>
       ${r.note ? `<div class="ord-line" style="color:#7A7365">“${esc(r.note)}”</div>` : ''}
       <div class="slot-bar"><div class="slot-dots">${dots}</div><span>${ups.length ? `긍정 ${pos} · 부정 ${ups.length-pos} 올라옴` : '아직 올라온 풍문 없음'} · 긍정 3,000 / 부정 6,000원</span></div>
@@ -2173,7 +2383,63 @@ function renderInspector(){
 }
 
 /* ── checklist ── */
-let ckReqId = null, ckPhotos = [];
+let ckReqId = null, ckPhotos = [], ckProd = false;
+/* ── 제품·기기/중고차 체크리스트 블록 (실사용·내구성·AS·구성) ── */
+function prodChecklistBlocks(p){
+  return `
+      <div class="ck-block">
+        <div class="ck-head"><span class="ck-ico">⏱️</span><div><b>1. 실사용 기록</b><span>${p.time || '실사용'} · 실제 사용 조건</span></div></div>
+        <div class="ck-grid three">
+          <div class="mini"><label>사용 기간(개월)</label><input id="ck-use-months" type="number" min="0" placeholder="3"></div>
+          <div class="mini"><label>하루 사용</label><input id="ck-use-freq" placeholder="매일 1회"></div>
+          <div class="mini"><label>1회 소요(분)</label><input id="ck-use-runtime" type="number" min="0" placeholder="68"></div>
+        </div>
+        <div class="ck-grid">
+          <div class="mini"><label>평균 소음(dB)</label><input id="ck-use-noise" type="number" min="0" placeholder="52"></div>
+          <div class="mini"><label>사용 모드·환경</label><input id="ck-use-mode" placeholder="물걸레 · 거실 24평"></div>
+        </div>
+        <div class="fld"><textarea id="ck-usenote" placeholder="예: 거실 24평, 1회 68분, 물걸레 모드 평균 52dB. 밤에는 돌리지 않았습니다."></textarea></div>
+      </div>
+
+      <div class="ck-block">
+        <div class="ck-head"><span class="ck-ico">🔧</span><div><b>2. 내구성 · 마모</b><span>쓰는 동안 망가지지 않는가</span></div></div>
+        <div class="ck-grid">
+          <div class="mini"><label>상태</label><select id="ck-dura-state"><option value="양호">양호</option><option value="보통" selected>보통</option><option value="주의">주의</option></select></div>
+          <div class="mini"><label>마모·교체</label><input id="ck-dura-wear" placeholder="브러시 마모 적음"></div>
+        </div>
+        <div class="fld"><textarea id="ck-duranote" placeholder="예: 3개월 사용 후 흡입력 차이 없음. 고무 패킹은 조금 늘어났습니다."></textarea></div>
+      </div>
+
+      <div class="ck-block">
+        <div class="ck-head"><span class="ck-ico">🛠️</span><div><b>3. AS · 수리 응대</b><span>상담 연결·방문까지 걸린 시간</span></div></div>
+        <div class="ck-grid">
+          <div class="mini"><label>응대</label><select id="ck-as-state"><option value="양호">양호</option><option value="보통" selected>보통</option><option value="주의">주의</option></select></div>
+          <div class="mini"><label>소요(일)</label><input id="ck-as-days" type="number" min="0" placeholder="2"></div>
+        </div>
+        <div class="fld"><textarea id="ck-asnote" placeholder="예: 채팅 상담 후 이틀 만에 교체 부품 수령. 기사 방문은 없었습니다."></textarea></div>
+      </div>
+
+      <div class="ck-block">
+        <div class="ck-head"><span class="ck-ico">💳</span><div><b>4. 구성 · 가격</b><span>구성품과 유지비</span></div></div>
+        <div class="ck-grid">
+          <div class="mini"><label>만족도</label><select id="ck-val-state"><option value="양호">양호</option><option value="보통" selected>보통</option><option value="주의">주의</option></select></div>
+          <div class="mini"><label>소모품 주기</label><input id="ck-val-cycle" placeholder="패드 2개월"></div>
+        </div>
+        <div class="fld"><textarea id="ck-valnote" placeholder="예: 구성품은 무난하지만 소모품 주기가 짧아 유지비가 붙습니다."></textarea></div>
+      </div>
+
+      <div class="ck-block">
+        <div class="ck-head"><span class="ck-ico">✍️</span><div><b>실사용 관찰 글</b><span>가린 화면에는 이 글의 요약만 먼저 보입니다</span></div></div>
+        <div class="fld"><textarea id="ck-pbody" placeholder="예: 3개월 동안 매일 한 번씩 돌려 봤습니다. 1회 68분, 물걸레 모드 52dB…"></textarea></div>
+        <span class="hint" style="font-size:10.5px;color:#6E7B74">특정 판매처·개인을 지목하거나 비방하는 표현은 쓰지 않습니다. 의뢰인은 열람 전까지 이 글을 볼 수 없습니다.</span>
+      </div>
+
+      <div class="ck-block">
+        <div class="ck-head"><span class="ck-ico">💬</span><div><b>5. 장단점 · 공개 후기</b><span>공개된 글 · 직접 확인</span></div></div>
+        <div class="fld"><textarea id="ck-pgood" placeholder="예: 공개 카페 글에서 물걸레 소음이 크지 않다는 언급 3건 확인. 흡입력 만족 후기 다수."></textarea></div>
+        <div class="fld"><input id="ck-phigh" placeholder="장단점 키워드 (쉼표로 구분) · 소음 조용, AS 빠름, 소모품 비쌈"></div>
+      </div>`;
+}
 function openCheck(reqId){
   const r = S.requests.find(x=>x.id===reqId);
   if(!r){ toast('의뢰를 찾을 수 없습니다.'); return; }
@@ -2184,22 +2450,25 @@ function openCheck(reqId){
   ckReqId = reqId;
   ckPhotos = [];
   const p = PRODUCTS[r.product] || PRODUCTS.full;
-  const ckPeriod = r.product === 'morning' ? 'morning' : 'night';
+  const prod = isProdCat(r);
+  const cat = catOf(r);
+  ckProd = prod;
+  const ckPeriod = prod ? 'product' : (r.product === 'morning' ? 'morning' : 'night');
   backScr = 'inspector';
   currentScr = 'check';
   $$('.scr').forEach(el=>el.classList.toggle('on', el.id==='scr-check'));
   $('#nav').style.display = 'none';
   $('#ck-wrap').innerHTML = `
     <div class="card card-pad" style="display:flex;flex-direction:column;gap:6px;margin-bottom:12px">
-      <span class="eyebrow"><i></i>${p.label} · ${p.time}</span>
+      <span class="eyebrow"><i></i>${cat.ico} ${cat.label} · ${p.label} · ${p.time}</span>
       <b style="font-size:17px;font-weight:800;letter-spacing:-.03em">${esc(r.complex)}</b>
-      <span style="font-size:11.5px;color:#6E7B74">${esc(r.area)} · 계약 ${fmtDate(r.date)} (${ddayText(r.date)})</span>
+      <span style="font-size:11.5px;color:#6E7B74">${esc(r.area)} · ${cat.dateWord} ${fmtDate(r.date)} (${ddayText(r.date)})</span>
       ${r.note?`<span style="font-size:11.5px;color:#7A7365">의뢰인 요청: ${esc(r.note)}</span>`:''}
       <div class="slot-bar" style="margin-top:4px"><span class="chip v">히어로 ${me.name} · ${ups.length+1}번째 슬롯</span><span>이 의뢰에 ${ups.length}/${D1_CONFIG.MAX_HEROES}명 참여 중</span></div>
     </div>
     <form class="ck-form" id="ck-form" novalidate>
       <div class="ck-block">
-        <div class="ck-head"><span class="ck-ico">📷</span><div><b>현장 사진</b><span>얼굴·번호판·동·호수는 찍지 않습니다</span></div></div>
+        <div class="ck-head"><span class="ck-ico">📷</span><div><b>${prod ? '실사용·제품 사진' : '현장 사진'}</b><span>${prod ? '얼굴·송장·개인정보는 찍지 않습니다' : '얼굴·번호판·동·호수는 찍지 않습니다'}</span></div></div>
         <div class="photo-grid" id="ck-photos"></div>
         <div class="btn-row">
           <label class="btn line sm" for="ck-file" style="cursor:pointer">사진 고르기</label>
@@ -2210,12 +2479,13 @@ function openCheck(reqId){
       </div>
       <div class="ck-block ai-block" id="ck-ai">
         <div class="ck-head"><span class="ck-ico">🛡️</span><div><b>AI 법적 안전 편집 엔진</b><span>올리는 순간 자동으로 분석하고 가립니다</span></div></div>
-        <div class="ai-step"><i>1</i><div><b>차량 번호판·인물 얼굴 모자이크</b><span id="ck-ai-1">사진을 넣으면 자동 처리</span></div><em id="ck-ai-1-st">대기</em></div>
-        <div class="ai-step"><i>2</i><div><b>동·호수·실명·비방 표현 비식별</b><span>본문에서 사람을 특정할 수 있는 표현을 지웁니다</span></div><em id="ck-ai-2-st">자동</em></div>
+        <div class="ai-step"><i>1</i><div><b>${prod ? '얼굴·차량 번호판·송장·주문서 모자이크' : '차량 번호판·인물 얼굴 모자이크'}</b><span id="ck-ai-1">사진을 넣으면 자동 처리</span></div><em id="ck-ai-1-st">대기</em></div>
+        <div class="ai-step"><i>2</i><div><b>${prod ? '실명·연락처·특정 판매처 비방 비식별' : '동·호수·실명·비방 표현 비식별'}</b><span>${prod ? '개인정보와 거래처를 특정할 수 있는 표현을 지웁니다' : '본문에서 사람을 특정할 수 있는 표현을 지웁니다'}</span></div><em id="ck-ai-2-st">자동</em></div>
         <div class="ai-step"><i>3</i><div><b>긍정/부정 자동 판정</b><span id="ck-ai-3">판정에 따라 열람비 5,000원 / 10,000원</span></div><em id="ck-ai-3-st">자동</em></div>
         <p style="font-size:10.5px;color:#146B58;line-height:1.55;margin:0">이 AI 편집·검수 비용은 열람비와 내 적립금(긍정 3,000원 / 부정 6,000원)의 차액에서 충당됩니다.</p>
         <p class="law-foot" style="margin:0">AI가 먼저 가리고 관리자가 한 번 더 검수합니다. 그래도 올린 내용의 최종 책임은 작성자(히어로) 본인에게 있습니다.</p>
       </div>
+      <div style="display:${prod?'none':'flex'};flex-direction:column;gap:14px">
       <div class="ck-block">
         <div class="ck-head"><span class="ck-ico">🅿️</span><div><b>1. 밤 주차 &amp; 밤길 안전</b><span>22~24시 기준</span></div></div>
         <div class="ck-grid three">
@@ -2274,6 +2544,8 @@ function openCheck(reqId){
         <div class="fld"><input id="ck-high" placeholder="장점 키워드 (쉼표로 구분) · 주차 여유, 공원 5분, 생활 상가"></div>
       </div>
 
+      </div>
+      ${prod ? prodChecklistBlocks(p) : ''}
       <div class="ck-block">
         <div class="ck-head"><span class="ck-ico">📝</span><div><b>한 줄 총평</b><span>열람한 의뢰인이 가장 먼저 봅니다</span></div></div>
         <div class="fld"><textarea id="ck-summary" placeholder="예: 밤 주차·소음 모두 기준 이내, 아침 이동 18분. 무난한 단지입니다."></textarea></div>
@@ -2281,11 +2553,16 @@ function openCheck(reqId){
 
       <div class="legal-check">
         <span class="lc-t">🔒 법적 안전 확인 (필수)</span>
+        ${prod ? `
+        <label class="tog"><input type="checkbox" id="ck-p1"><span>공개된 장소 또는 정당한 권한이 있는 대상만 확인했습니다. <i class="lc-art">형법 제319조</i></span></label>
+        <label class="tog"><input type="checkbox" id="ck-p2"><span>특정 판매처·제조사·판매자를 비방하지 않았습니다. <i class="lc-art">정보통신망법 제70조</i></span></label>
+        <label class="tog"><input type="checkbox" id="ck-p3"><span>얼굴·송장·연락처 등 개인정보를 가렸습니다. <i class="lc-art">개인정보보호법 제25조·제26조</i></span></label>
+        <label class="tog"><input type="checkbox" id="ck-p4"><span>직접 확인한 사실만 적었습니다 — 출처 없는 허위·과장 없음. <i class="lc-art">형법 제307조</i></span></label>` : `
         <label class="tog"><input type="checkbox" id="ck-l1"><span>공도·공개 주차장 등 공개된 장소에서만 촬영했습니다. <i class="lc-art">형법 제319조</i></span></label>
         <label class="tog"><input type="checkbox" id="ck-l2"><span>특정 동·호수·입주민을 지목하거나 비방하지 않았습니다. <i class="lc-art">정보통신망법 제70조</i></span></label>
-        <label class="tog"><input type="checkbox" id="ck-l3"><span>출처 없는 소문은 쓰지 않고 공개된 글만 인용했습니다. <i class="lc-art">형법 제307조</i></span></label>
-        <label class="tog"><input type="checkbox" id="ck-disc"><span><b>면책 및 이용 고지에 동의합니다.</b> 내가 올린 콘텐츠의 정확성·적법성과 민·형사상 책임은 작성자(나)에게 있습니다. D1체크는 현장 관찰 정보의 중개 플랫폼으로서 일체의 법적 책임을 지지 않습니다.</span></label>
-        <p class="law-foot" style="margin:2px 0 0">이 4가지를 확인하지 않으면 제출되지 않습니다. 반려되면 의뢰인 공개와 적립이 보류됩니다.</p>
+        <label class="tog"><input type="checkbox" id="ck-l3"><span>출처 없는 소문은 쓰지 않고 공개된 글만 인용했습니다. <i class="lc-art">형법 제307조</i></span></label>`}
+        <label class="tog"><input type="checkbox" id="ck-disc"><span><b>면책 및 이용 고지에 동의합니다.</b> 내가 올린 콘텐츠의 정확성·적법성과 민·형사상 책임은 작성자(나)에게 있습니다. D1체크는 현장 관찰·실사용 정보의 중개 플랫폼으로서 일체의 법적 책임을 지지 않습니다.</span></label>
+        <p class="law-foot" style="margin:2px 0 0">${prod ? '법적 안전 확인 4가지와 면책 동의' : '법적 안전 확인 3가지'}를 마치지 않으면 제출되지 않습니다. 반려되면 의뢰인 공개와 적립이 보류됩니다.</p>
       </div>
 
       <div class="sticky-submit">
@@ -2321,7 +2598,7 @@ function renderCkPhotos(){
   const a1 = $('#ck-ai-1'), a1s = $('#ck-ai-1-st');
   if(a1 && a1s){
     const done = ckPhotos.length > 0;
-    a1.textContent = done ? `번호판·얼굴 ${ckPhotos.filter(p=>p.aiMask).length}곳 모자이크 완료` : '사진을 넣으면 자동 처리';
+    a1.textContent = done ? `${ckProd ? '얼굴·송장' : '번호판·얼굴'} ${ckPhotos.filter(p=>p.aiMask).length}곳 모자이크 완료` : '사진을 넣으면 자동 처리';
     a1s.textContent = done ? '완료' : '대기';
     a1s.className = done ? 'on' : '';
   }
@@ -2355,6 +2632,7 @@ function fileToPhoto(file){
 }
 function fillCkSample(){
   const me = myInspector();
+  if(ckProd){ fillProdSample(me); return; }
   const v = { b:{free:4,total:42,double:1,avg:42,max:56,min:18,walk:12,common:'양호',items:0,mode:'지하철 1호선 상남역',good:'공원 도보 5분, 1층 생활 상가',high:['주차 여유','공원 5분'],peak:'23:10 배달 오토바이',safety:'가로등 8개 중 7개 점등 · CCTV 4대 확인 · 뒤편 골목 1곳이 조금 어둡습니다'},
               c:{free:1,total:28,double:4,avg:51,max:63,min:26,walk:9,common:'보통',items:1,mode:'버스 2개 노선',good:'초등학교 도보 4분, 시장 도보 6분',high:['초등학교 도보 4분'],peak:'23:40 귀가 차량 경음기',safety:'가로등 6개 모두 점등 · CCTV 2대 · 단지 입구 방범 초소'},
               d:{free:3,total:42,double:1,avg:44,max:57,min:16,walk:11,common:'양호',items:0,mode:'지하철 1호선 상남역',good:'근린공원 산책로 도보 5분',high:['공원 5분','생활 상가'],peak:'22:55 이륜차',safety:'가로등 모두 점등 · CCTV 4대 확인'},
@@ -2378,6 +2656,32 @@ function fillCkSample(){
   if(!ckPhotos.length){ const rr = S.requests.find(x=>x.id===ckReqId)||{}; ckPhotos = demoPhotos(3, rr.product === 'morning' ? 'morning' : 'night'); renderCkPhotos(); }
   toast('데모 값을 채웠어요. 그대로 제출해 보세요.');
 }
+/* 제품·기기 데모 값 */
+function fillProdSample(me){
+  const v = {
+    b:{months:3,freq:'매일 1회',runtime:68,noise:52,mode:'물걸레 · 거실 24평',du:'양호',wear:'브러시 마모 적음',as:'양호',days:2,val:'보통',cycle:'패드 3개월'},
+    c:{months:4,freq:'주 5회',runtime:74,noise:58,mode:'물걸레 · 거실+주방',du:'주의',wear:'물탱크 냄새 · 패드 2회 교체',as:'주의',days:6,val:'보통',cycle:'패드 2개월'},
+    d:{months:3,freq:'매일 2회',runtime:62,noise:49,mode:'흡입 · 원룸 12평',du:'양호',wear:'없음',as:'양호',days:1,val:'양호',cycle:'필터 3개월'},
+    e:{months:6,freq:'주 3회',runtime:80,noise:61,mode:'물걸레 · 34평',du:'주의',wear:'바퀴 소음 · 물탱크 냄새',as:'보통',days:4,val:'주의',cycle:'패드 1개월'}
+  }[me.id] || {months:3,freq:'매일 1회',runtime:68,noise:52,mode:'물걸레',du:'양호',wear:'마모 적음',as:'양호',days:2,val:'보통',cycle:'패드 3개월'};
+  const set = (id,val)=>{ const el=$(id); if(el) el.value = val; };
+  set('#ck-use-months', v.months); set('#ck-use-freq', v.freq); set('#ck-use-runtime', v.runtime);
+  set('#ck-use-noise', v.noise); set('#ck-use-mode', v.mode);
+  set('#ck-usenote', `${v.months}개월 동안 ${v.freq} 사용했습니다. 1회 ${v.runtime}분, 평균 소음 ${v.noise}dB였고 사용 모드는 ${v.mode}입니다.`);
+  set('#ck-dura-state', v.du); set('#ck-dura-wear', v.wear);
+  set('#ck-duranote', `${v.months}개월 사용 후 상태는 ${v.du}입니다. ${v.wear} 확인했습니다.`);
+  set('#ck-as-state', v.as); set('#ck-as-days', v.days);
+  set('#ck-asnote', `AS 응대는 ${v.as}, 접수부터 처리까지 ${v.days}일 걸렸습니다.`);
+  set('#ck-val-state', v.val); set('#ck-val-cycle', v.cycle);
+  set('#ck-valnote', `구성품 만족도는 ${v.val}입니다. 소모품 주기는 ${v.cycle} 정도입니다.`);
+  set('#ck-pgood', '공개 카페 글에서 소음과 AS 응대 후기를 확인했습니다. 흡입력 만족 후기도 다수 있습니다.');
+  set('#ck-phigh', '소음 조용, AS 빠름, 소모품 주기');
+  set('#ck-pbody', `${v.months}개월 동안 ${v.freq} 돌려 봤습니다. 1회 ${v.runtime}분, 평균 소음 ${v.noise}dB. ${v.du === '주의' ? '마모와 냄새가 생긴 부분이 있어 확인이 필요합니다.' : '사용 기간 대비 마모는 적은 편입니다.'}`);
+  set('#ck-summary', `${v.noise <= 52 ? '소음은 기준 이내' : '소음은 확인이 필요'}, ${v.months}개월 내구성 ${v.du}. AS 응대 ${v.as}.`);
+  ['#ck-p1','#ck-p2','#ck-p3','#ck-p4','#ck-disc'].forEach(id=>{ const el=$(id); if(el) el.checked = true; });
+  if(!ckPhotos.length){ ckPhotos = demoPhotos(3,'product'); renderCkPhotos(); }
+  toast('데모 값을 채웠어요. 그대로 제출해 보세요.');
+}
 function submitCheck(e){
   e.preventDefault();
   const r = S.requests.find(x=>x.id===ckReqId);
@@ -2386,6 +2690,7 @@ function submitCheck(e){
   const existing = uploadsOf(r.id);
   if(existing.some(u=>u.inspectorId === me.id)){ toast('이 의뢰에는 이미 올렸어요. 한 사람당 1건입니다.'); return; }
   if(existing.length >= D1_CONFIG.MAX_HEROES){ toast(`이 의뢰는 ${D1_CONFIG.MAX_HEROES}자리가 모두 찼어요.`); return; }
+  if(isProdCat(r)){ submitProdCheck(r, me, existing); return; }
 
   const num = id => { const el = $(id); if(!el) return null; const v = el.value.trim(); return v === '' ? null : Number(v); };
   const txt = id => { const el = $(id); return el ? el.value.trim() : ''; };
@@ -2421,7 +2726,7 @@ function submitCheck(e){
     common:{state: commonState, items: num('#ck-items') || 0, level: commonLevel, note: txt('#ck-commonnote')},
     good:{level: 'good', note: good, highlights: txt('#ck-high').split(',').map(s=>s.trim()).filter(Boolean)}
   };
-  const j = judgeUpload(Object.assign({}, answers, {summary}), body);
+  const j = judgeUpload(Object.assign({}, answers, {summary}), body, r.category);
   const now = new Date();
   const hhmm = (r.product === 'morning' ? '08:05' : '22:40');
   const u = {
@@ -2430,7 +2735,57 @@ function submitCheck(e){
     period: r.product === 'morning' ? 'morning' : 'night',
     at: r.date + ' ' + hhmm,
     photos: ckPhotos.slice(0, 4), note: body, summary,
-    answers, verdict: j.verdict, tags: tagsOf(answers),
+    answers, verdict: j.verdict, tags: tagsOf(answers, r.category),
+    ai: {plate:true, face:true, mask:true, ranAt: iso(new Date())},
+    status: 'review', reviewedAt: '', rejectReason: '', unlockedAt: ''
+  };
+  u.brief = briefLineOf(u);
+  S.uploads.unshift(u);
+  if(r.status === 'waiting') r.status = 'matched';
+  syncReqStatus(r);
+  save();
+  toast(`업로드 완료 · AI 모자이크·비식별 적용, ${j.verdict==='neg'?'부정':'긍정'} 판정 → 검수 후 공개`);
+  go('inspector');
+}
+
+/* ── 제품·기기/중고차 업로드 제출 ── */
+function submitProdCheck(r, me, existing){
+  const num = id => { const el = $(id); if(!el) return null; const v = el.value.trim(); return v === '' ? null : Number(v); };
+  const txt = id => { const el = $(id); return el ? el.value.trim() : ''; };
+  const sel = (id, d) => { const el = $(id); return el ? el.value : d; };
+  const months = num('#ck-use-months'), noise = num('#ck-use-noise'), days = num('#ck-as-days');
+  const useNote = txt('#ck-usenote'), body = txt('#ck-pbody'), good = txt('#ck-pgood');
+  if(!ckPhotos.length){ toast('실사용·제품 사진을 1장 이상 올려 주세요.'); return; }
+  if(months === null){ toast('사용 기간(개월)을 적어 주세요.'); $('#ck-use-months').focus(); return; }
+  if(noise === null){ toast('평균 소음(dB)을 적어 주세요.'); $('#ck-use-noise').focus(); return; }
+  if(!useNote){ toast('실사용 내용을 적어 주세요.'); $('#ck-usenote').focus(); return; }
+  if(body.length < 10){ toast('실사용 관찰 글을 10자 이상 적어 주세요.'); $('#ck-pbody').focus(); return; }
+  if(good.length < 10){ toast('장단점·공개 후기를 10자 이상 적어 주세요.'); $('#ck-pgood').focus(); return; }
+  if(!($('#ck-p1').checked && $('#ck-p2').checked && $('#ck-p3').checked && $('#ck-p4').checked)){
+    toast('법적 안전 확인 4가지를 모두 체크해 주세요.'); return;
+  }
+  if(!$('#ck-disc').checked){ toast('면책 및 이용 고지에 동의해 주세요.'); return; }
+
+  const lvOf = s => s === '양호' ? 'good' : (s === '보통' ? 'normal' : 'warn');
+  const durabState = sel('#ck-dura-state','보통'), asState = sel('#ck-as-state','보통'), valState = sel('#ck-val-state','보통');
+  const useLevel = noise <= 52 ? 'good' : (noise <= 58 ? 'normal' : 'warn');
+  const asLevel = (asState === '양호' && (days == null || days <= 3)) ? 'good' : ((asState === '주의' || (days != null && days >= 6)) ? 'warn' : 'normal');
+  const summary = txt('#ck-summary') || (useLevel === 'good' ? '실사용 소음·내구성 모두 기준 이내입니다.' : '실사용 소음이나 마모에서 확인할 점이 있습니다.');
+  const answers = {
+    use:   {months, freq: txt('#ck-use-freq'), runtime: num('#ck-use-runtime'), noise, mode: txt('#ck-use-mode'), level: useLevel, note: useNote},
+    durab: {state: durabState, wear: txt('#ck-dura-wear'), level: lvOf(durabState), note: txt('#ck-duranote')},
+    asvc:  {state: asState, days, level: asLevel, note: txt('#ck-asnote')},
+    value: {state: valState, cycle: txt('#ck-val-cycle'), level: lvOf(valState), note: txt('#ck-valnote')},
+    good:  {level: 'good', note: good, highlights: txt('#ck-phigh').split(',').map(s=>s.trim()).filter(Boolean)}
+  };
+  const j = judgeUpload(Object.assign({}, answers, {summary}), body, r.category);
+  const u = {
+    id: 'u' + (++S.seq), reqId: r.id, slot: existing.length,
+    inspectorId: me.id, inspectorName: me.name,
+    period: 'use', cat: r.category,
+    at: r.date + ' 20:40',
+    photos: ckPhotos.slice(0, 4), note: body, summary,
+    answers, verdict: j.verdict, tags: tagsOf(answers, r.category),
     ai: {plate:true, face:true, mask:true, ranAt: iso(new Date())},
     status: 'review', reviewedAt: '', rejectReason: '', unlockedAt: ''
   };
@@ -2537,12 +2892,12 @@ function uploadCard(u){
     <div class="review-box" data-up="${u.id}">
       <div class="rb-h"><span>🔍 업로드 검수</span><span style="font-weight:700">${(u.tags||[]).join(' · ')}</span></div>
       <p style="font-size:11px;color:#8A6530;line-height:1.55">${esc(u.note || '')}</p>
-      <label class="tog"><input type="checkbox" data-lc="public"><span>공도·공개 주차장 등 공개된 장소 촬영 확인</span></label>
-      <label class="tog"><input type="checkbox" data-lc="unit"><span>특정 동·호수 지목·비방 없음 확인</span></label>
-      <label class="tog"><input type="checkbox" data-lc="source"><span>출처 없는 소문 없음 확인</span></label>
+      <label class="tog"><input type="checkbox" data-lc="public"><span>${isProdCat(u) ? '공개된 장소·정당한 권한이 있는 대상 확인' : '공도·공개 주차장 등 공개된 장소 촬영 확인'}</span></label>
+      <label class="tog"><input type="checkbox" data-lc="unit"><span>${isProdCat(u) ? '특정 판매처·제조사·개인 비방 없음 확인' : '특정 동·호수 지목·비방 없음 확인'}</span></label>
+      <label class="tog"><input type="checkbox" data-lc="source"><span>${isProdCat(u) ? '개인정보(얼굴·송장)·허위사실 없음 확인' : '출처 없는 소문 없음 확인'}</span></label>
       <div class="btn-row">
         <button class="btn mint sm" data-act="approve-upload" data-up="${u.id}" disabled>승인</button>
-        <button class="btn line sm" data-open-report="u:${u.id}">리포트 형식</button>
+        ${isProdCat(u) ? '' : `<button class="btn line sm" data-open-report="u:${u.id}">리포트 형식</button>`}
       </div>
       <div class="reject-row">
         <input id="rju-${u.id}" placeholder="반려 사유 (예: 번호판 노출)">
@@ -2600,7 +2955,7 @@ function admCard(r){
   }
   return `<div class="adm">
     <div class="adm-top">
-      <div><b>${esc(r.complex)}</b><div class="adm-sub">${esc(r.area)} · ${p.label} · 계약 ${fmtDate(r.date)}</div></div>
+      <div><b>${esc(r.complex)}</b><div class="adm-sub">${catOf(r).ico} ${catOf(r).label} · ${esc(r.area)} · ${p.label} · ${catOf(r).dateWord} ${fmtDate(r.date)}</div></div>
       <span class="chip ${st[1]}">${st[0]}</span>
     </div>
     <div class="adm-money"><span>의뢰비 ${W(p.price)}</span><em>업로드 ${ups.length}건 · 공개 ${pub.length} · 열람 ${views}건</em></div>
@@ -2830,7 +3185,12 @@ document.addEventListener('click', e=>{
     e.preventDefault();
     go('order');
     setTimeout(()=>{
-      const radio = $(`#o-products input[value="${orderBtn.dataset.order}"]`);
+      let radio = $(`#o-products input[value="${orderBtn.dataset.order}"]`);
+      if(!radio){
+        const estate = document.querySelector('#o-cats input[value="estate"]');
+        if(estate){ estate.checked = true; applyCategory('estate'); }
+        radio = $(`#o-products input[value="${orderBtn.dataset.order}"]`);
+      }
       if(radio){ radio.checked = true; $('#o-sum').textContent = W(PRODUCTS[orderBtn.dataset.order].price); }
       $('#o-complex').focus();
     }, 60);
@@ -2893,7 +3253,7 @@ document.addEventListener('click', e=>{
     }
     if(a === 'share-link'){
       const url = 'https://sehoon303-se.github.io/harucheck/';
-      if(navigator.share){ navigator.share({title:'하루전체크', text:'계약 하루 전, 밤과 아침을 대신 확인해 드립니다.', url}).catch(()=>{}); }
+      if(navigator.share){ navigator.share({title:'하루전체크', text:'결정 하루 전, 집과 제품의 진짜 풍문을 대신 확인해 드립니다.', url}).catch(()=>{}); }
       else if(navigator.clipboard){ navigator.clipboard.writeText(url).then(()=>toast('링크를 복사했어요.')).catch(()=>toast(url)); }
       else { toast(url); }
     }
