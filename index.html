@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>하루전체크 D1Check · 계약 하루 전 밤·아침 현장조사</title>
-<meta name="description" content="낮에 못 본 그 집의 밤과 아침, 계약 하루 전 대신 봐드립니다. 밤 22~24시 주차·소음, 아침 07:30~08:30 출근 동선까지 5대 항목 리포트. 창원 파일럿 준비 중.">
+<meta name="description" content="계약 하루 전, 그 집의 밤과 아침을 히어로 4명이 확인합니다. 의뢰비 10,000원, AI가 번호판·얼굴을 가린 가려진 풍문을 긍정 5,000원·부정 10,000원에 열어보세요. 창원 파일럿 준비 중.">
 <meta name="theme-color" content="#134E4A">
 <meta property="og:title" content="하루전체크 D1Check · 계약 하루 전 밤·아침 현장조사">
 <meta property="og:description" content="계약 하루 전, 밤 22~24시와 아침 07:30~08:30의 그 집을 대신 확인해 드립니다.">
@@ -2579,7 +2579,7 @@ function admCard(r){
   let review = '';
   if(r.status === 'review' && rep){
     review = `<div class="review-box" data-req="${r.id}">
-      <div class="rb-h"><span>🔍 리포트 검수 · 히어로 ${esc(inspName(rep.inspector))}</span><span style="font-weight:700">${W(p.price)}</span></div>
+      <div class="rb-h"><span>🔍 리포트 검수 · 히어로 ${esc(inspName(rep.inspector))}</span><span style="font-weight:700">의뢰비 ${W(p.price)}</span></div>
       <p style="font-size:11px;color:#8A6530;line-height:1.55">${esc(rep.summary||'')}</p>
       <label class="tog"><input type="checkbox" data-lc="public"><span>공도·공개 주차장 등 공개된 장소 촬영 확인</span></label>
       <label class="tog"><input type="checkbox" data-lc="unit"><span>특정 동·호수 지목·비방 없음 확인</span></label>
