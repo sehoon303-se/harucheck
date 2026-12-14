@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>D1체크 · 390px QA</title>
+<style>
+  html,body{margin:0;background:#0d1523;color:#8fa3bb;font:13px/1.5 system-ui,sans-serif}
+  .wrap{display:flex;gap:20px;padding:18px;align-items:flex-start}
+  .phone{width:390px;height:844px;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 12px 44px rgba(0,0,0,.55)}
+  iframe{width:390px;height:844px;border:0;display:block}
+  .side{width:360px}
+  .side h1{font-size:14px;color:#c9d6e6;margin:0 0 8px}
+  .row{background:#16233a;border-radius:10px;padding:10px 12px;margin-bottom:8px}
+  b{color:#9cc2fa}
+  #errs{font-size:13px;color:#7fd2a0}
+  #errs.bad{color:#ff9a8a}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="phone"><iframe id="app" title="D1체크 390px" src="./?v=8"></iframe></div>
+  <div class="side">
+    <h1>390 × 844 · viewport QA</h1>
+    <div class="row">__hcErrs: <b id="errs">-</b></div>
+    <div class="row" id="detail">-</div>
+  </div>
+</div>
+<script>
+  const f = document.getElementById('app');
+  const errsEl = document.getElementById('errs');
+  const detailEl = document.getElementById('detail');
+  function readErrs(){
+    try{
+      const w = f.contentWindow;
+      const e = w.__hcErrs || [];
+      errsEl.textContent = e.length + '건';
+      errsEl.className = e.length ? 'bad' : '';
+      detailEl.textContent = e.length ? e.join(' | ') : '콘솔·런타임 오류 없음';
+      window.__qaErrs = e.slice();
+    }catch(err){ errsEl.textContent = 'n/a'; }
+  }
+  f.addEventListener('load', () => setInterval(readErrs, 700));
+</script>
+</body>
+</html>
