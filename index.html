@@ -1407,6 +1407,10 @@ function timeLockBlock(u, lk, c){
 }
 let tlTicker = null;
 function tickTimeLocks(){
+  if(typeof currentScr !== 'undefined' && currentScr !== 'view'){
+    if(tlTicker){ clearInterval(tlTicker); tlTicker = null; }
+    return;
+  }
   const els = $$('[data-tl]');
   if(!els.length){ if(tlTicker){ clearInterval(tlTicker); tlTicker = null; } return; }
   let expired = false;
