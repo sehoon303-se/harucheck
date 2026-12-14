@@ -3451,7 +3451,7 @@ initDemandForm();
 })();
 go('home');
 // expose for QA
-window.__harucheck = { get state(){ return S; }, go, openReport, openCheck };
+window.__harucheck = { get state(){ return S; }, go, openReport, openCheck, openView, askUnlock, unlockUpload, negLock, reset(){ localStorage.removeItem(LS_KEY); S = seed(); save(); go('home'); } };
 </script>
 </body>
 </html>
