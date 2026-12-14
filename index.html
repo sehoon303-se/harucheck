@@ -465,6 +465,23 @@ details.law-more[open]>summary:after{content:"－"}
 .ledger-line{display:flex;justify-content:space-between;gap:6px;font-size:10px;font-weight:800;color:var(--pos-dk);background:var(--pos-bg);border-radius:9px;padding:8px 10px}
 .ledger-line em{font-style:normal;color:#4F7C8C}
 
+/* ── 긍정 우선 · 부정 풍문 시차 잠금 ── */
+.ms-policy{display:flex;gap:8px;align-items:flex-start;margin-top:10px;padding:9px 11px;border-radius:10px;
+  background:rgba(156,194,250,.10);border:1px solid rgba(156,194,250,.28);font-size:10.5px;line-height:1.55;
+  color:#CAD6E4;word-break:keep-all;letter-spacing:-.01em}
+.ms-policy b{flex:none;font-weight:900;color:#9CC2FA}
+.tlock{display:flex;gap:10px;align-items:flex-start;margin:10px 13px 0;padding:10px 11px;border-radius:12px;
+  background:linear-gradient(160deg,#2A3748,#232E3E);color:#fff;box-shadow:0 6px 16px rgba(24,34,48,.14)}
+.tlock .tl-ico{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-size:14px;flex:none;
+  background:rgba(156,194,250,.16);border:1px solid rgba(156,194,250,.32)}
+.tlock .tl-main{flex:1;min-width:0}
+.tlock b{display:block;font-size:11.5px;font-weight:900;letter-spacing:-.02em;color:#9CC2FA}
+.tlock span{display:block;font-size:10.5px;line-height:1.55;color:#CAD6E4;margin-top:2px;word-break:keep-all}
+.tlock em{font-style:normal;font-family:var(--mono);font-weight:800;color:#fff;letter-spacing:.02em}
+.tl-demo{padding:8px 13px 0;text-align:right}
+.tl-demo button{font-size:10px;font-weight:800;color:#64748B;text-decoration:underline;text-underline-offset:2px}
+.mitem.is-locked{background:#FBFDFF}
+
 /* ── sheet (결제·사진) ── */
 .sheet-bg{position:fixed;inset:0;z-index:95;background:rgba(16,26,38,.55);backdrop-filter:blur(2px);display:none;align-items:flex-end;justify-content:center}
 .sheet-bg.on{display:flex}
@@ -721,7 +738,7 @@ details.law-more[open]>summary:after{content:"－"}
         <div class="flow" style="margin-top:12px">
           <div class="flow-step"><span class="flow-n">1</span><div><b>히어로 B~E가 같은 의뢰에 각자 올림</b><p>한 사람이 찍은 한 장이 아니라, 서로 다른 시선의 관찰이 쌓입니다.</p></div></div>
           <div class="flow-step"><span class="flow-n">2</span><div><b>AI 모자이크·비식별 · 긍정/부정 자동 판정</b><p>번호판·얼굴은 가리고 동·호수·실명은 지운 뒤, “22시 기준 주차 자리 3개 비어 있음”처럼 수치만 남긴 한 줄 요약을 붙입니다.</p></div></div>
-          <div class="flow-step"><span class="flow-n">3</span><div><b>궁금한 풍문만 골라 열기</b><p>긍정 풍문은 5,000원, 부정 풍문은 10,000원에 열립니다. 열람할 때마다 그 히어로에게 적립금이 쌓이고, 남은 금액은 AI 편집·검수 비용으로 쓰입니다. 부정은 클릭 수를 낮추려 열람비를 높였습니다.</p></div></div>
+          <div class="flow-step"><span class="flow-n">3</span><div><b>궁금한 풍문만 골라 열기</b><p>긍정 풍문은 바로 5,000원에, 부정 풍문은 긍정 풍문을 확인한 뒤 24시간(D+1)이 지나야 10,000원에 열립니다. 열람할 때마다 그 히어로에게 적립금이 쌓이고, 남은 금액은 AI 편집·검수 비용으로 쓰입니다. 부정은 클릭 수를 낮추려 열람비를 높였습니다.</p></div></div>
         </div>
         <div class="notice" style="margin-top:10px">
           <span class="n-ico">🧪</span>
@@ -824,7 +841,7 @@ details.law-more[open]>summary:after{content:"－"}
           <div class="pc-row pos"><span>긍정 풍문 열람비</span><b>5,000원</b><em>히어로 적립 3,000원</em></div>
           <div class="pc-row neg"><span>부정 풍문 열람비 (할증)</span><b>10,000원</b><em>히어로 적립 6,000원</em></div>
         </div>
-        <p class="lead" style="margin-top:9px;font-size:11.5px">부정적 내용은 열람비를 두 배로 올려 무분별한 클릭을 줄입니다. 열람비에서 히어로 적립금을 뺀 차액은 차량 번호판·얼굴·송장·개인정보 자동 모자이크와 동·호수·연락처 비식별 등 <b style="display:inline;font-weight:800">AI 법적 안전 편집·검수 비용</b>으로 사용됩니다.</p>
+        <p class="lead" style="margin-top:9px;font-size:11.5px">부정적 내용은 열람비를 두 배로 올리고 긍정 풍문 확인 후 24시간(D+1) 시차를 두어, 부정부터 한 번에 보지 않도록 합니다. 열람비에서 히어로 적립금을 뺀 차액은 차량 번호판·얼굴·송장·개인정보 자동 모자이크와 동·호수·연락처 비식별 등 <b style="display:inline;font-weight:800">AI 법적 안전 편집·검수 비용</b>으로 사용됩니다.</p>
         <div class="prods" style="margin-top:12px">
           <button class="prod" data-order="night">
             <span class="p-ico">🌙</span>
@@ -1310,6 +1327,13 @@ const D1_CONFIG = {
   MAX_HEROES: 4,               // 의뢰 1건에 동시 참여할 수 있는 히어로 수 (B~E)
   DEMO_PAYMENT: true,          // true면 PG 없이 데모 원장에만 기록 (실제 결제·이체 없음)
 
+  /* ── 긍정 우선 · 부정 풍문 시차 잠금 (2026-12-14 사용자 지시) ──
+     부정 풍문은 긍정 풍문을 처음 연 시각 + NEG_DELAY_HOURS 뒤에 열립니다.
+     긍정 풍문이 하나도 없으면 잠그지 않습니다(먼저 볼 것이 없기 때문). */
+  NEG_POS_FIRST: true,         // false로 두면 시차 잠금을 끕니다
+  NEG_DELAY_HOURS: 24,         // 긍정 확인 후 24시간(D+1)
+  DEMO_ALLOW_NEG_SKIP: true,   // 데모 전용: 24시간 건너뛰고 바로 열어보는 버튼 노출
+
   /* ── 스폰서 광고 슬롯 (AD · 제휴 스폰서) ──
      문구·순서는 이 배열만 고치면 됩니다. 노출 ON/OFF는 관리자 화면에서 바꿉니다.
      광고는 현장 확인·풍문 판정과 무관하고, 풍문의 등급·노출 순서에도 영향을 주지 않습니다. */
@@ -1330,6 +1354,76 @@ const CUT = cutOf('pos');                    // 기본(긍정) 단가 — 정적
 const FEE = D1_CONFIG.REQUEST_FEE;           // 의뢰비
 const isNeg = u => !!(u && u.verdict === 'neg');
 const cutFor = u => cutOf(isNeg(u) ? 'neg' : 'pos');
+
+/* ══════ 긍정 우선 · 부정 풍문 시차 잠금 ══════════════════════════
+   · 긍정 풍문: 즉시 열람
+   · 부정 풍문: '긍정 풍문을 처음 연 시각 + 24시간(D+1)'이 지나야 열람
+   · 긍정 풍문이 하나도 없으면 잠그지 않음
+   · 데모에서는 [24시간 스킵] 버튼으로 바로 열어볼 수 있음 */
+function atToDate(at){
+  const m = String(at||'').match(/(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})/);
+  return m ? new Date(+m[1], +m[2]-1, +m[3], +m[4], +m[5]) : null;
+}
+function dateToAt(d){
+  return `${d.getFullYear()}-${pad2(d.getMonth()+1)}-${pad2(d.getDate())} ${pad2(d.getHours())}:${pad2(d.getMinutes())}`;
+}
+function posSeenAt(reqId){
+  const r = S.requests.find(x=>x.id === reqId);
+  if(r && r.posSeenAt){ const d = atToDate(r.posSeenAt); if(d) return d; }
+  const seen = S.ledger.filter(e=>e.reqId === reqId && e.verdict === 'pos')
+    .map(e=>atToDate(e.at)).filter(Boolean).sort((a,b)=>a-b);
+  return seen[0] || null;
+}
+function negLock(u){
+  if(!u || !isNeg(u)) return {locked:false};
+  if(u.negSkipAt) return {locked:false, skipped:true};
+  if(!D1_CONFIG.NEG_POS_FIRST) return {locked:false, off:true};
+  const pub = uploadsOf(u.reqId).filter(x=>x.status === 'approved');
+  if(!pub.some(x=>!isNeg(x))) return {locked:false, noPositive:true};
+  const anchor = posSeenAt(u.reqId);
+  if(!anchor) return {locked:true, waitingPositive:true, unlockAt:null, anchor:null};
+  const unlockAt = new Date(anchor.getTime() + D1_CONFIG.NEG_DELAY_HOURS * 3600 * 1000);
+  return {locked: Date.now() < unlockAt.getTime(), unlockAt, anchor, waitingPositive:false};
+}
+function fmtRemain(ms){
+  if(!(ms > 0)) return '00:00:00';
+  const t = Math.floor(ms / 1000), d = Math.floor(t / 86400), h = Math.floor((t % 86400) / 3600),
+        m = Math.floor((t % 3600) / 60), sec = t % 60;
+  return (d ? d + '일 ' : '') + pad2(h) + ':' + pad2(m) + ':' + pad2(sec);
+}
+function tlSpan(unlockAt){
+  if(!unlockAt) return '<em>긍정 확인 대기</em>';
+  return `<em data-tl="${dateToAt(unlockAt)}">${fmtRemain(unlockAt.getTime() - Date.now())}</em>`;
+}
+function timeLockBlock(u, lk, c){
+  const at = lk.unlockAt;
+  const head = at
+    ? `시차 잠금 · D+1 · ${pad2(at.getMonth()+1)}.${pad2(at.getDate())} ${pad2(at.getHours())}:${pad2(at.getMinutes())} 오픈`
+    : '시차 잠금 · 긍정 풍문 확인 대기';
+  const body = at
+    ? `긍정 풍문 확인 후 24시간이 지나야 열립니다 · 남은 시간 ${tlSpan(at)}`
+    : '긍정 풍문을 먼저 열어 주세요 · 확인한 뒤 24시간 후에 열립니다';
+  return `<div class="tlock"><span class="tl-ico">⏳</span><div class="tl-main"><b>${head}</b><span>${body}</span></div></div>`;
+}
+let tlTicker = null;
+function tickTimeLocks(){
+  const els = $$('[data-tl]');
+  if(!els.length){ if(tlTicker){ clearInterval(tlTicker); tlTicker = null; } return; }
+  let expired = false;
+  els.forEach(el=>{
+    const t = atToDate(el.getAttribute('data-tl'));
+    if(!t) return;
+    const left = t.getTime() - Date.now();
+    el.textContent = fmtRemain(left);
+    if(left <= 0) expired = true;
+  });
+  if(expired){ if(tlTicker){ clearInterval(tlTicker); tlTicker = null; } renderView(); }
+}
+function startTimeLocks(){
+  if(tlTicker){ clearInterval(tlTicker); tlTicker = null; }
+  tickTimeLocks();
+  if($$('[data-tl]').length) tlTicker = setInterval(tickTimeLocks, 1000);
+}
 
 /* 면책 및 이용 고지 — 홈·의뢰·결제 시트·업로드 동의·푸터에 공통으로 쓰는 문구 */
 const DISCLAIMER_TXT = 'D1체크(D1Check)는 집·부동산과 제품·기기의 사전 확인 정보를 전달하는 중개 플랫폼으로서, 히어로가 등록한 개별 콘텐츠의 정확성·적법성 및 이로 인해 발생하는 민·형사상 법적 책임은 작성자(히어로) 본인에게 있으며 D1체크는 일체의 법적 책임을 지지 않습니다.';
@@ -2117,6 +2211,7 @@ function renderView(){
       <span class="neg">부정 ${neg}건 · ${W(D1_CONFIG.VIEW_PRICE_NEGATIVE)}</span>
       ${pend.length ? `<span>검수 중 ${pend.length}건</span>` : ''}
     </div>
+    <div class="ms-policy"><b>긍정 우선</b><span>긍정 풍문이 먼저 도착하며, 부정 풍문은 객관적 판단을 돕기 위해 긍정 풍문을 확인한 뒤 24시간(D+1) 시차를 두고 열립니다.</span></div>
     <div class="ms-tags">${Object.entries(tagCount).map(([t,n])=>`<span>${esc(t)} ${n}건</span>`).join('') || '<span>태그 없음</span>'}</div>
     <div class="ms-note">긍정·부정 판정과 태그는 AI 법적 안전 편집 엔진이 사진·글을 먼저 분석해 붙입니다(${prod ? '소음·내구성·AS·구성·장단점' : '주차·소음·조도·동선·공용부·주변환경'}). 부정 내용은 클릭 수를 낮추려고 열람비를 ${W(D1_CONFIG.VIEW_PRICE_NEGATIVE)}으로 높였습니다. 사진 원본·본문·히어로 이름은 풍문을 열어야만 보입니다.${mine.length ? `<br><b style="color:#9CC2FA">지금껏 연 풍문 ${mine.length}건 · ${W(spent)} 사용(데모)</b>` : ''}</div>
   </div>`;
@@ -2137,6 +2232,7 @@ function renderView(){
     + `<div class="pad" style="padding-top:12px">${disclaimerBox()}</div>`
     + `<div class="pad" style="padding-top:12px">${adBanner('view')}</div>`
     + `<div style="height:26px"></div>`;
+  startTimeLocks();
 }
 function maskItem(u, r){
   const letter = slotLetter(u.slot);
@@ -2157,6 +2253,19 @@ function maskItem(u, r){
       <span class="ai-chip"><i>✓</i>긍정/부정 자동 판정</span>
     </div>`;
 
+  const lk = isNeg(u) ? negLock(u) : {locked:false};
+  if(!unlocked && lk.locked){
+    return `<article class="mitem is-neg is-locked" data-upload-card="${u.id}">
+      ${lead}
+      ${timeLockBlock(u, lk, c)}
+      <div class="mi-thumbs">${lockTiles((u.photos||[]).length)}</div>
+      <div class="mi-bar">
+        <span>사진·본문·히어로 메모<br>긍정 풍문 확인 후 공개</span>
+        <button class="btn line sm" data-tlopen="${u.id}">⏳ 시차 잠금</button>
+      </div>
+      ${D1_CONFIG.DEMO_ALLOW_NEG_SKIP ? `<div class="tl-demo"><button data-negskip="${u.id}">데모: 24시간 스킵하고 바로 열기</button></div>` : ''}
+    </article>`;
+  }
   if(!unlocked){
     return `<article class="mitem ${isNeg(u)?'is-neg':''}" data-upload-card="${u.id}">
       ${lead}
@@ -2194,10 +2303,28 @@ function openSheet(html){
   $('#sheet').classList.add('on');
 }
 function closeSheet(){ $('#sheet').classList.remove('on'); $('#sheet-body').innerHTML = ''; }
+function openNegLock(u){
+  const lk = negLock(u), c = cutFor(u);
+  const at = lk.unlockAt;
+  openSheet(`
+    <span class="eyebrow"><i></i>긍정 우선 · 시차 잠금</span>
+    <h3>부정 풍문은 하루 뒤에 열립니다</h3>
+    <p class="sh-sub">긍정적 관찰을 먼저 충분히 검토하실 수 있도록, 부정 풍문은 긍정 풍문을 확인한 뒤 24시간(D+1)이 지나야 열람할 수 있습니다. 부정부터 한 번에 보지 않도록 두는 객관적 판단 장치입니다.</p>
+    <div class="paybox">
+      <div class="pb-main"><span>부정 풍문 열람비</span><b>${W(c.price)}</b></div>
+      <div class="pb-row"><span>잠금 해제 조건</span><em>긍정 풍문 확인 + 24시간</em></div>
+      <div class="pb-row"><span>${at ? '남은 시간' : '다음 단계'}</span><b>${at ? tlSpan(at) : '긍정 풍문 먼저 열기'}</b></div>
+    </div>
+    ${at ? '' : `<button class="btn amber full" data-jump-pos="${u.id}">긍정 풍문 먼저 보기</button>`}
+    ${D1_CONFIG.DEMO_ALLOW_NEG_SKIP ? `<button class="btn line full" data-negskip="${u.id}">데모: 24시간 스킵하고 바로 열기</button>` : ''}
+    <button class="btn line full" data-close-sheet="1">닫기</button>`);
+  startTimeLocks();
+}
 function askUnlock(uploadId){
   const u = S.uploads.find(x=>x.id === uploadId);
   if(!u) return;
   if(u.unlockedAt){ renderView(); return; }
+  if(isNeg(u) && negLock(u).locked){ openNegLock(u); return; }
   const c = cutFor(u), neg = isNeg(u);
   openSheet(`
     <span class="eyebrow"><i></i>테스트 모드 · 실제 결제 없음</span>
@@ -2224,6 +2351,10 @@ function unlockUpload(uploadId){
     verdict: isNeg(u) ? 'neg' : 'pos', price:c.price, amount:c.price, uploaderCut:c.up, platformCut:c.pf, at, mode:'demo'
   });
   u.unlockedAt = at;
+  if(!isNeg(u)){
+    const req = S.requests.find(x=>x.id === u.reqId);
+    if(req && !req.posSeenAt) req.posSeenAt = at;   // 부정 풍문 24시간 시차의 기준 시각
+  }
   save();
   closeSheet();
   renderView();
@@ -3226,6 +3357,30 @@ document.addEventListener('click', e=>{
     toast(myInspector().name + ' 히어로로 전환했어요.');
     return;
   }
+  const tlBtn = e.target.closest('[data-tlopen]');
+  if(tlBtn){ e.preventDefault();
+    const u = S.uploads.find(x=>x.id === tlBtn.dataset.tlopen);
+    if(u) openNegLock(u);
+    return; }
+  const skBtn = e.target.closest('[data-negskip]');
+  if(skBtn){ e.preventDefault();
+    const u = S.uploads.find(x=>x.id === skBtn.dataset.negskip);
+    if(u){
+      u.negSkipAt = dateToAt(new Date());
+      save(); closeSheet(); renderView();
+      toast('데모: 24시간 시차를 건너뛰었습니다. 실서비스에서는 D+1에 열립니다.');
+      setTimeout(()=>askUnlock(u.id), 260);
+    }
+    return; }
+  const jpBtn = e.target.closest('[data-jump-pos]');
+  if(jpBtn){ e.preventDefault(); closeSheet();
+    const card = $$('[data-upload-card]').find(el=>{
+      const up = S.uploads.find(x=>x.id === el.getAttribute('data-upload-card'));
+      return up && !isNeg(up);
+    });
+    if(card) card.scrollIntoView({behavior:'smooth', block:'center'});
+    else toast('아직 공개된 긍정 풍문이 없어요.');
+    return; }
   const unBtn = e.target.closest('[data-unlock]');
   if(unBtn){ e.preventDefault(); askUnlock(unBtn.dataset.unlock); return; }
   const cuBtn = e.target.closest('[data-confirm-unlock]');
